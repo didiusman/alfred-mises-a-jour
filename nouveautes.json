@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.177",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les flotteurs se règlent",
+          "pourquoi": "Selon le montage, la cuve se disait pleine quand elle était vide.",
+          "changements": [
+            "Inverser le sens des flotteurs.",
+            "Échanger le flotteur haut et le flotteur bas."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs"
+        },
+        "en": {
+          "titre": "The floats can be set",
+          "pourquoi": "Depending on the mounting, the tank said full when it was empty.",
+          "changements": [
+            "Reverse the floats.",
+            "Swap the upper and lower float."
+          ],
+          "ou": "Settings › Test before starting › Sensors"
+        },
+        "it": {
+          "titre": "I galleggianti si regolano",
+          "pourquoi": "A seconda del montaggio, la cisterna risultava piena quando era vuota.",
+          "changements": [
+            "Invertire il senso dei galleggianti.",
+            "Scambiare il galleggiante alto e quello basso."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
+        },
+        "es": {
+          "titre": "Los flotadores se ajustan",
+          "pourquoi": "Según el montaje, el depósito decía lleno cuando estaba vacío.",
+          "changements": [
+            "Invertir el sentido de los flotadores.",
+            "Cambiar el flotador alto y el bajo."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores"
+        },
+        "de": {
+          "titre": "Die Schwimmer lassen sich einstellen",
+          "pourquoi": "Je nach Einbau meldete der Tank voll, obwohl er leer war.",
+          "changements": [
+            "Schwimmer umkehren.",
+            "Oberen und unteren Schwimmer tauschen."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
+        }
+      }
+    },
+    {
       "version": "2.2.176",
       "date": "2026-11-29",
       "cartes": [
