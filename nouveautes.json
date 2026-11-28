@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.174",
+      "date": "2026-11-28",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La centrale reste reliée",
+          "pourquoi": "Alfred perdait la centrale toutes les quelques secondes et le site était lent.",
+          "changements": [
+            "Alfred attend la réponse de la centrale le temps qu'il faut.",
+            "Le site répond de nouveau vite."
+          ],
+          "ou": "Réglages › Centrale"
+        },
+        "en": {
+          "titre": "The control unit stays connected",
+          "pourquoi": "Alfred lost the control unit every few seconds and the site was slow.",
+          "changements": [
+            "Alfred waits for the control unit's answer as long as needed.",
+            "The site responds quickly again."
+          ],
+          "ou": "Settings › Control unit"
+        },
+        "it": {
+          "titre": "La centralina resta collegata",
+          "pourquoi": "Alfred perdeva la centralina ogni pochi secondi e il sito era lento.",
+          "changements": [
+            "Alfred attende la risposta della centralina il tempo necessario.",
+            "Il sito risponde di nuovo velocemente."
+          ],
+          "ou": "Impostazioni › Centralina"
+        },
+        "es": {
+          "titre": "La central sigue conectada",
+          "pourquoi": "Alfred perdía la central cada pocos segundos y el sitio iba lento.",
+          "changements": [
+            "Alfred espera la respuesta de la central el tiempo necesario.",
+            "El sitio vuelve a responder rápido."
+          ],
+          "ou": "Ajustes › Central"
+        },
+        "de": {
+          "titre": "Die Zentrale bleibt verbunden",
+          "pourquoi": "Alfred verlor die Zentrale alle paar Sekunden, die Seite war langsam.",
+          "changements": [
+            "Alfred wartet so lange wie nötig auf die Antwort der Zentrale.",
+            "Die Seite antwortet wieder schnell."
+          ],
+          "ou": "Einstellungen › Zentrale"
+        }
+      }
+    },
+    {
       "version": "2.2.172",
       "date": "2026-11-28",
       "cartes": [
