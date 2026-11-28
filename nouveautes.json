@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.175",
+      "date": "2026-11-28",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les réglages arrivent entiers à la centrale",
+          "pourquoi": "Un réglage de zone se perdait en route, et Alfred perdait la centrale.",
+          "changements": [
+            "La centrale reçoit tous les réglages d'Alfred.",
+            "La liaison reste stable avec tous les capteurs branchés."
+          ],
+          "ou": "Réglages › Centrale"
+        },
+        "en": {
+          "titre": "Settings reach the control unit in full",
+          "pourquoi": "A zone setting got lost on the way, and Alfred lost the control unit.",
+          "changements": [
+            "The control unit receives all of Alfred's settings.",
+            "The link stays stable with all sensors plugged in."
+          ],
+          "ou": "Settings › Control unit"
+        },
+        "it": {
+          "titre": "Le impostazioni arrivano intere alla centralina",
+          "pourquoi": "Un'impostazione di zona si perdeva per strada e Alfred perdeva la centralina.",
+          "changements": [
+            "La centralina riceve tutte le impostazioni di Alfred.",
+            "Il collegamento resta stabile con tutti i sensori collegati."
+          ],
+          "ou": "Impostazioni › Centralina"
+        },
+        "es": {
+          "titre": "Los ajustes llegan enteros a la central",
+          "pourquoi": "Un ajuste de zona se perdía por el camino y Alfred perdía la central.",
+          "changements": [
+            "La central recibe todos los ajustes de Alfred.",
+            "El enlace sigue estable con todos los sensores conectados."
+          ],
+          "ou": "Ajustes › Central"
+        },
+        "de": {
+          "titre": "Einstellungen kommen vollständig an der Zentrale an",
+          "pourquoi": "Eine Zoneneinstellung ging unterwegs verloren, und Alfred verlor die Zentrale.",
+          "changements": [
+            "Die Zentrale erhält alle Einstellungen von Alfred.",
+            "Die Verbindung bleibt mit allen Sensoren stabil."
+          ],
+          "ou": "Einstellungen › Zentrale"
+        }
+      }
+    },
+    {
       "version": "2.2.174",
       "date": "2026-11-28",
       "cartes": [
