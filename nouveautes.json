@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.176",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le débitmètre",
+          "pourquoi": "Savoir combien d'eau coule, et être prévenu si l'eau ne coule pas ou fuit.",
+          "changements": [
+            "Une tuile Débit sur l'accueil.",
+            "Une alerte si l'eau ne coule pas, ou si elle coule vannes fermées.",
+            "Ses réglages dans Tester avant de démarrer."
+          ],
+          "ou": "Accueil, et Réglages › Tester avant de démarrer › Débitmètre"
+        },
+        "en": {
+          "titre": "The flow meter",
+          "pourquoi": "Know how much water flows, and be warned if it does not flow or leaks.",
+          "changements": [
+            "A Flow tile on the home page.",
+            "An alert if water does not flow, or flows with valves closed.",
+            "Its settings in Test before starting."
+          ],
+          "ou": "Home, and Settings › Test before starting › Flow meter"
+        },
+        "it": {
+          "titre": "Il flussimetro",
+          "pourquoi": "Sapere quanta acqua scorre ed essere avvisati se non scorre o perde.",
+          "changements": [
+            "Un riquadro Portata nella home.",
+            "Un allarme se l'acqua non scorre o scorre a valvole chiuse.",
+            "Le sue impostazioni in Prova prima di iniziare."
+          ],
+          "ou": "Home, e Impostazioni › Prova prima di iniziare › Flussimetro"
+        },
+        "es": {
+          "titre": "El caudalímetro",
+          "pourquoi": "Saber cuánta agua corre y recibir un aviso si no corre o hay una fuga.",
+          "changements": [
+            "Una casilla Caudal en el inicio.",
+            "Una alerta si el agua no corre, o corre con las válvulas cerradas.",
+            "Sus ajustes en Probar antes de empezar."
+          ],
+          "ou": "Inicio, y Ajustes › Probar antes de empezar › Caudalímetro"
+        },
+        "de": {
+          "titre": "Der Durchflussmesser",
+          "pourquoi": "Wissen, wie viel Wasser fließt, und gewarnt werden, wenn es nicht fließt oder ausläuft.",
+          "changements": [
+            "Eine Kachel Durchfluss auf der Startseite.",
+            "Ein Alarm, wenn kein Wasser fließt oder es bei geschlossenen Ventilen fließt.",
+            "Seine Einstellungen unter Vor dem Start testen."
+          ],
+          "ou": "Startseite, und Einstellungen › Vor dem Start testen › Durchflussmesser"
+        }
+      }
+    },
+    {
       "version": "2.2.175",
       "date": "2026-11-28",
       "cartes": [
