@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.178",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Chaque flotteur se règle seul",
+          "pourquoi": "Il fallait voir et régler le flotteur haut et le flotteur bas séparément.",
+          "changements": [
+            "Chaque flotteur montre sa broche et sa position.",
+            "Chacun s'inverse seul ; haut et bas s'échangent sans toucher aux fils."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs"
+        },
+        "en": {
+          "titre": "Each float is set on its own",
+          "pourquoi": "The upper and lower floats had to be seen and set separately.",
+          "changements": [
+            "Each float shows its pin and position.",
+            "Each one can be reversed; upper and lower can be swapped without touching the wires."
+          ],
+          "ou": "Settings › Test before starting › Sensors"
+        },
+        "it": {
+          "titre": "Ogni galleggiante si regola da solo",
+          "pourquoi": "Bisognava vedere e regolare separatamente il galleggiante alto e quello basso.",
+          "changements": [
+            "Ogni galleggiante mostra il suo pin e la sua posizione.",
+            "Ognuno si inverte da solo; alto e basso si scambiano senza toccare i fili."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
+        },
+        "es": {
+          "titre": "Cada flotador se ajusta solo",
+          "pourquoi": "Había que ver y ajustar por separado el flotador alto y el bajo.",
+          "changements": [
+            "Cada flotador muestra su pin y su posición.",
+            "Cada uno se invierte solo; alto y bajo se cambian sin tocar los cables."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores"
+        },
+        "de": {
+          "titre": "Jeder Schwimmer wird einzeln eingestellt",
+          "pourquoi": "Oberer und unterer Schwimmer mussten getrennt sichtbar und einstellbar sein.",
+          "changements": [
+            "Jeder Schwimmer zeigt seinen Pin und seine Stellung.",
+            "Jeder lässt sich umkehren; oben und unten lassen sich ohne Kabel tauschen."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
+        }
+      }
+    },
+    {
       "version": "2.2.177",
       "date": "2026-11-29",
       "cartes": [
