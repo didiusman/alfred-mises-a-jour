@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.179",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les flotteurs en direct",
+          "pourquoi": "On ne voyait pas quel flotteur on touchait.",
+          "changements": [
+            "Chaque flotteur affiche EN HAUT ou EN BAS en grand, en couleur."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs"
+        },
+        "en": {
+          "titre": "The floats live",
+          "pourquoi": "You could not see which float you were touching.",
+          "changements": [
+            "Each float shows UP or DOWN, large and in colour."
+          ],
+          "ou": "Settings › Test before starting › Sensors"
+        },
+        "it": {
+          "titre": "I galleggianti in diretta",
+          "pourquoi": "Non si vedeva quale galleggiante si toccava.",
+          "changements": [
+            "Ogni galleggiante mostra IN ALTO o IN BASSO, grande e a colori."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
+        },
+        "es": {
+          "titre": "Los flotadores en directo",
+          "pourquoi": "No se veía qué flotador se tocaba.",
+          "changements": [
+            "Cada flotador muestra ARRIBA o ABAJO, grande y en color."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores"
+        },
+        "de": {
+          "titre": "Die Schwimmer live",
+          "pourquoi": "Man sah nicht, welchen Schwimmer man berührte.",
+          "changements": [
+            "Jeder Schwimmer zeigt OBEN oder UNTEN, groß und farbig."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
+        }
+      }
+    },
+    {
       "version": "2.2.178",
       "date": "2026-11-29",
       "cartes": [
