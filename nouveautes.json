@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.180",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les broches des flotteurs en direct",
+          "pourquoi": "Pour trouver un fil mal placé sur les flotteurs.",
+          "changements": [
+            "Ce que lisent les broches A1 et A2, sans réglage."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs"
+        },
+        "en": {
+          "titre": "The float pins live",
+          "pourquoi": "To find a misplaced float wire.",
+          "changements": [
+            "What pins A1 and A2 read, without settings."
+          ],
+          "ou": "Settings › Test before starting › Sensors"
+        },
+        "it": {
+          "titre": "I pin dei galleggianti in diretta",
+          "pourquoi": "Per trovare un filo dei galleggianti messo male.",
+          "changements": [
+            "Cosa leggono i pin A1 e A2, senza impostazioni."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
+        },
+        "es": {
+          "titre": "Los pines de los flotadores en directo",
+          "pourquoi": "Para encontrar un cable de flotador mal puesto.",
+          "changements": [
+            "Lo que leen los pines A1 y A2, sin ajustes."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores"
+        },
+        "de": {
+          "titre": "Die Schwimmer-Pins live",
+          "pourquoi": "Um ein falsch angeschlossenes Schwimmerkabel zu finden.",
+          "changements": [
+            "Was die Pins A1 und A2 lesen, ohne Einstellungen."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
+        }
+      }
+    },
+    {
       "version": "2.2.179",
       "date": "2026-11-29",
       "cartes": [
