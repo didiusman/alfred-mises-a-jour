@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.181",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les flotteurs changent de broches",
+          "pourquoi": "Les broches A1 et A2 se touchaient sur la centrale.",
+          "changements": [
+            "Flotteur haut sur A13, flotteur bas sur A14."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs"
+        },
+        "en": {
+          "titre": "The floats move to other pins",
+          "pourquoi": "Pins A1 and A2 were touching on the control unit.",
+          "changements": [
+            "Upper float on A13, lower float on A14."
+          ],
+          "ou": "Settings › Test before starting › Sensors"
+        },
+        "it": {
+          "titre": "I galleggianti cambiano pin",
+          "pourquoi": "I pin A1 e A2 si toccavano sulla centralina.",
+          "changements": [
+            "Galleggiante alto su A13, basso su A14."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
+        },
+        "es": {
+          "titre": "Los flotadores cambian de pines",
+          "pourquoi": "Los pines A1 y A2 se tocaban en la central.",
+          "changements": [
+            "Flotador alto en A13, bajo en A14."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores"
+        },
+        "de": {
+          "titre": "Die Schwimmer wechseln die Pins",
+          "pourquoi": "Die Pins A1 und A2 berührten sich an der Zentrale.",
+          "changements": [
+            "Oberer Schwimmer an A13, unterer an A14."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
+        }
+      }
+    },
+    {
       "version": "2.2.180",
       "date": "2026-11-29",
       "cartes": [
