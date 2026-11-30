@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.182",
+      "date": "2026-11-30",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un voyant pour la cuve",
+          "pourquoi": "Voir d'un coup d'œil s'il manque de l'eau ou s'il y a une fuite.",
+          "changements": [
+            "Voyant rouge sur A15 : fixe, la cuve est vide.",
+            "Il clignote si l'eau ne coule pas ou fuit."
+          ],
+          "ou": "Réglages › Tester avant de démarrer"
+        },
+        "en": {
+          "titre": "A light for the tank",
+          "pourquoi": "See at a glance if water is missing or leaking.",
+          "changements": [
+            "Red light on A15: steady, the tank is empty.",
+            "It blinks if water does not flow or leaks."
+          ],
+          "ou": "Settings › Test before starting"
+        },
+        "it": {
+          "titre": "Una spia per la cisterna",
+          "pourquoi": "Vedere a colpo d'occhio se manca l'acqua o c'è una perdita.",
+          "changements": [
+            "Spia rossa su A15: fissa, la cisterna è vuota.",
+            "Lampeggia se l'acqua non scorre o perde."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare"
+        },
+        "es": {
+          "titre": "Un piloto para el depósito",
+          "pourquoi": "Ver de un vistazo si falta agua o hay una fuga.",
+          "changements": [
+            "Piloto rojo en A15: fijo, el depósito está vacío.",
+            "Parpadea si el agua no corre o hay fuga."
+          ],
+          "ou": "Ajustes › Probar antes de empezar"
+        },
+        "de": {
+          "titre": "Eine Leuchte für den Tank",
+          "pourquoi": "Auf einen Blick sehen, ob Wasser fehlt oder ein Leck da ist.",
+          "changements": [
+            "Rote Leuchte an A15: dauernd, der Tank ist leer.",
+            "Sie blinkt, wenn kein Wasser fließt oder es leckt."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen"
+        }
+      }
+    },
+    {
       "version": "2.2.181",
       "date": "2026-11-29",
       "cartes": [
