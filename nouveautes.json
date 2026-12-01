@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.186",
+      "date": "2026-12-01",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "LED rouges réglables",
+          "pourquoi": "Régler aussi la force de la LED rouge et du voyant de la cuve.",
+          "changements": [
+            "LED rouge sur la broche 45 (au lieu de 22), voyant de la cuve sur la 4 (au lieu de A15).",
+            "Deux curseurs de plus dans Force des LED."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Réglage fin"
+        },
+        "en": {
+          "titre": "Adjustable red LEDs",
+          "pourquoi": "Also set the brightness of the red LED and the tank light.",
+          "changements": [
+            "Red LED on pin 45 (instead of 22), tank light on pin 4 (instead of A15).",
+            "Two more sliders in LED brightness."
+          ],
+          "ou": "Settings › Test before starting › Fine tuning"
+        },
+        "it": {
+          "titre": "LED rossi regolabili",
+          "pourquoi": "Regolare anche l'intensità del LED rosso e della spia del serbatoio.",
+          "changements": [
+            "LED rosso sul pin 45 (invece di 22), spia del serbatoio sul pin 4 (invece di A15).",
+            "Due cursori in più in Intensità dei LED."
+          ],
+          "ou": "Impostazioni › Provare prima di iniziare › Regolazione fine"
+        },
+        "es": {
+          "titre": "LED rojos ajustables",
+          "pourquoi": "Ajustar también la intensidad del LED rojo y del piloto del depósito.",
+          "changements": [
+            "LED rojo en el pin 45 (en lugar del 22), piloto del depósito en el pin 4 (en lugar del A15).",
+            "Dos cursores más en Intensidad de los LED."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Ajuste fino"
+        },
+        "de": {
+          "titre": "Einstellbare rote LEDs",
+          "pourquoi": "Auch die Helligkeit der roten LED und der Tankleuchte einstellen.",
+          "changements": [
+            "Rote LED an Pin 45 (statt 22), Tankleuchte an Pin 4 (statt A15).",
+            "Zwei weitere Regler unter LED-Helligkeit."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Feineinstellung"
+        }
+      }
+    },
+    {
       "version": "2.2.185",
       "date": "2026-12-01",
       "cartes": [
