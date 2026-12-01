@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.185",
+      "date": "2026-12-01",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Assistant de départ et Home Assistant",
+          "pourquoi": "Régler une zone en quatre questions, et voir Alfred dans la maison connectée.",
+          "changements": [
+            "Dans chaque zone : sol, plantes, arrosage, soleil, et Alfred propose les réglages.",
+            "Home Assistant par MQTT : mesures, cuve, météo, un interrupteur par zone."
+          ],
+          "ou": "Zones › la zone › Assistant de départ ; Réglages › Home Assistant"
+        },
+        "en": {
+          "titre": "Start-up assistant and Home Assistant",
+          "pourquoi": "Set up a zone in four questions, and see Alfred in your smart home.",
+          "changements": [
+            "In each zone: soil, plants, watering, sun, and Alfred suggests the settings.",
+            "Home Assistant over MQTT: readings, tank, weather, a switch per zone."
+          ],
+          "ou": "Zones › the zone › Start-up assistant; Settings › Home Assistant"
+        },
+        "it": {
+          "titre": "Assistente di avvio e Home Assistant",
+          "pourquoi": "Impostare una zona in quattro domande e vedere Alfred nella casa connessa.",
+          "changements": [
+            "In ogni zona: terreno, piante, irrigazione, sole, e Alfred propone le impostazioni.",
+            "Home Assistant via MQTT: misure, serbatoio, meteo, un interruttore per zona."
+          ],
+          "ou": "Zone › la zona › Assistente di avvio; Impostazioni › Home Assistant"
+        },
+        "es": {
+          "titre": "Asistente de inicio y Home Assistant",
+          "pourquoi": "Ajustar una zona en cuatro preguntas y ver Alfred en la casa conectada.",
+          "changements": [
+            "En cada zona: suelo, plantas, riego, sol, y Alfred propone los ajustes.",
+            "Home Assistant por MQTT: medidas, depósito, tiempo, un interruptor por zona."
+          ],
+          "ou": "Zonas › la zona › Asistente de inicio; Ajustes › Home Assistant"
+        },
+        "de": {
+          "titre": "Startassistent und Home Assistant",
+          "pourquoi": "Eine Zone mit vier Fragen einrichten und Alfred im Smart Home sehen.",
+          "changements": [
+            "In jeder Zone: Boden, Pflanzen, Bewässerung, Sonne, und Alfred schlägt die Einstellungen vor.",
+            "Home Assistant per MQTT: Messwerte, Tank, Wetter, ein Schalter pro Zone."
+          ],
+          "ou": "Zonen › die Zone › Startassistent; Einstellungen › Home Assistant"
+        }
+      }
+    },
+    {
       "version": "2.2.184",
       "date": "2026-12-01",
       "cartes": [
