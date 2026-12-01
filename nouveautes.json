@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.184",
+      "date": "2026-12-01",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le bilan de l'eau",
+          "pourquoi": "Savoir combien chaque zone boit, et être prévenu d'une fuite ou d'un goutteur bouché.",
+          "changements": [
+            "Temps d'arrosage par zone : aujourd'hui, 7 et 30 jours, 12 mois.",
+            "Avec le débitmètre : les litres, et le débit habituel appris.",
+            "Alerte si le débit d'une zone devient trop fort ou trop faible."
+          ],
+          "ou": "Réglages › Bilan de l'eau et débit"
+        },
+        "en": {
+          "titre": "The water report",
+          "pourquoi": "Know how much each zone drinks, and be warned of a leak or a clogged dripper.",
+          "changements": [
+            "Watering time per zone: today, 7 and 30 days, 12 months.",
+            "With the flow meter: litres, and the learned usual flow.",
+            "Alert if a zone's flow becomes too high or too low."
+          ],
+          "ou": "Settings › Water report and flow"
+        },
+        "it": {
+          "titre": "Il bilancio dell'acqua",
+          "pourquoi": "Sapere quanto beve ogni zona ed essere avvisati di una perdita o di un gocciolatore ostruito.",
+          "changements": [
+            "Tempo di irrigazione per zona: oggi, 7 e 30 giorni, 12 mesi.",
+            "Con il flussimetro: i litri e la portata abituale appresa.",
+            "Allarme se la portata di una zona diventa troppo alta o troppo bassa."
+          ],
+          "ou": "Impostazioni › Bilancio dell'acqua e portata"
+        },
+        "es": {
+          "titre": "El balance del agua",
+          "pourquoi": "Saber cuánto bebe cada zona y recibir aviso de una fuga o un gotero obstruido.",
+          "changements": [
+            "Tiempo de riego por zona: hoy, 7 y 30 días, 12 meses.",
+            "Con el caudalímetro: los litros y el caudal habitual aprendido.",
+            "Alerta si el caudal de una zona es demasiado alto o bajo."
+          ],
+          "ou": "Ajustes › Balance del agua y caudal"
+        },
+        "de": {
+          "titre": "Die Wasserbilanz",
+          "pourquoi": "Wissen, wie viel jede Zone trinkt, und bei einem Leck oder verstopften Tropfer gewarnt werden.",
+          "changements": [
+            "Bewässerungszeit je Zone: heute, 7 und 30 Tage, 12 Monate.",
+            "Mit Durchflussmesser: Liter und der gelernte übliche Durchfluss.",
+            "Alarm, wenn der Durchfluss einer Zone zu hoch oder zu niedrig wird."
+          ],
+          "ou": "Einstellungen › Wasserbilanz und Durchfluss"
+        }
+      }
+    },
+    {
       "version": "2.2.183",
       "date": "2026-12-01",
       "cartes": [
