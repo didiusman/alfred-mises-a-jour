@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.187",
+      "date": "2026-12-01",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Schémas de la pompe à engrais et du débitmètre",
+          "pourquoi": "Brancher la pompe à engrais et le débitmètre sans se tromper.",
+          "changements": [
+            "Plan de câblage : schémas dessinés fil par fil, la diode en gros plan, la place du débitmètre sur le tuyau."
+          ],
+          "ou": "Aide › Plan de câblage › 13 bis"
+        },
+        "en": {
+          "titre": "Fertiliser pump and flow meter diagrams",
+          "pourquoi": "Wire the fertiliser pump and the flow meter without mistakes.",
+          "changements": [
+            "Wiring plan: drawn wire-by-wire diagrams, the diode close up, where the flow meter goes on the pipe."
+          ],
+          "ou": "Help › Wiring plan › 13 bis"
+        },
+        "it": {
+          "titre": "Schemi della pompa del concime e del flussimetro",
+          "pourquoi": "Collegare la pompa del concime e il flussimetro senza errori.",
+          "changements": [
+            "Schema di cablaggio: disegni filo per filo, il diodo ingrandito, il posto del flussimetro sul tubo."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › 13 bis"
+        },
+        "es": {
+          "titre": "Esquemas de la bomba de abono y del caudalímetro",
+          "pourquoi": "Conectar la bomba de abono y el caudalímetro sin errores.",
+          "changements": [
+            "Plano de cableado: esquemas dibujados cable a cable, el diodo de cerca, dónde va el caudalímetro en el tubo."
+          ],
+          "ou": "Ayuda › Plano de cableado › 13 bis"
+        },
+        "de": {
+          "titre": "Schaltbilder der Düngerpumpe und des Durchflussmessers",
+          "pourquoi": "Düngerpumpe und Durchflussmesser fehlerfrei anschließen.",
+          "changements": [
+            "Schaltplan: gezeichnete Bilder Draht für Draht, die Diode vergrößert, der Platz des Durchflussmessers am Rohr."
+          ],
+          "ou": "Hilfe › Schaltplan › 13 bis"
+        }
+      }
+    },
+    {
       "version": "2.2.186",
       "date": "2026-12-01",
       "cartes": [
