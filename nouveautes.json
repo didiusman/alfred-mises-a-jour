@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.188",
+      "date": "2026-12-02",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les prises d'un boîtier monté",
+          "pourquoi": "Voir un exemple complet de prises, fil par fil.",
+          "changements": [
+            "Plan de câblage : les 17 prises d'un boîtier monté, dessinées, avec ce que chacune reçoit."
+          ],
+          "ou": "Aide › Plan de câblage › 13 ter"
+        },
+        "en": {
+          "titre": "The sockets of a finished box",
+          "pourquoi": "See a complete example of sockets, wire by wire.",
+          "changements": [
+            "Wiring plan: the 17 sockets of a finished box, drawn, with what each one takes."
+          ],
+          "ou": "Help › Wiring plan › 13 ter"
+        },
+        "it": {
+          "titre": "Le prese di un box montato",
+          "pourquoi": "Vedere un esempio completo di prese, filo per filo.",
+          "changements": [
+            "Schema di cablaggio: le 17 prese di un box montato, disegnate, con ciò che riceve ognuna."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › 13 ter"
+        },
+        "es": {
+          "titre": "Los conectores de una caja montada",
+          "pourquoi": "Ver un ejemplo completo de conectores, cable a cable.",
+          "changements": [
+            "Plano de cableado: los 17 conectores de una caja montada, dibujados, con lo que recibe cada uno."
+          ],
+          "ou": "Ayuda › Plano de cableado › 13 ter"
+        },
+        "de": {
+          "titre": "Die Buchsen eines fertigen Gehäuses",
+          "pourquoi": "Ein vollständiges Beispiel der Buchsen, Draht für Draht.",
+          "changements": [
+            "Schaltplan: die 17 Buchsen eines fertigen Gehäuses, gezeichnet, mit ihrer Belegung."
+          ],
+          "ou": "Hilfe › Schaltplan › 13 ter"
+        }
+      }
+    },
+    {
       "version": "2.2.187",
       "date": "2026-12-01",
       "cartes": [
