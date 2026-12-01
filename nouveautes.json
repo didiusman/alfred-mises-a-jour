@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.183",
+      "date": "2026-12-01",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Arroser selon la météo",
+          "pourquoi": "Ne pas arroser pour rien : sous la pluie, par gel ou grand vent.",
+          "changements": [
+            "La pluie arrête l'arrosage selon sa quantité et sa probabilité.",
+            "Le gel et le vent fort l'arrêtent aussi (réglables).",
+            "Une petite pluie raccourcit l'arrosage selon l'évapotranspiration."
+          ],
+          "ou": "Météo › Pour le jardin › Arrosage selon la météo"
+        },
+        "en": {
+          "titre": "Watering by the weather",
+          "pourquoi": "No watering for nothing: in rain, frost or strong wind.",
+          "changements": [
+            "Rain stops watering by its amount and chance.",
+            "Frost and strong wind stop it too (adjustable).",
+            "Light rain shortens evapotranspiration watering."
+          ],
+          "ou": "Weather › For the garden › Weather-based watering"
+        },
+        "it": {
+          "titre": "Irrigare secondo il meteo",
+          "pourquoi": "Non irrigare per niente: con pioggia, gelo o vento forte.",
+          "changements": [
+            "La pioggia ferma l'irrigazione secondo quantità e probabilità.",
+            "Anche gelo e vento forte la fermano (regolabili).",
+            "Una pioggia leggera accorcia l'irrigazione secondo l'evapotraspirazione."
+          ],
+          "ou": "Meteo › Per il giardino › Irrigazione secondo il meteo"
+        },
+        "es": {
+          "titre": "Regar según el tiempo",
+          "pourquoi": "No regar en vano: con lluvia, helada o viento fuerte.",
+          "changements": [
+            "La lluvia detiene el riego según su cantidad y probabilidad.",
+            "La helada y el viento fuerte también (ajustables).",
+            "Una lluvia ligera acorta el riego según la evapotranspiración."
+          ],
+          "ou": "Tiempo › Para el jardín › Riego según el tiempo"
+        },
+        "de": {
+          "titre": "Bewässern nach Wetter",
+          "pourquoi": "Nicht umsonst bewässern: bei Regen, Frost oder starkem Wind.",
+          "changements": [
+            "Regen stoppt die Bewässerung nach Menge und Wahrscheinlichkeit.",
+            "Frost und starker Wind stoppen sie auch (einstellbar).",
+            "Leichter Regen verkürzt die Bewässerung nach Verdunstung."
+          ],
+          "ou": "Wetter › Für den Garten › Bewässerung nach Wetter"
+        }
+      }
+    },
+    {
       "version": "2.2.182",
       "date": "2026-11-30",
       "cartes": [
