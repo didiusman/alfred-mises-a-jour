@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.189",
+      "date": "2026-12-02",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Mélodies du buzzer",
+          "pourquoi": "Un son agréable et reconnaissable pour chaque moment.",
+          "changements": [
+            "Dix mélodies au choix pour le démarrage, le début et la fin de l'arrosage, le courrier, la réserve et l'alarme.",
+            "« Comme avant » garde les bips d'origine ; un bouton pour écouter."
+          ],
+          "ou": "Réglages › Mélodies du buzzer"
+        },
+        "en": {
+          "titre": "Buzzer tunes",
+          "pourquoi": "A pleasant, recognisable sound for each moment.",
+          "changements": [
+            "Ten tunes to choose for start-up, watering start and end, mail, reserve and alarm.",
+            "“As before” keeps the original beeps; a button to listen."
+          ],
+          "ou": "Settings › Buzzer tunes"
+        },
+        "it": {
+          "titre": "Melodie del cicalino",
+          "pourquoi": "Un suono gradevole e riconoscibile per ogni momento.",
+          "changements": [
+            "Dieci melodie a scelta per l'avvio, l'inizio e la fine dell'irrigazione, la posta, la riserva e l'allarme.",
+            "«Come prima» tiene i bip originali; un pulsante per ascoltare."
+          ],
+          "ou": "Impostazioni › Melodie del cicalino"
+        },
+        "es": {
+          "titre": "Melodías del zumbador",
+          "pourquoi": "Un sonido agradable y reconocible para cada momento.",
+          "changements": [
+            "Diez melodías a elegir para el arranque, el inicio y el fin del riego, el correo, la reserva y la alarma.",
+            "«Como antes» mantiene los pitidos originales; un botón para escuchar."
+          ],
+          "ou": "Ajustes › Melodías del zumbador"
+        },
+        "de": {
+          "titre": "Summer-Melodien",
+          "pourquoi": "Ein angenehmer, erkennbarer Ton für jeden Moment.",
+          "changements": [
+            "Zehn Melodien zur Wahl für Start, Beginn und Ende der Bewässerung, Post, Reserve und Alarm.",
+            "„Wie bisher“ behält die alten Pieptöne; eine Taste zum Anhören."
+          ],
+          "ou": "Einstellungen › Summer-Melodien"
+        }
+      }
+    },
+    {
       "version": "2.2.188",
       "date": "2026-12-02",
       "cartes": [
