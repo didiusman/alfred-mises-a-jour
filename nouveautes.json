@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.193",
+      "date": "2026-12-03",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Bouton RESET et sonde de terre déplacés",
+          "pourquoi": "Un bouton RESET et une sonde de terre qui répondent à coup sûr.",
+          "changements": [
+            "Bouton RESET de la façade prototype : broche 22 au lieu de 13 (la LED « L » de la carte gênait la 13).",
+            "Sonde de terre DS18B20 : broche 47 au lieu de 7."
+          ],
+          "ou": "Plan de câblage › Les boutons"
+        },
+        "en": {
+          "titre": "RESET button and soil probe moved",
+          "pourquoi": "A RESET button and a soil probe that always respond.",
+          "changements": [
+            "Prototype front RESET button: pin 22 instead of 13 (the board's “L” LED disturbed pin 13).",
+            "DS18B20 soil probe: pin 47 instead of 7."
+          ],
+          "ou": "Wiring plan › Buttons"
+        },
+        "it": {
+          "titre": "Pulsante RESET e sonda del terreno spostati",
+          "pourquoi": "Un pulsante RESET e una sonda del terreno che rispondono sempre.",
+          "changements": [
+            "Pulsante RESET del frontale prototipo: pin 22 invece di 13.",
+            "Sonda del terreno DS18B20: pin 47 invece di 7."
+          ],
+          "ou": "Schema di cablaggio › Pulsanti"
+        },
+        "es": {
+          "titre": "Botón RESET y sonda de tierra movidos",
+          "pourquoi": "Un botón RESET y una sonda de tierra que responden siempre.",
+          "changements": [
+            "Botón RESET del frontal prototipo: pin 22 en lugar del 13.",
+            "Sonda de tierra DS18B20: pin 47 en lugar del 7."
+          ],
+          "ou": "Plano de cableado › Botones"
+        },
+        "de": {
+          "titre": "RESET-Taste und Bodensonde verlegt",
+          "pourquoi": "Eine RESET-Taste und eine Bodensonde, die immer reagieren.",
+          "changements": [
+            "RESET-Taste der Prototyp-Front: Pin 22 statt 13.",
+            "Bodensonde DS18B20: Pin 47 statt 7."
+          ],
+          "ou": "Schaltplan › Taster"
+        }
+      }
+    },
+    {
       "version": "2.2.192",
       "date": "2026-12-02",
       "cartes": [
