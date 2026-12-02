@@ -1,8 +1,57 @@
 {
   "versions": [
     {
+      "version": "2.2.194",
+      "date": "2026-12-02",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plan de câblage corrigé",
+          "pourquoi": "Des branchements justes partout dans le plan.",
+          "changements": [
+            "Flotteurs sur A13 (réserve) et A14 (cuve vide), sonde de terre sur la 47 : le plan est corrigé dans ses dessins."
+          ],
+          "ou": "Aide › Plan de câblage"
+        },
+        "en": {
+          "titre": "Wiring plan corrected",
+          "pourquoi": "Correct wiring everywhere in the plan.",
+          "changements": [
+            "Floats on A13 (reserve) and A14 (tank empty), soil probe on pin 47: the plan's drawings are corrected."
+          ],
+          "ou": "Help › Wiring plan"
+        },
+        "it": {
+          "titre": "Schema di cablaggio corretto",
+          "pourquoi": "Collegamenti giusti in tutto lo schema.",
+          "changements": [
+            "Galleggianti su A13 (riserva) e A14 (serbatoio vuoto), sonda del terreno sul pin 47: disegni corretti."
+          ],
+          "ou": "Aiuto › Schema di cablaggio"
+        },
+        "es": {
+          "titre": "Plano de cableado corregido",
+          "pourquoi": "Conexiones correctas en todo el plano.",
+          "changements": [
+            "Flotadores en A13 (reserva) y A14 (depósito vacío), sonda de tierra en el pin 47: dibujos corregidos."
+          ],
+          "ou": "Ayuda › Plano de cableado"
+        },
+        "de": {
+          "titre": "Schaltplan korrigiert",
+          "pourquoi": "Richtige Anschlüsse im ganzen Plan.",
+          "changements": [
+            "Schwimmer an A13 (Reserve) und A14 (Tank leer), Bodensonde an Pin 47: die Zeichnungen sind korrigiert."
+          ],
+          "ou": "Hilfe › Schaltplan"
+        }
+      }
+    },
+    {
       "version": "2.2.193",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "cartes": [
         "central"
       ],
