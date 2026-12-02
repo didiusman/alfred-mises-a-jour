@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.190",
+      "date": "2026-12-02",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Des airs connus, et la cause des redémarrages",
+          "pourquoi": "Des mélodies qu'on reconnaît, et comprendre pourquoi la centrale redémarre.",
+          "changements": [
+            "Dix airs connus du domaine public, joués en entier : Westminster, Au clair de la lune, Frère Jacques, Ode à la joie…",
+            "Dix boutons ▶ pour les écouter avant de choisir.",
+            "Accueil › détails : la cause du dernier démarrage de la centrale (chute de tension, programme bloqué…) et combien de redémarrages."
+          ],
+          "ou": "Réglages › Mélodies du buzzer ; Accueil › détails"
+        },
+        "en": {
+          "titre": "Well-known tunes, and why the controller restarts",
+          "pourquoi": "Tunes you recognise, and understanding why the controller restarts.",
+          "changements": [
+            "Ten well-known public-domain tunes, played in full: Westminster, Frère Jacques, Ode to Joy…",
+            "Ten ▶ buttons to listen before choosing.",
+            "Home › details: the cause of the controller's last start-up (voltage drop, program stuck…) and how many restarts."
+          ],
+          "ou": "Settings › Buzzer tunes; Home › details"
+        },
+        "it": {
+          "titre": "Melodie famose, e la causa dei riavvii",
+          "pourquoi": "Melodie riconoscibili, e capire perché la centralina si riavvia.",
+          "changements": [
+            "Dieci melodie famose di pubblico dominio, suonate per intero: Westminster, Fra Martino, Inno alla gioia…",
+            "Dieci pulsanti ▶ per ascoltarle prima di scegliere.",
+            "Home › dettagli: la causa dell'ultimo avvio della centralina (calo di tensione, programma bloccato…) e quanti riavvii."
+          ],
+          "ou": "Impostazioni › Melodie del cicalino; Home › dettagli"
+        },
+        "es": {
+          "titre": "Melodías conocidas, y la causa de los reinicios",
+          "pourquoi": "Melodías reconocibles, y entender por qué se reinicia la centralita.",
+          "changements": [
+            "Diez melodías conocidas de dominio público, completas: Westminster, Martinillo, Himno de la alegría…",
+            "Diez botones ▶ para escucharlas antes de elegir.",
+            "Inicio › detalles: la causa del último arranque de la centralita (caída de tensión, programa bloqueado…) y cuántos reinicios."
+          ],
+          "ou": "Ajustes › Melodías del zumbador; Inicio › detalles"
+        },
+        "de": {
+          "titre": "Bekannte Melodien, und warum die Steuerung neu startet",
+          "pourquoi": "Melodien, die man kennt, und verstehen, warum die Steuerung neu startet.",
+          "changements": [
+            "Zehn bekannte, gemeinfreie Melodien, ganz gespielt: Westminster, Bruder Jakob, Ode an die Freude…",
+            "Zehn ▶-Tasten zum Anhören vor der Wahl.",
+            "Start › Details: die Ursache des letzten Starts der Steuerung (Spannungseinbruch, Programm hängt…) und wie viele Neustarts."
+          ],
+          "ou": "Einstellungen › Summer-Melodien; Start › Details"
+        }
+      }
+    },
+    {
       "version": "2.2.189",
       "date": "2026-12-02",
       "cartes": [
