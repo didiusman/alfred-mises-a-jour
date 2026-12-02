@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.192",
+      "date": "2026-12-02",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Schéma détaillé de l'alimentation et des relais",
+          "pourquoi": "Brancher convertisseur, relais et pompes sans faire redémarrer la centrale.",
+          "changements": [
+            "Plan de câblage : l'alimentation, le convertisseur 5 V et un module relais 4 canaux, fil par fil, avec les sorties."
+          ],
+          "ou": "Aide › Plan de câblage › 13 quinquies"
+        },
+        "en": {
+          "titre": "Detailed power and relay diagram",
+          "pourquoi": "Wire the converter, relays and pumps without restarting the controller.",
+          "changements": [
+            "Wiring plan: power supply, 5 V converter and a 4-channel relay module, wire by wire, with the outputs."
+          ],
+          "ou": "Help › Wiring plan › 13 quinquies"
+        },
+        "it": {
+          "titre": "Schema dettagliato di alimentazione e relè",
+          "pourquoi": "Collegare convertitore, relè e pompe senza far riavviare la centralina.",
+          "changements": [
+            "Schema di cablaggio: alimentazione, convertitore 5 V e un modulo relè a 4 canali, filo per filo, con le uscite."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › 13 quinquies"
+        },
+        "es": {
+          "titre": "Esquema detallado de alimentación y relés",
+          "pourquoi": "Conectar convertidor, relés y bombas sin que la centralita se reinicie.",
+          "changements": [
+            "Plano de cableado: alimentación, convertidor de 5 V y un módulo relé de 4 canales, cable a cable, con las salidas."
+          ],
+          "ou": "Ayuda › Plano de cableado › 13 quinquies"
+        },
+        "de": {
+          "titre": "Detaillierter Plan von Stromversorgung und Relais",
+          "pourquoi": "Wandler, Relais und Pumpen anschließen, ohne dass die Steuerung neu startet.",
+          "changements": [
+            "Schaltplan: Netzteil, 5-V-Wandler und ein 4-Kanal-Relaismodul, Draht für Draht, mit den Ausgängen."
+          ],
+          "ou": "Hilfe › Schaltplan › 13 quinquies"
+        }
+      }
+    },
+    {
       "version": "2.2.191",
       "date": "2026-12-02",
       "cartes": [
