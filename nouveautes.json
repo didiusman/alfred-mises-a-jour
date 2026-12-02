@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.191",
+      "date": "2026-12-02",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le convertisseur 5 V des relais",
+          "pourquoi": "Empêcher la centrale de redémarrer quand les relais s'allument.",
+          "changements": [
+            "Plan de câblage : schéma d'un convertisseur 12 V → 5 V pour les bobines des relais, fil par fil."
+          ],
+          "ou": "Aide › Plan de câblage › 13 quater"
+        },
+        "en": {
+          "titre": "The 5 V converter for the relays",
+          "pourquoi": "Stop the controller restarting when the relays switch on.",
+          "changements": [
+            "Wiring plan: a 12 V → 5 V converter for the relay coils, wire by wire."
+          ],
+          "ou": "Help › Wiring plan › 13 quater"
+        },
+        "it": {
+          "titre": "Il convertitore 5 V dei relè",
+          "pourquoi": "Evitare che la centralina si riavvii quando i relè scattano.",
+          "changements": [
+            "Schema di cablaggio: un convertitore 12 V → 5 V per le bobine dei relè, filo per filo."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › 13 quater"
+        },
+        "es": {
+          "titre": "El convertidor de 5 V de los relés",
+          "pourquoi": "Evitar que la centralita se reinicie cuando los relés se activan.",
+          "changements": [
+            "Plano de cableado: un convertidor 12 V → 5 V para las bobinas de los relés, cable a cable."
+          ],
+          "ou": "Ayuda › Plano de cableado › 13 quater"
+        },
+        "de": {
+          "titre": "Der 5-V-Wandler der Relais",
+          "pourquoi": "Verhindern, dass die Steuerung beim Schalten der Relais neu startet.",
+          "changements": [
+            "Schaltplan: ein 12-V-→-5-V-Wandler für die Relaisspulen, Draht für Draht."
+          ],
+          "ou": "Hilfe › Schaltplan › 13 quater"
+        }
+      }
+    },
+    {
       "version": "2.2.190",
       "date": "2026-12-02",
       "cartes": [
