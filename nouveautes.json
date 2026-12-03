@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.195",
+      "date": "2026-12-03",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le plan de câblage refait",
+          "pourquoi": "Brancher la centrale pas à pas, même en débutant.",
+          "changements": [
+            "Un chapitre par élément : alimentations, relais, vannes, les deux pompes, compteur d'eau, flotteurs, capteurs, écran, boutons, voyants, buzzer, radio.",
+            "Les deux convertisseurs (9 V et 5 V), les deux montages du capteur d'humidité et une vue « tout branché »."
+          ],
+          "ou": "Aide › Plan de câblage"
+        },
+        "en": {
+          "titre": "The wiring plan redone",
+          "pourquoi": "Wire the control unit step by step, even as a beginner.",
+          "changements": [
+            "One chapter per part: power, relays, valves, both pumps, water meter, floats, sensors, screen, buttons, lights, buzzer, radio.",
+            "The two converters (9 V and 5 V), both moisture sensor set-ups and an “everything connected” view."
+          ],
+          "ou": "Help › Wiring plan"
+        },
+        "it": {
+          "titre": "Lo schema di cablaggio rifatto",
+          "pourquoi": "Collegare la centralina passo per passo, anche da principiante.",
+          "changements": [
+            "Un capitolo per elemento: alimentazioni, relè, valvole, le due pompe, contatore, galleggianti, sensori, schermo, pulsanti, spie, buzzer, radio.",
+            "I due convertitori (9 V e 5 V), i due montaggi del sensore di umidità e una vista «tutto collegato»."
+          ],
+          "ou": "Aiuto › Schema di cablaggio"
+        },
+        "es": {
+          "titre": "El plano de cableado rehecho",
+          "pourquoi": "Conectar la central paso a paso, incluso de principiante.",
+          "changements": [
+            "Un capítulo por elemento: alimentaciones, relés, válvulas, las dos bombas, contador, flotadores, sensores, pantalla, botones, pilotos, zumbador, radio.",
+            "Los dos convertidores (9 V y 5 V), los dos montajes del sensor de humedad y una vista «todo conectado»."
+          ],
+          "ou": "Ayuda › Plano de cableado"
+        },
+        "de": {
+          "titre": "Der Schaltplan neu gemacht",
+          "pourquoi": "Die Zentrale Schritt für Schritt anschließen, auch als Anfänger.",
+          "changements": [
+            "Ein Kapitel pro Bauteil: Strom, Relais, Ventile, beide Pumpen, Wasserzähler, Schwimmer, Sensoren, Anzeige, Tasten, Leuchten, Summer, Funk.",
+            "Die zwei Wandler (9 V und 5 V), beide Aufbauten des Feuchtesensors und eine Ansicht „alles angeschlossen“."
+          ],
+          "ou": "Hilfe › Schaltplan"
+        }
+      }
+    },
+    {
       "version": "2.2.194",
       "date": "2026-12-02",
       "cartes": [
