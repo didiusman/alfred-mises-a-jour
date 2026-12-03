@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.196",
+      "date": "2026-12-03",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plus de place à l'horizontale, sonde de terre plus claire",
+          "pourquoi": "Voir la page en entier sur un téléphone tenu à l'horizontale.",
+          "changements": [
+            "À l'horizontale, les onglets du bas se replient : une petite languette les sort. La barre du haut part avec la page.",
+            "Tester avant de démarrer : la sonde de terre est sur la broche 47, et la page dit si elle est décochée ou ne répond pas."
+          ],
+          "ou": "Réglages › Tester avant de démarrer"
+        },
+        "en": {
+          "titre": "More room in landscape, clearer soil probe",
+          "pourquoi": "See the whole page on a phone held sideways.",
+          "changements": [
+            "In landscape, the bottom tabs fold away: a small tab brings them back. The top bar scrolls with the page.",
+            "Test before starting: the soil probe is on pin 47, and the page says if it is unticked or not answering."
+          ],
+          "ou": "Settings › Test before starting"
+        },
+        "it": {
+          "titre": "Più spazio in orizzontale, sonda del terreno più chiara",
+          "pourquoi": "Vedere tutta la pagina con il telefono in orizzontale.",
+          "changements": [
+            "In orizzontale le schede in basso si ripiegano: una linguetta le fa uscire. La barra in alto scorre con la pagina.",
+            "Prova prima di iniziare: la sonda del terreno è sul pin 47 e la pagina dice se non è spuntata o non risponde."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare"
+        },
+        "es": {
+          "titre": "Más espacio en horizontal, sonda de suelo más clara",
+          "pourquoi": "Ver toda la página con el teléfono en horizontal.",
+          "changements": [
+            "En horizontal, las pestañas de abajo se pliegan: una lengüeta las saca. La barra de arriba se desplaza con la página.",
+            "Probar antes de empezar: la sonda de suelo está en el pin 47 y la página dice si está sin marcar o no responde."
+          ],
+          "ou": "Ajustes › Probar antes de empezar"
+        },
+        "de": {
+          "titre": "Mehr Platz im Querformat, klarerer Bodenfühler",
+          "pourquoi": "Die ganze Seite sehen, wenn das Handy quer liegt.",
+          "changements": [
+            "Im Querformat klappen die unteren Reiter weg: eine kleine Lasche holt sie zurück. Die obere Leiste scrollt mit.",
+            "Vor dem Start testen: der Bodenfühler ist an Pin 47, und die Seite sagt, ob er nicht angehakt ist oder nicht antwortet."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen"
+        }
+      }
+    },
+    {
       "version": "2.2.195",
       "date": "2026-12-03",
       "cartes": [
