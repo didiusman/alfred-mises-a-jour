@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.197",
+      "date": "2026-12-03",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les relais au choix, un bouton Reset, tout le matériel",
+          "pourquoi": "Brancher les appareils sur les relais qu'on veut, et dire à Alfred ce qui est branché.",
+          "changements": [
+            "Tester avant de démarrer › Les relais : chaque zone et chaque pompe sur le relais de votre choix, sans recâbler.",
+            "Un bouton Reset sur l'accueil : comme le bouton rouge de la centrale.",
+            "Mon matériel : sonde extérieure, compteur d'eau, pompe à engrais et radio du courrier se décochent ; la centrale les oublie."
+          ],
+          "ou": "Réglages › Tester avant de démarrer"
+        },
+        "en": {
+          "titre": "Relays of your choice, a Reset button, all the hardware",
+          "pourquoi": "Wire devices to the relays you want, and tell Alfred what is connected.",
+          "changements": [
+            "Test before starting › The relays: each zone and each pump on the relay you choose, without rewiring.",
+            "A Reset button on the home page: like the red button on the control unit.",
+            "My hardware: outdoor probe, water meter, fertiliser pump and mail radio can be unticked; the control unit forgets them."
+          ],
+          "ou": "Settings › Test before starting"
+        },
+        "it": {
+          "titre": "Relè a scelta, un pulsante Reset, tutto l'hardware",
+          "pourquoi": "Collegare gli apparecchi ai relè che si vuole e dire ad Alfred cosa è collegato.",
+          "changements": [
+            "Prova prima di iniziare › I relè: ogni zona e ogni pompa sul relè scelto, senza ricablare.",
+            "Un pulsante Reset nella home: come il pulsante rosso della centralina.",
+            "Il mio hardware: sonda esterna, contatore, pompa del concime e radio della posta si possono togliere; la centralina li ignora."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare"
+        },
+        "es": {
+          "titre": "Relés a elegir, un botón Reset, todo el material",
+          "pourquoi": "Conectar los aparatos a los relés que se quiera y decir a Alfred qué está conectado.",
+          "changements": [
+            "Probar antes de empezar › Los relés: cada zona y cada bomba en el relé que elija, sin recablear.",
+            "Un botón Reset en el inicio: como el botón rojo de la central.",
+            "Mi material: sonda exterior, contador de agua, bomba de abono y radio del correo se pueden desmarcar; la central los olvida."
+          ],
+          "ou": "Ajustes › Probar antes de empezar"
+        },
+        "de": {
+          "titre": "Relais nach Wahl, eine Reset-Taste, die ganze Hardware",
+          "pourquoi": "Geräte an beliebige Relais anschließen und Alfred sagen, was angeschlossen ist.",
+          "changements": [
+            "Vor dem Start testen › Die Relais: jede Zone und jede Pumpe am gewünschten Relais, ohne neu zu verdrahten.",
+            "Eine Reset-Taste auf der Startseite: wie die rote Taste der Zentrale.",
+            "Meine Hardware: Außenfühler, Wasserzähler, Düngerpumpe und Post-Funk lassen sich abwählen; die Zentrale ignoriert sie."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen"
+        }
+      }
+    },
+    {
       "version": "2.2.196",
       "date": "2026-12-03",
       "cartes": [
