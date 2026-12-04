@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.202",
+      "date": "2026-12-05",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'aide remise à jour",
+          "pourquoi": "L'aide décrivait encore Alfred d'il y a un mois.",
+          "changements": [
+            "Le manuel de la centrale explique tout ce qui est arrivé en décembre : Tester avant de démarrer, Mes sorties, le bilan de l'eau, le climat sur 30 jours…",
+            "Le plan de câblage dit où régler les vannes et les pompes : Tester avant de démarrer › Mes sorties.",
+            "Le mode d'emploi suit les trois onglets et le bonhomme en haut."
+          ],
+          "ou": "Aide"
+        },
+        "en": {
+          "titre": "Help brought up to date",
+          "pourquoi": "The help still described Alfred as it was a month ago.",
+          "changements": [
+            "The control unit manual explains everything that arrived in December: Test before starting, My outputs, the water report, 30 days of climate…",
+            "The wiring plan says where to set the valves and pumps: Test before starting › My outputs.",
+            "The user guide follows the three tabs and the person icon at the top."
+          ],
+          "ou": "Help"
+        },
+        "it": {
+          "titre": "L'aiuto aggiornato",
+          "pourquoi": "L'aiuto descriveva ancora l'Alfred di un mese fa.",
+          "changements": [
+            "Il manuale della centralina spiega tutto ciò che è arrivato a dicembre: Prova prima di iniziare, Le mie uscite, il bilancio dell'acqua, il clima su 30 giorni…",
+            "Lo schema di cablaggio dice dove regolare valvole e pompe: Prova prima di iniziare › Le mie uscite.",
+            "Le istruzioni seguono le tre schede e l'omino in alto."
+          ],
+          "ou": "Aiuto"
+        },
+        "es": {
+          "titre": "La ayuda al día",
+          "pourquoi": "La ayuda aún describía el Alfred de hace un mes.",
+          "changements": [
+            "El manual de la central explica todo lo que llegó en diciembre: Probar antes de empezar, Mis salidas, el balance del agua, el clima de 30 días…",
+            "El esquema de cableado dice dónde ajustar las válvulas y las bombas: Probar antes de empezar › Mis salidas.",
+            "El modo de empleo sigue las tres pestañas y el muñeco de arriba."
+          ],
+          "ou": "Ayuda"
+        },
+        "de": {
+          "titre": "Die Hilfe auf dem neuesten Stand",
+          "pourquoi": "Die Hilfe beschrieb noch den Alfred von vor einem Monat.",
+          "changements": [
+            "Das Handbuch der Zentrale erklärt alles, was im Dezember dazukam: Vor dem Start testen, Meine Ausgänge, die Wasserbilanz, 30 Tage Klima…",
+            "Der Schaltplan sagt, wo Ventile und Pumpen eingestellt werden: Vor dem Start testen › Meine Ausgänge.",
+            "Die Bedienungsanleitung folgt den drei Reitern und dem Männchen oben."
+          ],
+          "ou": "Hilfe"
+        }
+      }
+    },
+    {
       "version": "2.2.201",
       "date": "2026-12-04",
       "cartes": [
