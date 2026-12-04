@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.201",
+      "date": "2026-12-04",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les réglages s'enregistrent de nouveau",
+          "pourquoi": "La mémoire des réglages était pleine : certaines modifications étaient perdues au redémarrage.",
+          "changements": [
+            "Tous les réglages d'Alfred sont maintenant gardés dans la mémoire de fichiers, qui a beaucoup plus de place.",
+            "Ils y sont recopiés tout seuls à la mise à jour : rien à refaire, sauf les modifications qui n'avaient pas pu s'enregistrer.",
+            "Si un enregistrement rate quand même, la page le dit."
+          ],
+          "ou": "Aide › À propos : la mémoire des réglages"
+        },
+        "en": {
+          "titre": "Settings are saved again",
+          "pourquoi": "The settings memory was full: some changes were lost on restart.",
+          "changements": [
+            "All of Alfred's settings are now kept in the file memory, which has much more room.",
+            "They are copied there automatically during the update: nothing to redo, except changes that could not be saved.",
+            "If saving still fails, the page says so."
+          ],
+          "ou": "Help › About: the settings memory"
+        },
+        "it": {
+          "titre": "Le impostazioni si salvano di nuovo",
+          "pourquoi": "La memoria delle impostazioni era piena: alcune modifiche andavano perse al riavvio.",
+          "changements": [
+            "Tutte le impostazioni di Alfred sono ora conservate nella memoria dei file, che ha molto più spazio.",
+            "Vi vengono copiate da sole durante l'aggiornamento: niente da rifare, tranne le modifiche che non si erano potute salvare.",
+            "Se un salvataggio fallisce comunque, la pagina lo dice."
+          ],
+          "ou": "Aiuto › Informazioni: la memoria delle impostazioni"
+        },
+        "es": {
+          "titre": "Los ajustes se guardan de nuevo",
+          "pourquoi": "La memoria de ajustes estaba llena: algunos cambios se perdían al reiniciar.",
+          "changements": [
+            "Todos los ajustes de Alfred se guardan ahora en la memoria de archivos, que tiene mucho más espacio.",
+            "Se copian solos durante la actualización: nada que rehacer, salvo los cambios que no se pudieron guardar.",
+            "Si un guardado falla de todos modos, la página lo dice."
+          ],
+          "ou": "Ayuda › Acerca de: la memoria de ajustes"
+        },
+        "de": {
+          "titre": "Einstellungen werden wieder gespeichert",
+          "pourquoi": "Der Einstellungsspeicher war voll: manche Änderungen gingen beim Neustart verloren.",
+          "changements": [
+            "Alle Einstellungen von Alfred liegen jetzt im Dateispeicher, der viel mehr Platz hat.",
+            "Sie werden beim Update automatisch dorthin kopiert: nichts neu einzustellen, außer Änderungen, die nicht gespeichert werden konnten.",
+            "Schlägt das Speichern trotzdem fehl, sagt es die Seite."
+          ],
+          "ou": "Hilfe › Über: der Einstellungsspeicher"
+        }
+      }
+    },
+    {
       "version": "2.2.200",
       "date": "2026-12-04",
       "cartes": [
