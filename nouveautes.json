@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.199",
+      "date": "2026-12-04",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Vos réglages restent enregistrés",
+          "pourquoi": "Depuis la version d'avant, la mémoire des réglages d'Alfred était pleine : certains changements disparaissaient au redémarrage.",
+          "changements": [
+            "Le tableau Mes sorties est gardé dans une autre mémoire, plus grande : la place revient aux autres réglages.",
+            "Si Alfred ne peut pas enregistrer un changement, il le dit au lieu de « C'est noté ».",
+            "Refaites une fois les réglages qui n'avaient pas tenu (pompe de la cuve, noms des sorties…)."
+          ],
+          "ou": "Réglages › Tester avant de démarrer ; Aide › À propos (mémoire des réglages)"
+        },
+        "en": {
+          "titre": "Your settings stay saved",
+          "pourquoi": "Since the previous version, Alfred's settings memory was full: some changes disappeared at restart.",
+          "changements": [
+            "The My outputs table is kept in another, larger memory: the space goes back to the other settings.",
+            "If Alfred cannot save a change, it says so instead of \"Noted\".",
+            "Redo once the settings that did not stick (tank pump, output names…)."
+          ],
+          "ou": "Settings › Test before starting; Help › About (settings memory)"
+        },
+        "it": {
+          "titre": "Le impostazioni restano salvate",
+          "pourquoi": "Dalla versione precedente la memoria delle impostazioni di Alfred era piena: alcune modifiche sparivano al riavvio.",
+          "changements": [
+            "La tabella Le mie uscite è conservata in un'altra memoria, più grande: lo spazio torna alle altre impostazioni.",
+            "Se Alfred non riesce a salvare una modifica, lo dice invece di « Fatto ».",
+            "Rifate una volta le impostazioni che non erano rimaste (pompa della cisterna, nomi delle uscite…)."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare; Aiuto › Informazioni (memoria delle impostazioni)"
+        },
+        "es": {
+          "titre": "Tus ajustes quedan guardados",
+          "pourquoi": "Desde la versión anterior, la memoria de ajustes de Alfred estaba llena: algunos cambios desaparecían al reiniciar.",
+          "changements": [
+            "La tabla Mis salidas se guarda en otra memoria, más grande: el espacio vuelve a los demás ajustes.",
+            "Si Alfred no puede guardar un cambio, lo dice en lugar de « Anotado ».",
+            "Vuelve a hacer una vez los ajustes que no se guardaron (bomba del depósito, nombres de las salidas…)."
+          ],
+          "ou": "Ajustes › Probar antes de empezar; Ayuda › Acerca de (memoria de ajustes)"
+        },
+        "de": {
+          "titre": "Ihre Einstellungen bleiben gespeichert",
+          "pourquoi": "Seit der vorigen Version war Alfreds Einstellungsspeicher voll: manche Änderungen verschwanden beim Neustart.",
+          "changements": [
+            "Die Tabelle Meine Ausgänge liegt jetzt in einem anderen, größeren Speicher: der Platz gehört wieder den anderen Einstellungen.",
+            "Kann Alfred eine Änderung nicht speichern, sagt er es statt « Notiert ».",
+            "Stellen Sie einmal neu ein, was nicht gehalten hat (Tankpumpe, Namen der Ausgänge…)."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen; Hilfe › Über (Einstellungsspeicher)"
+        }
+      }
+    },
+    {
       "version": "2.2.198",
       "date": "2026-12-04",
       "cartes": [
