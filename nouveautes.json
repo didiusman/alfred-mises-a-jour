@@ -1,6 +1,75 @@
 {
   "versions": [
     {
+      "version": "2.2.198",
+      "date": "2026-12-04",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Mes sorties : votre câblage, à la croix",
+          "pourquoi": "Dire à Alfred, simplement, ce que commande chaque relais ou MOSFET de la centrale.",
+          "changements": [
+            "Tester avant de démarrer › Mes sorties : un tableau, une ligne par sortie, une croix pour ce qu'elle commande (une zone, la pompe de la cuve, la pompe à engrais).",
+            "Chaque ligne a ses réglages : le numéro écrit sur le module, un nom, la broche, relais ou MOSFET, 5 ou 12 V. Jusqu'à 20 sorties.",
+            "Une zone peut commander plusieurs sorties (sa vanne et une lumière, par exemple).",
+            "Tester allume une sortie 3 secondes ; la fiche s'imprime pour le couvercle du boîtier.",
+            "Le bouton Reset éteint aussi le voyant de la cuve qui clignote (l'eau ne coule pas, ou fuite) ; il revient si le problème est toujours là."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Mes sorties"
+        },
+        "en": {
+          "titre": "My outputs: your wiring, with crosses",
+          "pourquoi": "Tell Alfred simply what each relay or MOSFET of the control unit drives.",
+          "changements": [
+            "Test before starting › My outputs: a table, one row per output, a cross for what it drives (a zone, the tank pump, the fertiliser pump).",
+            "Each row has its own settings: the number written on the module, a name, the pin, relay or MOSFET, 5 or 12 V. Up to 20 outputs.",
+            "A zone can drive several outputs (its valve and a light, for example).",
+            "Test switches an output on for 3 seconds; the sheet prints for the lid of the box.",
+            "The Reset button also stops the blinking tank light (no water flowing, or a leak); it comes back if the problem is still there."
+          ],
+          "ou": "Settings › Test before starting › My outputs"
+        },
+        "it": {
+          "titre": "Le mie uscite: il vostro cablaggio, a crocette",
+          "pourquoi": "Dire ad Alfred, semplicemente, cosa comanda ogni relè o MOSFET della centralina.",
+          "changements": [
+            "Prova prima di iniziare › Le mie uscite: una tabella, una riga per uscita, una croce per cosa comanda (una zona, la pompa del serbatoio, la pompa del concime).",
+            "Ogni riga ha le sue impostazioni: il numero scritto sul modulo, un nome, il pin, relè o MOSFET, 5 o 12 V. Fino a 20 uscite.",
+            "Una zona può comandare più uscite (la sua valvola e una luce, per esempio).",
+            "Provare accende un'uscita per 3 secondi; la scheda si stampa per il coperchio della scatola.",
+            "Il pulsante Reset spegne anche la spia del serbatoio che lampeggia (l'acqua non scorre, o perdita); ritorna se il problema c'è ancora."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Le mie uscite"
+        },
+        "es": {
+          "titre": "Mis salidas: su cableado, con cruces",
+          "pourquoi": "Decir a Alfred, sencillamente, lo que manda cada relé o MOSFET de la central.",
+          "changements": [
+            "Probar antes de empezar › Mis salidas: una tabla, una fila por salida, una cruz para lo que manda (una zona, la bomba del depósito, la bomba de abono).",
+            "Cada fila tiene sus ajustes: el número escrito en el módulo, un nombre, el pin, relé o MOSFET, 5 o 12 V. Hasta 20 salidas.",
+            "Una zona puede mandar varias salidas (su válvula y una luz, por ejemplo).",
+            "Probar enciende una salida 3 segundos; la ficha se imprime para la tapa de la caja.",
+            "El botón Reset también apaga el piloto del depósito que parpadea (el agua no corre, o fuga); vuelve si el problema sigue."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Mis salidas"
+        },
+        "de": {
+          "titre": "Meine Ausgänge: Ihre Verdrahtung, per Kreuz",
+          "pourquoi": "Alfred einfach sagen, was jedes Relais oder jeder MOSFET der Zentrale schaltet.",
+          "changements": [
+            "Vor dem Start testen › Meine Ausgänge: eine Tabelle, eine Zeile pro Ausgang, ein Kreuz für das, was er schaltet (eine Zone, die Tankpumpe, die Düngerpumpe).",
+            "Jede Zeile hat ihre Einstellungen: die Nummer auf dem Modul, einen Namen, den Pin, Relais oder MOSFET, 5 oder 12 V. Bis zu 20 Ausgänge.",
+            "Eine Zone kann mehrere Ausgänge schalten (ihr Ventil und ein Licht, zum Beispiel).",
+            "Testen schaltet einen Ausgang 3 Sekunden ein; das Blatt lässt sich für den Deckel des Gehäuses drucken.",
+            "Die Reset-Taste stoppt auch die blinkende Tankleuchte (kein Wasserfluss oder Leck); sie kommt wieder, wenn das Problem noch besteht."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Meine Ausgänge"
+        }
+      }
+    },
+    {
       "version": "2.2.197",
       "date": "2026-12-03",
       "cartes": [
