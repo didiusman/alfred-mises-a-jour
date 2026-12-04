@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.200",
+      "date": "2026-12-04",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le climat de 30 jours, et le nombre d'arrosages",
+          "pourquoi": "Voir comment le boîtier et le dehors ont varié, et combien de fois chaque zone a arrosé.",
+          "changements": [
+            "Climat et lumière : la température et l'humidité dans le boîtier et dehors, et la lumière, notées tous les quarts d'heure pendant 30 jours.",
+            "Une courbe sur 24 heures, 7 jours ou 30 jours, le plus bas et le plus haut de chaque jour, et un fichier à ouvrir dans un tableur.",
+            "Bilan de l'eau : le nombre d'arrosages de chaque zone, jour par jour sur 30 jours."
+          ],
+          "ou": "Réglages › Climat et lumière ; Réglages › Bilan de l'eau et débit"
+        },
+        "en": {
+          "titre": "30 days of climate, and the number of waterings",
+          "pourquoi": "See how the box and the outside changed, and how many times each zone watered.",
+          "changements": [
+            "Climate and light: temperature and humidity inside the box and outside, and the light, recorded every quarter hour for 30 days.",
+            "A curve over 24 hours, 7 days or 30 days, each day's lowest and highest, and a file to open in a spreadsheet.",
+            "Water balance: the number of waterings of each zone, day by day over 30 days."
+          ],
+          "ou": "Settings › Climate and light; Settings › Water balance and flow"
+        },
+        "it": {
+          "titre": "Il clima di 30 giorni e il numero di irrigazioni",
+          "pourquoi": "Vedere come sono cambiati la scatola e l'esterno, e quante volte ogni zona ha irrigato.",
+          "changements": [
+            "Clima e luce: temperatura e umidità nella scatola e fuori, e la luce, annotate ogni quarto d'ora per 30 giorni.",
+            "Una curva su 24 ore, 7 giorni o 30 giorni, il minimo e il massimo di ogni giorno, e un file da aprire in un foglio di calcolo.",
+            "Bilancio dell'acqua: il numero di irrigazioni di ogni zona, giorno per giorno su 30 giorni."
+          ],
+          "ou": "Impostazioni › Clima e luce; Impostazioni › Bilancio dell'acqua e portata"
+        },
+        "es": {
+          "titre": "El clima de 30 días y el número de riegos",
+          "pourquoi": "Ver cómo han variado la caja y el exterior, y cuántas veces ha regado cada zona.",
+          "changements": [
+            "Clima y luz: la temperatura y la humedad dentro de la caja y fuera, y la luz, anotadas cada cuarto de hora durante 30 días.",
+            "Una curva de 24 horas, 7 días o 30 días, el mínimo y el máximo de cada día, y un archivo para abrir en una hoja de cálculo.",
+            "Balance del agua: el número de riegos de cada zona, día a día durante 30 días."
+          ],
+          "ou": "Ajustes › Clima y luz; Ajustes › Balance del agua y caudal"
+        },
+        "de": {
+          "titre": "30 Tage Klima und die Zahl der Bewässerungen",
+          "pourquoi": "Sehen, wie sich Gehäuse und Außen verändert haben und wie oft jede Zone bewässert hat.",
+          "changements": [
+            "Klima und Licht: Temperatur und Luftfeuchte im Gehäuse und draußen sowie das Licht, 30 Tage lang jede Viertelstunde notiert.",
+            "Eine Kurve über 24 Stunden, 7 Tage oder 30 Tage, Tiefst- und Höchstwert jedes Tages und eine Datei für die Tabellenkalkulation.",
+            "Wasserbilanz: die Zahl der Bewässerungen jeder Zone, Tag für Tag über 30 Tage."
+          ],
+          "ou": "Einstellungen › Klima und Licht; Einstellungen › Wasserbilanz und Durchfluss"
+        }
+      }
+    },
+    {
       "version": "2.2.199",
       "date": "2026-12-04",
       "cartes": [
