@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.204",
+      "date": "2026-12-05",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Recharger une page la rouvre là où vous étiez",
+          "pourquoi": "Quand on rechargeait une page, les parties ouvertes des Réglages se refermaient et on repartait du haut.",
+          "changements": [
+            "Ouvrir une partie (Centrale, Eau, Alertes…) met son nom dans l'adresse de la page.",
+            "Recharger la page rouvre cette partie et vous y amène.",
+            "Le bouton retour mène toujours à la page d'avant."
+          ],
+          "ou": "Réglages, et toutes les parties qui s'ouvrent sur place"
+        },
+        "en": {
+          "titre": "Reloading a page takes you back where you were",
+          "pourquoi": "When you reloaded a page, the open parts of Settings closed and you started again from the top.",
+          "changements": [
+            "Opening a part (Control unit, Water, Alerts…) puts its name in the page address.",
+            "Reloading the page opens that part again and takes you to it.",
+            "The back button still goes to the previous page."
+          ],
+          "ou": "Settings, and every part that opens in place"
+        },
+        "it": {
+          "titre": "Ricaricare una pagina la riapre dove eravate",
+          "pourquoi": "Quando si ricaricava una pagina, le parti aperte delle Impostazioni si chiudevano e si ripartiva dall'alto.",
+          "changements": [
+            "Aprire una parte (Centralina, Acqua, Avvisi…) mette il suo nome nell'indirizzo della pagina.",
+            "Ricaricare la pagina riapre quella parte e vi ci porta.",
+            "Il pulsante indietro porta sempre alla pagina precedente."
+          ],
+          "ou": "Impostazioni, e tutte le parti che si aprono sul posto"
+        },
+        "es": {
+          "titre": "Recargar una página la vuelve a abrir donde estaba",
+          "pourquoi": "Al recargar una página, las partes abiertas de los Ajustes se cerraban y se volvía a empezar desde arriba.",
+          "changements": [
+            "Abrir una parte (Central, Agua, Alertas…) pone su nombre en la dirección de la página.",
+            "Recargar la página vuelve a abrir esa parte y le lleva a ella.",
+            "El botón atrás sigue llevando a la página anterior."
+          ],
+          "ou": "Ajustes, y todas las partes que se abren en el sitio"
+        },
+        "de": {
+          "titre": "Neu laden öffnet die Seite dort, wo Sie waren",
+          "pourquoi": "Beim Neuladen einer Seite schlossen sich die geöffneten Teile der Einstellungen, und man begann wieder oben.",
+          "changements": [
+            "Ein geöffneter Teil (Zentrale, Wasser, Meldungen…) steht mit seinem Namen in der Adresse der Seite.",
+            "Neu laden öffnet diesen Teil wieder und bringt Sie dorthin.",
+            "Die Zurück-Taste führt weiterhin zur vorherigen Seite."
+          ],
+          "ou": "Einstellungen und alle Teile, die sich an Ort und Stelle öffnen"
+        }
+      }
+    },
+    {
       "version": "2.2.203",
       "date": "2026-12-05",
       "cartes": [
