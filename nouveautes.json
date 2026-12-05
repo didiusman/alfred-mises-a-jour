@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.209",
+      "date": "2026-12-05",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred répond de nouveau tout de suite",
+          "pourquoi": "Alfred restait bloqué jusqu'à 24 secondes en attendant la météo, et sa mémoire était presque pleine : le téléphone ne recevait plus rien.",
+          "changements": [
+            "La météo se lit à part : Alfred n'attend plus.",
+            "Plus de Bluetooth : il prenait un tiers de la mémoire d'Alfred et ne servait plus.",
+            "Le téléphone attend la réponse d'Alfred avant de lui redemander.",
+            "La barre de la mise à jour avance pendant l'installation."
+          ],
+          "ou": "Toutes les pages"
+        },
+        "en": {
+          "titre": "Alfred answers straight away again",
+          "pourquoi": "Alfred stayed stuck for up to 24 seconds waiting for the weather, and its memory was almost full: the phone got nothing.",
+          "changements": [
+            "The weather is read on the side: Alfred no longer waits.",
+            "No more Bluetooth: it took a third of Alfred's memory and was no longer used.",
+            "The phone waits for Alfred's answer before asking again.",
+            "The update bar moves during the installation."
+          ],
+          "ou": "Every page"
+        },
+        "it": {
+          "titre": "Alfred risponde di nuovo subito",
+          "pourquoi": "Alfred restava bloccato fino a 24 secondi aspettando il meteo, e la sua memoria era quasi piena: il telefono non riceveva più nulla.",
+          "changements": [
+            "Il meteo si legge a parte: Alfred non aspetta più.",
+            "Niente più Bluetooth: prendeva un terzo della memoria di Alfred e non serviva più.",
+            "Il telefono aspetta la risposta di Alfred prima di richiedere.",
+            "La barra dell'aggiornamento avanza durante l'installazione."
+          ],
+          "ou": "Tutte le pagine"
+        },
+        "es": {
+          "titre": "Alfred vuelve a responder enseguida",
+          "pourquoi": "Alfred se quedaba bloqueado hasta 24 segundos esperando el tiempo, y su memoria estaba casi llena: el teléfono ya no recibía nada.",
+          "changements": [
+            "El tiempo se lee aparte: Alfred ya no espera.",
+            "Sin Bluetooth: ocupaba un tercio de la memoria de Alfred y ya no se usaba.",
+            "El teléfono espera la respuesta de Alfred antes de volver a pedir.",
+            "La barra de la actualización avanza durante la instalación."
+          ],
+          "ou": "Todas las páginas"
+        },
+        "de": {
+          "titre": "Alfred antwortet wieder sofort",
+          "pourquoi": "Alfred blieb bis zu 24 Sekunden hängen, während er auf das Wetter wartete, und sein Speicher war fast voll: Das Telefon bekam nichts mehr.",
+          "changements": [
+            "Das Wetter wird nebenbei gelesen: Alfred wartet nicht mehr.",
+            "Kein Bluetooth mehr: Es belegte ein Drittel von Alfreds Speicher und wurde nicht mehr genutzt.",
+            "Das Telefon wartet auf Alfreds Antwort, bevor es erneut fragt.",
+            "Der Balken der Aktualisierung bewegt sich während der Installation."
+          ],
+          "ou": "Alle Seiten"
+        }
+      }
+    },
+    {
       "version": "2.2.208",
       "date": "2026-12-05",
       "cartes": [
