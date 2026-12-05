@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.206",
+      "date": "2026-12-05",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Tester avant de démarrer répond tout de suite",
+          "pourquoi": "Sur un vrai boîtier, la page ramait jusqu'à ne plus rien montrer : Alfred attend la centrale à chaque appui, et la page lui redemandait tout avant qu'il ait fini.",
+          "changements": [
+            "Un interrupteur bascule dès qu'on le touche ; s'il revient en arrière, c'est qu'Alfred a refusé l'ordre.",
+            "La page attend la réponse d'Alfred avant de lui redemander où en sont les essais.",
+            "Rien ne se redessine quand rien n'a changé."
+          ],
+          "ou": "Appareils, Tester avant de démarrer"
+        },
+        "en": {
+          "titre": "Test before starting responds right away",
+          "pourquoi": "On a real device the page lagged until it showed nothing at all: Alfred waits for the control unit on every tap, and the page asked again for everything before he had finished.",
+          "changements": [
+            "A switch flips as soon as you touch it; if it goes back, Alfred refused the order.",
+            "The page waits for Alfred's answer before asking him again how the tests are going.",
+            "Nothing is redrawn when nothing has changed."
+          ],
+          "ou": "Devices, Test before starting"
+        },
+        "it": {
+          "titre": "Prova prima di iniziare risponde subito",
+          "pourquoi": "Su un vero apparecchio la pagina rallentava fino a non mostrare più nulla: Alfred aspetta la centralina a ogni tocco, e la pagina gli richiedeva tutto prima che avesse finito.",
+          "changements": [
+            "Un interruttore scatta appena lo si tocca; se torna indietro, Alfred ha rifiutato il comando.",
+            "La pagina aspetta la risposta di Alfred prima di richiedergli a che punto sono le prove.",
+            "Niente viene ridisegnato quando niente è cambiato."
+          ],
+          "ou": "Apparecchi, Prova prima di iniziare"
+        },
+        "es": {
+          "titre": "Probar antes de empezar responde al instante",
+          "pourquoi": "En un aparato real la página se volvía lenta hasta no mostrar nada: Alfred espera a la central en cada toque, y la página se lo volvía a pedir todo antes de que terminara.",
+          "changements": [
+            "Un interruptor cambia en cuanto se toca; si vuelve atrás, Alfred rechazó la orden.",
+            "La página espera la respuesta de Alfred antes de volver a preguntarle cómo van las pruebas.",
+            "No se vuelve a dibujar nada cuando nada ha cambiado."
+          ],
+          "ou": "Aparatos, Probar antes de empezar"
+        },
+        "de": {
+          "titre": "Vor dem Start testen reagiert sofort",
+          "pourquoi": "Auf einem echten Gerät wurde die Seite so langsam, dass sie nichts mehr zeigte: Alfred wartet bei jedem Tippen auf die Zentrale, und die Seite fragte ihn alles erneut, bevor er fertig war.",
+          "changements": [
+            "Ein Schalter springt um, sobald man ihn berührt; springt er zurück, hat Alfred den Befehl abgelehnt.",
+            "Die Seite wartet auf Alfreds Antwort, bevor sie ihn erneut nach dem Stand der Tests fragt.",
+            "Nichts wird neu gezeichnet, wenn sich nichts geändert hat."
+          ],
+          "ou": "Geräte, Vor dem Start testen"
+        }
+      }
+    },
+    {
       "version": "2.2.205",
       "date": "2026-12-05",
       "cartes": [
