@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.203",
+      "date": "2026-12-05",
+      "cartes": [
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred Jardin, la version légère d'Alfred Central",
+          "pourquoi": "Alfred Jardin doit avoir les mêmes réglages qu'Alfred Central, en plus simple : 3 zones, une pompe et 3 électrovannes.",
+          "changements": [
+            "Tester avant de démarrer arrive sur Alfred Jardin : la pompe, les 3 vannes, le ventilateur, l'engrais, les capteurs et les 4 boutons, un par un.",
+            "Le bilan de l'eau et le climat sur 30 jours sont aussi dans ses Réglages.",
+            "3 zones au plus : un boîtier réglé sur plus de zones en garde 3."
+          ],
+          "ou": "Réglages › Tester avant de démarrer ; Réglages › Bilan de l'eau et débit ; Réglages › Climat et lumière"
+        },
+        "en": {
+          "titre": "Alfred Jardin, the light version of Alfred Central",
+          "pourquoi": "Alfred Jardin should have the same settings as Alfred Central, made simpler: 3 zones, one pump and 3 solenoid valves.",
+          "changements": [
+            "Test before starting comes to Alfred Jardin: the pump, the 3 valves, the fan, the fertiliser, the sensors and the 4 buttons, one by one.",
+            "The water balance and 30 days of climate are in its Settings too.",
+            "3 zones at most: a box set to more zones keeps 3."
+          ],
+          "ou": "Settings › Test before starting; Settings › Water balance and flow; Settings › Climate and light"
+        },
+        "it": {
+          "titre": "Alfred Jardin, la versione leggera di Alfred Central",
+          "pourquoi": "Alfred Jardin deve avere le stesse impostazioni di Alfred Central, più semplici: 3 zone, una pompa e 3 elettrovalvole.",
+          "changements": [
+            "Prova prima di iniziare arriva su Alfred Jardin: la pompa, le 3 valvole, la ventola, il fertilizzante, i sensori e i 4 pulsanti, uno alla volta.",
+            "Anche il bilancio dell'acqua e il clima su 30 giorni sono nelle sue Impostazioni.",
+            "3 zone al massimo: un box impostato su più zone ne tiene 3."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare; Impostazioni › Bilancio dell'acqua e portata; Impostazioni › Clima e luce"
+        },
+        "es": {
+          "titre": "Alfred Jardin, la versión ligera de Alfred Central",
+          "pourquoi": "Alfred Jardin debe tener los mismos ajustes que Alfred Central, más sencillos: 3 zonas, una bomba y 3 electroválvulas.",
+          "changements": [
+            "Probar antes de empezar llega a Alfred Jardin: la bomba, las 3 válvulas, el ventilador, el abono, los sensores y los 4 botones, uno a uno.",
+            "El balance del agua y el clima de 30 días también están en sus Ajustes.",
+            "3 zonas como máximo: una caja ajustada con más zonas se queda con 3."
+          ],
+          "ou": "Ajustes › Probar antes de empezar; Ajustes › Balance del agua y caudal; Ajustes › Clima y luz"
+        },
+        "de": {
+          "titre": "Alfred Jardin, die leichte Version von Alfred Central",
+          "pourquoi": "Alfred Jardin soll dieselben Einstellungen wie Alfred Central haben, einfacher: 3 Zonen, eine Pumpe und 3 Magnetventile.",
+          "changements": [
+            "Vor dem Start testen kommt zu Alfred Jardin: die Pumpe, die 3 Ventile, der Lüfter, der Dünger, die Sensoren und die 4 Tasten, eins nach dem anderen.",
+            "Die Wasserbilanz und das Klima über 30 Tage sind auch in seinen Einstellungen.",
+            "Höchstens 3 Zonen: ein Gehäuse mit mehr Zonen behält 3."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen; Einstellungen › Wasserbilanz und Durchfluss; Einstellungen › Klima und Licht"
+        }
+      }
+    },
+    {
       "version": "2.2.202",
       "date": "2026-12-05",
       "cartes": [
