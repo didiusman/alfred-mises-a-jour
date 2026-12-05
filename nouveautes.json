@@ -1,6 +1,56 @@
 {
   "versions": [
     {
+      "version": "2.2.210",
+      "date": "2026-12-06",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La cuve pleine est dessinée pleine",
+          "pourquoi": "Le dessin de la cuve n'était rempli qu'aux quatre cinquièmes alors qu'il disait « Pleine ».",
+          "changements": [
+            "Cuve pleine : le dessin est rempli jusqu'en haut."
+          ],
+          "ou": "Accueil et page Eau"
+        },
+        "en": {
+          "titre": "A full tank is drawn full",
+          "pourquoi": "The tank drawing was only four-fifths filled while it said “Full”.",
+          "changements": [
+            "Full tank: the drawing is filled to the top."
+          ],
+          "ou": "Home and Water page"
+        },
+        "it": {
+          "titre": "Il serbatoio pieno è disegnato pieno",
+          "pourquoi": "Il disegno del serbatoio era riempito solo per quattro quinti mentre diceva «Pieno».",
+          "changements": [
+            "Serbatoio pieno: il disegno è riempito fino in cima."
+          ],
+          "ou": "Home e pagina Acqua"
+        },
+        "es": {
+          "titre": "El depósito lleno se dibuja lleno",
+          "pourquoi": "El dibujo del depósito solo estaba lleno en cuatro quintos aunque decía «Lleno».",
+          "changements": [
+            "Depósito lleno: el dibujo se llena hasta arriba."
+          ],
+          "ou": "Inicio y página Agua"
+        },
+        "de": {
+          "titre": "Ein voller Tank wird voll gezeichnet",
+          "pourquoi": "Die Tankzeichnung war nur zu vier Fünfteln gefüllt, obwohl sie „Voll“ anzeigte.",
+          "changements": [
+            "Voller Tank: die Zeichnung ist bis oben gefüllt."
+          ],
+          "ou": "Startseite und Seite Wasser"
+        }
+      }
+    },
+    {
       "version": "2.2.209",
       "date": "2026-12-05",
       "cartes": [
