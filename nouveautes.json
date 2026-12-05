@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.207",
+      "date": "2026-12-05",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La météo de la semaine et le climat sur 30 jours, sous les yeux",
+          "pourquoi": "Depuis le rangement par sujet, la météo de la semaine n'était plus qu'un lien, et le climat sur 30 jours restait replié.",
+          "changements": [
+            "La page Climat montre les 7 jours : le temps, la pluie, le mini et le maxi.",
+            "Le graphique du climat et de la lumière sur 30 jours est ouvert dès l'arrivée.",
+            "« Toute la météo » mène toujours au détail heure par heure, au vent et aux UV."
+          ],
+          "ou": "L'onglet Climat"
+        },
+        "en": {
+          "titre": "The week's weather and 30 days of climate, right in front of you",
+          "pourquoi": "Since the pages were sorted by subject, the week's weather was only a link, and the 30-day climate stayed folded.",
+          "changements": [
+            "The Climate page shows the 7 days: the weather, rain, low and high.",
+            "The 30-day climate and light graph is open as soon as you arrive.",
+            "“All the weather” still leads to hour by hour, wind and UV."
+          ],
+          "ou": "The Climate tab"
+        },
+        "it": {
+          "titre": "Il meteo della settimana e il clima su 30 giorni, sotto gli occhi",
+          "pourquoi": "Da quando le pagine sono ordinate per argomento, il meteo della settimana era solo un link e il clima su 30 giorni restava chiuso.",
+          "changements": [
+            "La pagina Clima mostra i 7 giorni: il tempo, la pioggia, la minima e la massima.",
+            "Il grafico del clima e della luce su 30 giorni è aperto appena si arriva.",
+            "«Tutto il meteo» porta sempre al dettaglio ora per ora, al vento e agli UV."
+          ],
+          "ou": "La scheda Clima"
+        },
+        "es": {
+          "titre": "El tiempo de la semana y el clima de 30 días, a la vista",
+          "pourquoi": "Desde que las páginas se ordenan por tema, el tiempo de la semana era solo un enlace y el clima de 30 días seguía plegado.",
+          "changements": [
+            "La página Clima muestra los 7 días: el tiempo, la lluvia, la mínima y la máxima.",
+            "El gráfico del clima y la luz de 30 días está abierto nada más llegar.",
+            "«Todo el tiempo» sigue llevando al detalle hora a hora, al viento y a los UV."
+          ],
+          "ou": "La pestaña Clima"
+        },
+        "de": {
+          "titre": "Das Wetter der Woche und 30 Tage Klima, direkt im Blick",
+          "pourquoi": "Seit die Seiten nach Themen sortiert sind, war das Wetter der Woche nur noch ein Link, und das Klima über 30 Tage blieb zugeklappt.",
+          "changements": [
+            "Die Seite Klima zeigt die 7 Tage: Wetter, Regen, Tiefst- und Höchstwert.",
+            "Die Grafik von Klima und Licht über 30 Tage ist gleich beim Öffnen aufgeklappt.",
+            "„Das ganze Wetter“ führt weiterhin zu Stunde für Stunde, Wind und UV."
+          ],
+          "ou": "Der Reiter Klima"
+        }
+      }
+    },
+    {
       "version": "2.2.206",
       "date": "2026-12-05",
       "cartes": [
