@@ -1,6 +1,61 @@
 {
   "versions": [
     {
+      "version": "2.2.208",
+      "date": "2026-12-05",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le compteur d'eau mène à ses réglages",
+          "pourquoi": "Les réglages du compteur d'eau étaient bien là, mais dans Tester avant de démarrer, sans chemin depuis la page Eau.",
+          "changements": [
+            "La carte « Compteur d'eau » a un lien « Régler le compteur : impulsions par litre, seuil, délai ».",
+            "Il ouvre Tester avant de démarrer ; une fois les essais commencés, la page va droit au débitmètre."
+          ],
+          "ou": "L'onglet Eau, carte « Compteur d'eau »"
+        },
+        "en": {
+          "titre": "The water meter leads to its settings",
+          "pourquoi": "The water meter settings were there, but in Test before starting, with no way to them from the Water page.",
+          "changements": [
+            "The “Water meter” card has a link “Set up the meter: pulses per litre, threshold, delay”.",
+            "It opens Test before starting; once the tests have begun, the page goes straight to the flow meter."
+          ],
+          "ou": "The Water tab, “Water meter” card"
+        },
+        "it": {
+          "titre": "Il contatore d'acqua porta alle sue regolazioni",
+          "pourquoi": "Le regolazioni del contatore c'erano, ma in Prova prima di iniziare, senza strada dalla pagina Acqua.",
+          "changements": [
+            "La scheda «Contatore d'acqua» ha un link «Regolare il contatore: impulsi per litro, soglia, ritardo».",
+            "Apre Prova prima di iniziare; iniziate le prove, la pagina va dritta al flussimetro."
+          ],
+          "ou": "La scheda Acqua, riquadro «Contatore d'acqua»"
+        },
+        "es": {
+          "titre": "El contador de agua lleva a sus ajustes",
+          "pourquoi": "Los ajustes del contador estaban, pero en Probar antes de empezar, sin camino desde la página Agua.",
+          "changements": [
+            "La tarjeta «Contador de agua» tiene un enlace «Ajustar el contador: impulsos por litro, umbral, retardo».",
+            "Abre Probar antes de empezar; una vez empezadas las pruebas, la página va directa al caudalímetro."
+          ],
+          "ou": "La pestaña Agua, tarjeta «Contador de agua»"
+        },
+        "de": {
+          "titre": "Der Wasserzähler führt zu seinen Einstellungen",
+          "pourquoi": "Die Einstellungen des Wasserzählers gab es, aber unter Vor dem Start testen, ohne Weg von der Seite Wasser.",
+          "changements": [
+            "Die Karte „Wasserzähler“ hat einen Link „Zähler einstellen: Impulse pro Liter, Schwelle, Verzögerung“.",
+            "Er öffnet Vor dem Start testen; sobald die Tests begonnen haben, springt die Seite direkt zum Durchflussmesser."
+          ],
+          "ou": "Der Reiter Wasser, Karte „Wasserzähler“"
+        }
+      }
+    },
+    {
       "version": "2.2.207",
       "date": "2026-12-05",
       "cartes": [
