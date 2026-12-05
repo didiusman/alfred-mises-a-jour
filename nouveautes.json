@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.205",
+      "date": "2026-12-05",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Chaque chose à sa place : un onglet par sujet",
+          "pourquoi": "Les réglages étaient rangés loin de ce qu'ils règlent : l'eau d'un côté, les capteurs de l'autre, tout dans une longue page Réglages.",
+          "changements": [
+            "En bas, cinq onglets : Accueil, Zones, Eau, Climat et Appareils.",
+            "Chaque page montre d'abord ce qui se passe, puis tous ses réglages, juste en dessous.",
+            "« Essayer… » en bas de chaque page ouvre la bonne partie de Tester avant de démarrer.",
+            "Le bonhomme garde ce qui concerne Alfred lui-même : affichage, langue, alertes, Wi-Fi, mise à jour et Aide."
+          ],
+          "ou": "Les onglets en bas de l'écran, et le bonhomme en haut à droite"
+        },
+        "en": {
+          "titre": "Everything in its place: one tab per subject",
+          "pourquoi": "Settings were stored far from what they control: water on one side, sensors on the other, all in one long Settings page.",
+          "changements": [
+            "At the bottom, five tabs: Home, Zones, Water, Climate and Devices.",
+            "Each page first shows what is happening, then all its settings, just below.",
+            "“Try…” at the bottom of each page opens the right part of Test before starting.",
+            "The person icon keeps what concerns Alfred itself: display, language, alerts, Wi-Fi, updates and Help."
+          ],
+          "ou": "The tabs at the bottom of the screen, and the person icon at the top right"
+        },
+        "it": {
+          "titre": "Ogni cosa al suo posto: una scheda per argomento",
+          "pourquoi": "Le impostazioni erano lontane da ciò che regolano: l'acqua da una parte, i sensori dall'altra, tutto in una lunga pagina Impostazioni.",
+          "changements": [
+            "In basso, cinque schede: Home, Zone, Acqua, Clima e Apparecchi.",
+            "Ogni pagina mostra prima cosa succede, poi tutte le sue impostazioni, subito sotto.",
+            "«Provare…» in fondo a ogni pagina apre la parte giusta di Prova prima di iniziare.",
+            "L'omino tiene ciò che riguarda Alfred stesso: aspetto, lingua, avvisi, Wi-Fi, aggiornamento e Aiuto."
+          ],
+          "ou": "Le schede in fondo allo schermo, e l'omino in alto a destra"
+        },
+        "es": {
+          "titre": "Cada cosa en su sitio: una pestaña por tema",
+          "pourquoi": "Los ajustes estaban lejos de lo que regulan: el agua por un lado, los sensores por otro, todo en una larga página de Ajustes.",
+          "changements": [
+            "Abajo, cinco pestañas: Inicio, Zonas, Agua, Clima y Aparatos.",
+            "Cada página muestra primero lo que pasa, y luego todos sus ajustes, justo debajo.",
+            "«Probar…» al final de cada página abre la parte adecuada de Probar antes de empezar.",
+            "El muñeco guarda lo que concierne a Alfred mismo: pantalla, idioma, alertas, Wi-Fi, actualización y Ayuda."
+          ],
+          "ou": "Las pestañas abajo de la pantalla, y el muñeco arriba a la derecha"
+        },
+        "de": {
+          "titre": "Alles an seinem Platz: ein Reiter pro Thema",
+          "pourquoi": "Die Einstellungen lagen weit weg von dem, was sie steuern: Wasser auf der einen Seite, Sensoren auf der anderen, alles auf einer langen Einstellungsseite.",
+          "changements": [
+            "Unten fünf Reiter: Startseite, Zonen, Wasser, Klima und Geräte.",
+            "Jede Seite zeigt zuerst, was gerade passiert, dann direkt darunter alle ihre Einstellungen.",
+            "„Testen…“ unten auf jeder Seite öffnet den passenden Teil von Vor dem Start testen.",
+            "Das Männchen behält, was Alfred selbst betrifft: Darstellung, Sprache, Alarme, WLAN, Update und Hilfe."
+          ],
+          "ou": "Die Reiter unten auf dem Bildschirm und das Männchen oben rechts"
+        }
+      }
+    },
+    {
       "version": "2.2.204",
       "date": "2026-12-05",
       "cartes": [
