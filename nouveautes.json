@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.212",
+      "date": "2026-12-06",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plus de page vide après une mise à jour",
+          "pourquoi": "Un téléphone resté ouvert pendant la mise à jour d'Alfred affichait certaines pages vides, comme celle d'une zone.",
+          "changements": [
+            "La page se recharge toute seule une fois et s'affiche.",
+            "Les modules Wi-Fi : une carte par module, un seul « + Relier un boîtier ».",
+            "La barre du bas reste bien en place sur le téléphone."
+          ],
+          "ou": "Toutes les pages"
+        },
+        "en": {
+          "titre": "No more blank page after an update",
+          "pourquoi": "A phone left open during Alfred's update showed some pages blank, such as a zone's page.",
+          "changements": [
+            "The page reloads by itself once and shows up.",
+            "Wi-Fi modules: one card per module, a single “+ Link a box”.",
+            "The bottom bar stays in place on the phone."
+          ],
+          "ou": "Every page"
+        },
+        "it": {
+          "titre": "Niente più pagine vuote dopo un aggiornamento",
+          "pourquoi": "Un telefono rimasto aperto durante l'aggiornamento di Alfred mostrava alcune pagine vuote, come quella di una zona.",
+          "changements": [
+            "La pagina si ricarica da sola una volta e si mostra.",
+            "Moduli Wi-Fi: una scheda per modulo, un solo «+ Collega un box».",
+            "La barra in basso resta al suo posto sul telefono."
+          ],
+          "ou": "Tutte le pagine"
+        },
+        "es": {
+          "titre": "Ya no hay páginas vacías tras una actualización",
+          "pourquoi": "Un teléfono abierto durante la actualización de Alfred mostraba algunas páginas vacías, como la de una zona.",
+          "changements": [
+            "La página se recarga sola una vez y se muestra.",
+            "Módulos Wi-Fi: una tarjeta por módulo, un solo «+ Enlazar una caja».",
+            "La barra inferior se queda en su sitio en el teléfono."
+          ],
+          "ou": "Todas las páginas"
+        },
+        "de": {
+          "titre": "Keine leere Seite mehr nach einem Update",
+          "pourquoi": "Ein Telefon, das während des Updates von Alfred offen blieb, zeigte manche Seiten leer, etwa die einer Zone.",
+          "changements": [
+            "Die Seite lädt sich einmal von selbst neu und erscheint.",
+            "WLAN-Module: eine Karte pro Modul, nur noch „+ Ein Gerät verbinden“.",
+            "Die untere Leiste bleibt auf dem Telefon an ihrem Platz."
+          ],
+          "ou": "Alle Seiten"
+        }
+      }
+    },
+    {
       "version": "2.2.211",
       "date": "2026-12-06",
       "cartes": [
