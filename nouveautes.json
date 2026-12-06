@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.211",
+      "date": "2026-12-06",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un 3e flotteur : la cuve pleine",
+          "pourquoi": "Avec un flotteur en haut de la cuve, Alfred sait si elle est vraiment pleine ou seulement entamée.",
+          "changements": [
+            "Nouveau niveau : la cuve « entamée », sous le flotteur plein.",
+            "Le flotteur plein se branche sur A15 et se déclare dans Tester avant de démarrer.",
+            "Sans lui, rien ne change."
+          ],
+          "ou": "Accueil, page Eau, Tester avant de démarrer"
+        },
+        "en": {
+          "titre": "A 3rd float: the full tank",
+          "pourquoi": "With a float at the top of the tank, Alfred knows whether it is really full or only partly full.",
+          "changements": [
+            "New level: the tank “partly full”, below the full float.",
+            "The full float is wired to A15 and declared in Test before starting.",
+            "Without it, nothing changes."
+          ],
+          "ou": "Home, Water page, Test before starting"
+        },
+        "it": {
+          "titre": "Un 3° galleggiante: il serbatoio pieno",
+          "pourquoi": "Con un galleggiante in cima al serbatoio, Alfred sa se è davvero pieno o solo parziale.",
+          "changements": [
+            "Nuovo livello: il serbatoio «parziale», sotto il galleggiante del pieno.",
+            "Il galleggiante del pieno si collega ad A15 e si dichiara in Prova prima di iniziare.",
+            "Senza di esso, non cambia nulla."
+          ],
+          "ou": "Home, pagina Acqua, Prova prima di iniziare"
+        },
+        "es": {
+          "titre": "Un 3.er flotador: el depósito lleno",
+          "pourquoi": "Con un flotador arriba del depósito, Alfred sabe si está realmente lleno o solo a medias.",
+          "changements": [
+            "Nuevo nivel: el depósito «a medias», bajo el flotador de lleno.",
+            "El flotador de lleno se conecta a A15 y se declara en Probar antes de empezar.",
+            "Sin él, nada cambia."
+          ],
+          "ou": "Inicio, página Agua, Probar antes de empezar"
+        },
+        "de": {
+          "titre": "Ein 3. Schwimmer: der volle Tank",
+          "pourquoi": "Mit einem Schwimmer oben im Tank weiß Alfred, ob er wirklich voll oder nur teilweise voll ist.",
+          "changements": [
+            "Neuer Stand: der Tank „teilweise voll“, unter dem Voll-Schwimmer.",
+            "Der Voll-Schwimmer kommt an A15 und wird in Vor dem Start testen angemeldet.",
+            "Ohne ihn ändert sich nichts."
+          ],
+          "ou": "Startseite, Seite Wasser, Vor dem Start testen"
+        }
+      }
+    },
+    {
       "version": "2.2.210",
       "date": "2026-12-06",
       "cartes": [
