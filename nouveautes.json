@@ -1,6 +1,67 @@
 {
   "versions": [
     {
+      "version": "2.2.217",
+      "date": "2026-12-08",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une grille pour ranger, et des alertes au calme",
+          "pourquoi": "Didier voulait mettre chaque réglage où il veut, et ne plus être réveillé par les alertes la nuit.",
+          "changements": [
+            "« ↕ Ranger les réglages » ouvre une grille : une croix choisit la place de chaque titre ou réglage dans la page.",
+            "Alertes au calme : coupez toutes les alertes, ou aucune alerte de telle heure à telle heure.",
+            "Les urgences (cuve vide, fuite, boîtier) peuvent passer quand même. Le bilan du matin part toujours."
+          ],
+          "ou": "Réglages"
+        },
+        "en": {
+          "titre": "A grid to arrange, and quiet alerts",
+          "pourquoi": "Didier wanted to put each setting where he likes, and no longer be woken by alerts at night.",
+          "changements": [
+            "\"↕ Arrange settings\" opens a grid: a cross chooses the place of each title or setting on the page.",
+            "Quiet alerts: turn off all alerts, or no alerts from one hour to another.",
+            "Urgent ones (empty tank, leak, enclosure) can still get through. The morning report is always sent."
+          ],
+          "ou": "Settings"
+        },
+        "it": {
+          "titre": "Una griglia per ordinare, e avvisi silenziosi",
+          "pourquoi": "Didier voleva mettere ogni impostazione dove vuole, e non essere più svegliato dagli avvisi di notte.",
+          "changements": [
+            "«↕ Ordina le impostazioni» apre una griglia: una croce sceglie il posto di ogni titolo o impostazione nella pagina.",
+            "Avvisi silenziosi: disattivate tutti gli avvisi, o nessun avviso da un'ora all'altra.",
+            "Le urgenze (serbatoio vuoto, perdita, box) possono passare comunque. Il resoconto del mattino parte sempre."
+          ],
+          "ou": "Impostazioni"
+        },
+        "es": {
+          "titre": "Una cuadrícula para ordenar, y alertas en silencio",
+          "pourquoi": "Didier quería poner cada ajuste donde quiera, y que las alertas no le despierten por la noche.",
+          "changements": [
+            "«↕ Ordenar los ajustes» abre una cuadrícula: una cruz elige el puesto de cada título o ajuste en la página.",
+            "Alertas en silencio: desactive todas las alertas, o ninguna alerta de una hora a otra.",
+            "Las urgencias (depósito vacío, fuga, caja) pueden pasar igualmente. El resumen de la mañana sale siempre."
+          ],
+          "ou": "Ajustes"
+        },
+        "de": {
+          "titre": "Ein Raster zum Ordnen und ruhige Benachrichtigungen",
+          "pourquoi": "Didier wollte jede Einstellung dorthin legen, wo er will, und nachts nicht mehr von Benachrichtigungen geweckt werden.",
+          "changements": [
+            "„↕ Einstellungen ordnen“ öffnet ein Raster: Ein Kreuz wählt den Platz jedes Titels oder jeder Einstellung auf der Seite.",
+            "Ruhige Benachrichtigungen: alle ausschalten oder keine von einer Uhrzeit bis zur anderen.",
+            "Dringendes (Tank leer, Leck, Gehäuse) kann trotzdem durchkommen. Der Morgenbericht wird immer gesendet."
+          ],
+          "ou": "Einstellungen"
+        }
+      }
+    },
+    {
       "version": "2.2.216",
       "date": "2026-12-08",
       "cartes": [
