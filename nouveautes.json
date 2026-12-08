@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.215",
+      "date": "2026-12-08",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Pourquoi deux sites",
+          "pourquoi": "Un nouveau client pouvait se demander pourquoi Alfred a encore un ancien site.",
+          "changements": [
+            "Une bulle, au passage de la souris, explique que l'ancien site reste comme site de secours.",
+            "Sur téléphone, touchez le petit ⓘ sous le lien."
+          ],
+          "ou": "Réglages"
+        },
+        "en": {
+          "titre": "Why two websites",
+          "pourquoi": "A new customer could wonder why Alfred still has an old website.",
+          "changements": [
+            "A bubble, when the mouse passes over, explains that the old website stays as a backup.",
+            "On a phone, touch the small ⓘ under the link."
+          ],
+          "ou": "Settings"
+        },
+        "it": {
+          "titre": "Perché due siti",
+          "pourquoi": "Un nuovo cliente poteva chiedersi perché Alfred ha ancora un vecchio sito.",
+          "changements": [
+            "Una bolla, al passaggio del mouse, spiega che il vecchio sito resta come sito di riserva.",
+            "Sul telefono, toccate la piccola ⓘ sotto il link."
+          ],
+          "ou": "Impostazioni"
+        },
+        "es": {
+          "titre": "Por qué dos sitios",
+          "pourquoi": "Un cliente nuevo podía preguntarse por qué Alfred aún tiene un sitio antiguo.",
+          "changements": [
+            "Una burbuja, al pasar el ratón, explica que el sitio antiguo se queda como sitio de reserva.",
+            "En el teléfono, toque la pequeña ⓘ bajo el enlace."
+          ],
+          "ou": "Ajustes"
+        },
+        "de": {
+          "titre": "Warum zwei Seiten",
+          "pourquoi": "Ein neuer Kunde konnte sich fragen, warum Alfred noch eine alte Seite hat.",
+          "changements": [
+            "Eine Blase beim Überfahren mit der Maus erklärt, dass die alte Seite als Reserve bleibt.",
+            "Auf dem Telefon das kleine ⓘ unter dem Link antippen."
+          ],
+          "ou": "Einstellungen"
+        }
+      }
+    },
+    {
       "version": "2.2.214",
       "date": "2026-12-07",
       "cartes": [
