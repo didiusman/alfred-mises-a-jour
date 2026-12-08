@@ -1,6 +1,128 @@
 {
   "versions": [
     {
+      "version": "2.2.214",
+      "date": "2026-12-07",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Choisir ce que dit le bilan du matin",
+          "pourquoi": "Le bilan du matin se règle maintenant, partie par partie.",
+          "changements": [
+            "Une case à cocher par partie : zones, humidité de la terre, litres, à surveiller, météo, températures, humidité de l'air, lumière, cuve.",
+            "Nouvelle partie « Ce matin » : température du boîtier, de la terre et de dehors, avec la plus basse et la plus haute depuis la veille.",
+            "Un capteur qui n'est pas branché n'est pas proposé."
+          ],
+          "ou": "Réglages, Alertes, Bilan du matin"
+        },
+        "en": {
+          "titre": "Choose what the morning report says",
+          "pourquoi": "The morning report can now be set part by part.",
+          "changements": [
+            "One tick box per part: zones, soil moisture, litres, to keep an eye on, weather, temperatures, air humidity, light, tank.",
+            "New \"This morning\" part: box, soil and outdoor temperature, with the lowest and highest since the day before.",
+            "A sensor that is not connected is not offered."
+          ],
+          "ou": "Settings, Alerts, Morning report"
+        },
+        "it": {
+          "titre": "Scegliere cosa dice il resoconto del mattino",
+          "pourquoi": "Il resoconto del mattino ora si regola parte per parte.",
+          "changements": [
+            "Una casella per parte: zone, umidità del terreno, litri, da controllare, meteo, temperature, umidità dell'aria, luce, serbatoio.",
+            "Nuova parte «Stamattina»: temperatura del box, del terreno ed esterna, con la più bassa e la più alta dal giorno prima.",
+            "Un sensore non collegato non viene proposto."
+          ],
+          "ou": "Impostazioni, Avvisi, Resoconto del mattino"
+        },
+        "es": {
+          "titre": "Elegir lo que dice el resumen de la mañana",
+          "pourquoi": "El resumen de la mañana ahora se ajusta parte por parte.",
+          "changements": [
+            "Una casilla por parte: zonas, humedad de la tierra, litros, a vigilar, tiempo, temperaturas, humedad del aire, luz, depósito.",
+            "Nueva parte «Esta mañana»: temperatura de la caja, de la tierra y exterior, con la más baja y la más alta desde el día anterior.",
+            "Un sensor que no está conectado no se ofrece."
+          ],
+          "ou": "Ajustes, Alertas, Resumen de la mañana"
+        },
+        "de": {
+          "titre": "Wählen, was der Morgenbericht sagt",
+          "pourquoi": "Der Morgenbericht lässt sich jetzt Teil für Teil einstellen.",
+          "changements": [
+            "Ein Kästchen pro Teil: Zonen, Bodenfeuchte, Liter, Im Auge behalten, Wetter, Temperaturen, Luftfeuchte, Licht, Tank.",
+            "Neuer Teil „Heute Morgen“: Gehäuse-, Boden- und Außentemperatur, mit der niedrigsten und höchsten seit dem Vortag.",
+            "Ein nicht angeschlossener Sensor wird nicht angeboten."
+          ],
+          "ou": "Einstellungen, Alarme, Morgenbericht"
+        }
+      }
+    },
+    {
+      "version": "2.2.213",
+      "date": "2026-12-07",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred Jardin sur ESP32-S3",
+          "pourquoi": "Alfred Jardin marche maintenant aussi sur une carte ESP32-S3-DevKitC-1.",
+          "changements": [
+            "Le même site et les mêmes réglages que sur l'ESP32-C5.",
+            "Son plan de câblage est dans Aide.",
+            "Une carte neuve ouvre sa page d'installation Wi-Fi, même si son vendeur y a laissé un Wi-Fi d'essai."
+          ],
+          "ou": "Aide"
+        },
+        "en": {
+          "titre": "Alfred Garden on ESP32-S3",
+          "pourquoi": "Alfred Garden now also runs on an ESP32-S3-DevKitC-1 board.",
+          "changements": [
+            "The same website and settings as on the ESP32-C5.",
+            "Its wiring plan is in Help.",
+            "A new board opens its Wi-Fi setup page, even if its seller left a test Wi-Fi in it."
+          ],
+          "ou": "Help"
+        },
+        "it": {
+          "titre": "Alfred Giardino su ESP32-S3",
+          "pourquoi": "Alfred Giardino ora funziona anche su una scheda ESP32-S3-DevKitC-1.",
+          "changements": [
+            "Lo stesso sito e le stesse impostazioni che sull'ESP32-C5.",
+            "Il suo schema di cablaggio è in Aiuto.",
+            "Una scheda nuova apre la sua pagina di installazione Wi-Fi, anche se il venditore vi ha lasciato un Wi-Fi di prova."
+          ],
+          "ou": "Aiuto"
+        },
+        "es": {
+          "titre": "Alfred Jardín en ESP32-S3",
+          "pourquoi": "Alfred Jardín ahora también funciona en una placa ESP32-S3-DevKitC-1.",
+          "changements": [
+            "El mismo sitio y los mismos ajustes que en el ESP32-C5.",
+            "Su plano de cableado está en Ayuda.",
+            "Una placa nueva abre su página de instalación Wi-Fi, aunque su vendedor haya dejado en ella un Wi-Fi de prueba."
+          ],
+          "ou": "Ayuda"
+        },
+        "de": {
+          "titre": "Alfred Jardin auf ESP32-S3",
+          "pourquoi": "Alfred Jardin läuft jetzt auch auf einer Platine ESP32-S3-DevKitC-1.",
+          "changements": [
+            "Dieselbe Website und dieselben Einstellungen wie auf dem ESP32-C5.",
+            "Sein Schaltplan steht unter Hilfe.",
+            "Eine neue Platine öffnet ihre WLAN-Einrichtungsseite, auch wenn der Verkäufer ein Test-WLAN darin gelassen hat."
+          ],
+          "ou": "Hilfe"
+        }
+      }
+    },
+    {
       "version": "2.2.212",
       "date": "2026-12-06",
       "cartes": [
