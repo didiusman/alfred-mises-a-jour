@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.219",
+      "date": "2026-12-08",
+      "cartes": [
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le ventilateur du Jardin S3 a sa propre broche",
+          "pourquoi": "Le ventilateur du boîtier devait passer par l'extension PCF8574 ; on le branche maintenant comme sur Alfred Central.",
+          "changements": [
+            "Le ventilateur se commande par GPIO15, avec un module MOSFET, un transistor BC337 ou un relais.",
+            "Le plan de câblage montre les 4 montages, y compris le BC327 d'Alfred Central avec un BC337 devant."
+          ],
+          "ou": "Réglages › Boîtier › Ventilateur du boîtier"
+        },
+        "en": {
+          "titre": "The Garden S3 fan has its own pin",
+          "pourquoi": "The box fan had to go through the PCF8574 extension; it is now wired as on Alfred Central.",
+          "changements": [
+            "The fan is driven by GPIO15, through a MOSFET module, a BC337 transistor or a relay.",
+            "The wiring plan shows the 4 wirings, including the BC327 of Alfred Central with a BC337 in front."
+          ],
+          "ou": "Settings › Box › Box fan"
+        },
+        "it": {
+          "titre": "La ventola del Giardino S3 ha il suo pin",
+          "pourquoi": "La ventola del box doveva passare dall'estensione PCF8574; ora si collega come su Alfred Central.",
+          "changements": [
+            "La ventola è comandata da GPIO15, con un modulo MOSFET, un transistor BC337 o un relè.",
+            "Lo schema di cablaggio mostra i 4 montaggi, compreso il BC327 di Alfred Central con un BC337 davanti."
+          ],
+          "ou": "Impostazioni › Scatola › Ventola del box"
+        },
+        "es": {
+          "titre": "El ventilador del Jardín S3 tiene su propio pin",
+          "pourquoi": "El ventilador de la caja tenía que pasar por la extensión PCF8574; ahora se conecta como en Alfred Central.",
+          "changements": [
+            "El ventilador se manda por GPIO15, con un módulo MOSFET, un transistor BC337 o un relé.",
+            "El plano de cableado muestra los 4 montajes, incluido el BC327 de Alfred Central con un BC337 delante."
+          ],
+          "ou": "Ajustes › Caja › Ventilador de la caja"
+        },
+        "de": {
+          "titre": "Der Lüfter des Jardin S3 hat einen eigenen Pin",
+          "pourquoi": "Der Gehäuselüfter musste über die PCF8574-Erweiterung laufen; jetzt wird er wie bei Alfred Central angeschlossen.",
+          "changements": [
+            "Der Lüfter wird über GPIO15 geschaltet, mit einem MOSFET-Modul, einem BC337-Transistor oder einem Relais.",
+            "Der Schaltplan zeigt die 4 Schaltungen, auch den BC327 von Alfred Central mit einem BC337 davor."
+          ],
+          "ou": "Einstellungen › Gehäuse › Gehäuselüfter"
+        }
+      }
+    },
+    {
       "version": "2.2.218",
       "date": "2026-12-08",
       "cartes": [
