@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.218",
+      "date": "2026-12-08",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les Réglages en grand sur ordinateur",
+          "pourquoi": "Sur un ordinateur, la page Réglages était étroite comme sur un téléphone.",
+          "changements": [
+            "Sur un grand écran, les parties des Réglages se rangent sur 2 colonnes.",
+            "La grille à croix tient dans la largeur. Rien ne change sur le téléphone."
+          ],
+          "ou": "Réglages"
+        },
+        "en": {
+          "titre": "Wide Settings on a computer",
+          "pourquoi": "On a computer, the Settings page was as narrow as on a phone.",
+          "changements": [
+            "On a large screen, the Settings sections are arranged in 2 columns.",
+            "The grid with crosses fits the width. Nothing changes on the phone."
+          ],
+          "ou": "Settings"
+        },
+        "it": {
+          "titre": "Impostazioni larghe sul computer",
+          "pourquoi": "Sul computer, la pagina Impostazioni era stretta come su un telefono.",
+          "changements": [
+            "Su uno schermo grande, le parti delle Impostazioni si dispongono su 2 colonne.",
+            "La griglia a croci sta nella larghezza. Sul telefono non cambia nulla."
+          ],
+          "ou": "Impostazioni"
+        },
+        "es": {
+          "titre": "Ajustes a lo ancho en el ordenador",
+          "pourquoi": "En un ordenador, la página Ajustes era estrecha como en un teléfono.",
+          "changements": [
+            "En una pantalla grande, las partes de los Ajustes se ordenan en 2 columnas.",
+            "La cuadrícula de cruces cabe a lo ancho. En el teléfono no cambia nada."
+          ],
+          "ou": "Ajustes"
+        },
+        "de": {
+          "titre": "Breite Einstellungen am Computer",
+          "pourquoi": "Am Computer war die Seite Einstellungen so schmal wie auf einem Telefon.",
+          "changements": [
+            "Auf einem großen Bildschirm stehen die Bereiche der Einstellungen in 2 Spalten.",
+            "Das Raster mit Kreuzen passt in die Breite. Auf dem Telefon ändert sich nichts."
+          ],
+          "ou": "Einstellungen"
+        }
+      }
+    },
+    {
       "version": "2.2.217",
       "date": "2026-12-08",
       "cartes": [
