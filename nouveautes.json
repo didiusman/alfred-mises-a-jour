@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.216",
+      "date": "2026-12-08",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les Réglages à votre goût",
+          "pourquoi": "Didier voulait Sécurité et entretien en haut et Me prévenir tout en bas, et pouvoir tout ranger lui-même.",
+          "changements": [
+            "Les Réglages commencent par Sécurité et entretien, puis Moi et mon téléphone ; Me prévenir est tout en bas.",
+            "Les flèches ▲▼ au bout de chaque titre déplacent la partie. Chaque téléphone garde son ordre.",
+            "« Remettre l'ordre d'origine », en bas de la page, revient au rangement de départ.",
+            "Le titre de l'onglet du navigateur commence par le nom du boîtier : « Alfred Jardin · Réglages »."
+          ],
+          "ou": "Réglages"
+        },
+        "en": {
+          "titre": "Settings your way",
+          "pourquoi": "Didier wanted Security and maintenance at the top and Notify me at the very bottom, and to arrange everything himself.",
+          "changements": [
+            "Settings start with Security and maintenance, then Me and my phone; Notify me is at the very bottom.",
+            "The ▲▼ arrows at the end of each title move the section. Each phone keeps its own order.",
+            "\"Restore the original order\", at the bottom of the page, goes back to the starting layout.",
+            "The browser tab title starts with the box name: \"Alfred Jardin · Settings\"."
+          ],
+          "ou": "Settings"
+        },
+        "it": {
+          "titre": "Le Impostazioni a piacere",
+          "pourquoi": "Didier voleva Sicurezza e manutenzione in alto e Avvisarmi in fondo, e poter ordinare tutto da sé.",
+          "changements": [
+            "Le Impostazioni iniziano con Sicurezza e manutenzione, poi Io e il mio telefono; Avvisarmi è in fondo.",
+            "Le frecce ▲▼ alla fine di ogni titolo spostano la parte. Ogni telefono tiene il suo ordine.",
+            "«Ripristina l'ordine originale», in fondo alla pagina, torna alla disposizione iniziale.",
+            "Il titolo della scheda del browser inizia con il nome del box: «Alfred Jardin · Impostazioni»."
+          ],
+          "ou": "Impostazioni"
+        },
+        "es": {
+          "titre": "Los Ajustes a su gusto",
+          "pourquoi": "Didier quería Seguridad y mantenimiento arriba y Avisarme al final, y poder ordenarlo todo él mismo.",
+          "changements": [
+            "Los Ajustes empiezan por Seguridad y mantenimiento, luego Yo y mi teléfono; Avisarme está al final.",
+            "Las flechas ▲▼ al final de cada título mueven la parte. Cada teléfono guarda su orden.",
+            "«Restablecer el orden original», al pie de la página, vuelve a la disposición inicial.",
+            "El título de la pestaña del navegador empieza por el nombre de la caja: «Alfred Jardin · Ajustes»."
+          ],
+          "ou": "Ajustes"
+        },
+        "de": {
+          "titre": "Einstellungen nach Wunsch",
+          "pourquoi": "Didier wollte Sicherheit und Wartung oben und Mich benachrichtigen ganz unten, und alles selbst ordnen können.",
+          "changements": [
+            "Die Einstellungen beginnen mit Sicherheit und Wartung, dann Ich und mein Telefon; Mich benachrichtigen steht ganz unten.",
+            "Die Pfeile ▲▼ am Ende jedes Titels verschieben den Bereich. Jedes Telefon behält seine Reihenfolge.",
+            "„Ursprüngliche Reihenfolge wiederherstellen“ unten auf der Seite stellt die Anfangsordnung wieder her.",
+            "Der Titel des Browser-Tabs beginnt mit dem Namen der Box: „Alfred Jardin · Einstellungen“."
+          ],
+          "ou": "Einstellungen"
+        }
+      }
+    },
+    {
       "version": "2.2.215",
       "date": "2026-12-08",
       "cartes": [
