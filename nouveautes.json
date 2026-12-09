@@ -1,6 +1,56 @@
 {
   "versions": [
     {
+      "version": "2.2.222",
+      "date": "2026-12-09",
+      "cartes": [
+        "central",
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le module relais à deux broches sur le plan",
+          "pourquoi": "Beaucoup de modules relais n'ont que JD-VCC et VCC, sans GND à côté : le plan montrait trois broches.",
+          "changements": [
+            "Le moins du convertisseur 5 V va sur le GND du connecteur de commande, avec celui de la centrale."
+          ],
+          "ou": "Aide › Plan de câblage, sections 3 et 6"
+        },
+        "en": {
+          "titre": "The two-pin relay module on the wiring plan",
+          "pourquoi": "Many relay modules only have JD-VCC and VCC, with no GND next to them: the plan showed three pins.",
+          "changements": [
+            "The minus of the 5 V converter goes to the GND of the control header, together with the control unit's."
+          ],
+          "ou": "Help › Wiring plan, sections 3 and 6"
+        },
+        "it": {
+          "titre": "Il modulo relè a due pin sullo schema",
+          "pourquoi": "Molti moduli relè hanno solo JD-VCC e VCC, senza GND accanto: lo schema mostrava tre pin.",
+          "changements": [
+            "Il meno del convertitore 5 V va sul GND del connettore di comando, insieme a quello della centralina."
+          ],
+          "ou": "Aiuto › Schema di cablaggio, sezioni 3 e 6"
+        },
+        "es": {
+          "titre": "El módulo de relés de dos pines en el plano",
+          "pourquoi": "Muchos módulos de relés solo tienen JD-VCC y VCC, sin GND al lado: el plano mostraba tres pines.",
+          "changements": [
+            "El negativo del convertidor de 5 V va al GND del conector de mando, junto con el de la central."
+          ],
+          "ou": "Ayuda › Plano de cableado, secciones 3 y 6"
+        },
+        "de": {
+          "titre": "Das Relaismodul mit zwei Pins im Plan",
+          "pourquoi": "Viele Relaismodule haben nur JD-VCC und VCC, ohne GND daneben: der Plan zeigte drei Pins.",
+          "changements": [
+            "Der Minuspol des 5-V-Wandlers kommt auf das GND des Steueranschlusses, zusammen mit dem der Zentrale."
+          ],
+          "ou": "Hilfe › Verdrahtungsplan, Abschnitte 3 und 6"
+        }
+      }
+    },
+    {
       "version": "2.2.221",
       "date": "2026-12-09",
       "cartes": [
