@@ -1,6 +1,123 @@
 {
   "versions": [
     {
+      "version": "2.2.221",
+      "date": "2026-12-09",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le gel selon l'endroit de chaque zone",
+          "pourquoi": "Une zone s'arrêtait pour le gel alors qu'il ne gelait pas, sans dire pourquoi.",
+          "changements": [
+            "Chaque zone dit où elle est : dehors, abritée (balcon fermé, véranda, serre) ou à l'intérieur de la maison. La météo Internet ne l'arrête que selon cet endroit.",
+            "Un thermomètre branché sur le boîtier qui descend au seuil arrête toujours toutes les zones : la sécurité reste.",
+            "Alfred dit ce qui gèle et à combien de degrés, et repart 1 °C au-dessus du seuil, sans clignoter."
+          ],
+          "ou": "Zones, une zone, Réglages de la zone, « Emplacement (pour le gel) »"
+        },
+        "en": {
+          "titre": "Frost depending on where each zone is",
+          "pourquoi": "A zone stopped for frost although it was not freezing, without saying why.",
+          "changements": [
+            "Each zone says where it is: outdoors, sheltered (closed balcony, conservatory, greenhouse) or inside the house. The Internet weather only stops it depending on that place.",
+            "A thermometer wired to the box that drops to the threshold always stops every zone: safety stays.",
+            "Alfred says what is freezing and how cold it is, and restarts 1 °C above the threshold, without flickering."
+          ],
+          "ou": "Zones, a zone, Zone settings, \"Location (for frost)\""
+        },
+        "it": {
+          "titre": "Il gelo secondo il posto di ogni zona",
+          "pourquoi": "Una zona si fermava per il gelo anche se non gelava, senza dire perché.",
+          "changements": [
+            "Ogni zona dice dove si trova: all'aperto, riparata (balcone chiuso, veranda, serra) o dentro casa. Il meteo Internet la ferma solo secondo questo posto.",
+            "Un termometro collegato al box che scende alla soglia ferma sempre tutte le zone: la sicurezza resta.",
+            "Alfred dice cosa gela e a quanti gradi, e riparte 1 °C sopra la soglia, senza lampeggiare."
+          ],
+          "ou": "Zone, una zona, Impostazioni della zona, «Posizione (per il gelo)»"
+        },
+        "es": {
+          "titre": "La helada según el lugar de cada zona",
+          "pourquoi": "Una zona se paraba por helada aunque no helaba, sin decir por qué.",
+          "changements": [
+            "Cada zona dice dónde está: en el exterior, resguardada (balcón cerrado, galería, invernadero) o dentro de casa. El tiempo de Internet solo la para según ese lugar.",
+            "Un termómetro conectado a la caja que baja al umbral siempre para todas las zonas: la seguridad se mantiene.",
+            "Alfred dice qué hiela y a cuántos grados, y vuelve a arrancar 1 °C por encima del umbral, sin parpadear."
+          ],
+          "ou": "Zonas, una zona, Ajustes de la zona, «Ubicación (para la helada)»"
+        },
+        "de": {
+          "titre": "Frost je nach Standort jeder Zone",
+          "pourquoi": "Eine Zone stoppte wegen Frost, obwohl es nicht fror, ohne zu sagen warum.",
+          "changements": [
+            "Jede Zone sagt, wo sie ist: draußen, geschützt (geschlossener Balkon, Wintergarten, Gewächshaus) oder im Haus. Das Internet-Wetter stoppt sie nur je nach diesem Ort.",
+            "Ein am Gehäuse angeschlossenes Thermometer, das auf die Schwelle fällt, stoppt immer alle Zonen: Die Sicherheit bleibt.",
+            "Alfred sagt, was friert und wie kalt es ist, und startet 1 °C über der Schwelle wieder, ohne zu flackern."
+          ],
+          "ou": "Zonen, eine Zone, Einstellungen der Zone, „Standort (für Frost)“"
+        }
+      }
+    },
+    {
+      "version": "2.2.220",
+      "date": "2026-12-09",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une loupe pour tout retrouver",
+          "pourquoi": "On ne savait pas toujours où se trouvait un réglage ou une explication.",
+          "changements": [
+            "En haut de chaque page, la loupe cherche un mot dans tout le site : réglages, pages, aide, guides, zones et boîtiers.",
+            "Chaque résultat dit où il mène et l'ouvre d'un appui."
+          ],
+          "ou": "La loupe, en haut de chaque page"
+        },
+        "en": {
+          "titre": "A magnifying glass to find everything",
+          "pourquoi": "It was not always clear where a setting or an explanation was.",
+          "changements": [
+            "At the top of every page, the magnifying glass searches a word in the whole site: settings, pages, help, manuals, zones and boxes.",
+            "Each result says where it leads and opens it with one tap."
+          ],
+          "ou": "The magnifying glass, at the top of every page"
+        },
+        "it": {
+          "titre": "Una lente per trovare tutto",
+          "pourquoi": "Non si sapeva sempre dove fosse un'impostazione o una spiegazione.",
+          "changements": [
+            "In alto in ogni pagina, la lente cerca una parola in tutto il sito: impostazioni, pagine, aiuto, guide, zone e box.",
+            "Ogni risultato dice dove porta e lo apre con un tocco."
+          ],
+          "ou": "La lente, in alto in ogni pagina"
+        },
+        "es": {
+          "titre": "Una lupa para encontrarlo todo",
+          "pourquoi": "No siempre se sabía dónde estaba un ajuste o una explicación.",
+          "changements": [
+            "Arriba en cada página, la lupa busca una palabra en todo el sitio: ajustes, páginas, ayuda, guías, zonas y cajas.",
+            "Cada resultado dice adónde lleva y lo abre con un toque."
+          ],
+          "ou": "La lupa, arriba en cada página"
+        },
+        "de": {
+          "titre": "Eine Lupe, um alles zu finden",
+          "pourquoi": "Man wusste nicht immer, wo eine Einstellung oder eine Erklärung war.",
+          "changements": [
+            "Oben auf jeder Seite sucht die Lupe ein Wort auf der ganzen Seite: Einstellungen, Seiten, Hilfe, Handbücher, Zonen und Boxen.",
+            "Jedes Ergebnis zeigt, wohin es führt, und öffnet es mit einem Tippen."
+          ],
+          "ou": "Die Lupe, oben auf jeder Seite"
+        }
+      }
+    },
+    {
       "version": "2.2.219",
       "date": "2026-12-08",
       "cartes": [
