@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.223",
+      "date": "2026-12-09",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'électricité de la centrale sous surveillance",
+          "pourquoi": "Quand la centrale redémarre au démarrage d'une pompe ou d'une vanne, il faut savoir quelle tension tombe, et de combien.",
+          "changements": [
+            "Le 5 V de la centrale, l'arrivée 12 V et son VIN, maintenant et au plus bas.",
+            "Le plus bas au démarrage de chaque appareil, et celui qui fait le plus chuter une tension.",
+            "Les 10 derniers démarrages de la centrale, avec ce qui s'est passé juste avant.",
+            "Le 12 V et le VIN demandent un ADS1115 et deux ponts de résistances (plan de câblage, section 3)."
+          ],
+          "ou": "Accueil › Tous les capteurs › Électricité de la centrale"
+        },
+        "en": {
+          "titre": "The control unit's power under watch",
+          "pourquoi": "When the control unit restarts as a pump or valve starts, you need to know which voltage drops, and by how much.",
+          "changements": [
+            "The control unit's 5 V, the 12 V input and its VIN, now and at their lowest.",
+            "The lowest when each device starts, and the one that drops a voltage the most.",
+            "The control unit's last 10 starts, with what happened just before.",
+            "The 12 V and VIN need an ADS1115 and two resistor dividers (wiring plan, section 3)."
+          ],
+          "ou": "Home › All sensors › Control unit power"
+        },
+        "it": {
+          "titre": "L'elettricità della centralina sotto controllo",
+          "pourquoi": "Quando la centralina si riavvia all'avvio di una pompa o di una valvola, bisogna sapere quale tensione cala, e di quanto.",
+          "changements": [
+            "Il 5 V della centralina, l'ingresso 12 V e il suo VIN, ora e al minimo.",
+            "Il minimo all'avvio di ogni apparecchio, e quello che fa calare di più una tensione.",
+            "Gli ultimi 10 avvii della centralina, con ciò che è successo appena prima.",
+            "Il 12 V e il VIN richiedono un ADS1115 e due partitori di resistenze (schema di cablaggio, sezione 3)."
+          ],
+          "ou": "Home › Tutti i sensori › Elettricità della centralina"
+        },
+        "es": {
+          "titre": "La electricidad de la central, vigilada",
+          "pourquoi": "Cuando la central se reinicia al arrancar una bomba o una válvula, hay que saber qué tensión cae, y cuánto.",
+          "changements": [
+            "El 5 V de la central, la entrada de 12 V y su VIN, ahora y en su mínimo.",
+            "El mínimo al arrancar cada aparato, y el que más hace caer una tensión.",
+            "Los 10 últimos arranques de la central, con lo que pasó justo antes.",
+            "El 12 V y el VIN necesitan un ADS1115 y dos divisores de resistencias (plano de cableado, sección 3)."
+          ],
+          "ou": "Inicio › Todos los sensores › Electricidad de la central"
+        },
+        "de": {
+          "titre": "Der Strom der Zentrale unter Beobachtung",
+          "pourquoi": "Wenn die Zentrale beim Start einer Pumpe oder eines Ventils neu startet, muss man wissen, welche Spannung einbricht und wie stark.",
+          "changements": [
+            "Die 5 V der Zentrale, der 12-V-Eingang und ihr VIN, jetzt und am tiefsten.",
+            "Der tiefste Wert beim Start jedes Geräts und das Gerät, das eine Spannung am stärksten drückt.",
+            "Die letzten 10 Starts der Zentrale, mit dem, was kurz davor passiert ist.",
+            "12 V und VIN brauchen einen ADS1115 und zwei Spannungsteiler (Verdrahtungsplan, Abschnitt 3)."
+          ],
+          "ou": "Startseite › Alle Sensoren › Strom der Zentrale"
+        }
+      }
+    },
+    {
       "version": "2.2.222",
       "date": "2026-12-09",
       "cartes": [
