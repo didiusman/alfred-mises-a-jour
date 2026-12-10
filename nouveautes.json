@@ -1,6 +1,75 @@
 {
   "versions": [
     {
+      "version": "2.2.224",
+      "date": "2026-12-10",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un module Électricité pour tester la centrale",
+          "pourquoi": "Quand la centrale redémarre au démarrage d'un appareil, il faut pouvoir essayer chaque appareil seul et voir ce que fait chaque tension.",
+          "changements": [
+            "Le diagnostic en une phrase, et ce qu'il faut faire.",
+            "Un banc d'essai : chaque appareil allumé seul 2 secondes, avec la courbe de chaque tension.",
+            "« Tout tester » essaie les appareils un par un.",
+            "Un bloc Électricité sur l'accueil, qui mène à la page.",
+            "Il faut aussi mettre à jour la centrale."
+          ],
+          "ou": "Appareils › Électricité"
+        },
+        "en": {
+          "titre": "An Electricity module to test the control unit",
+          "pourquoi": "When the control unit restarts as a device starts, you need to try each device alone and see what each voltage does.",
+          "changements": [
+            "The diagnosis in one sentence, and what to do.",
+            "A test bench: each device switched on alone for 2 seconds, with the curve of each voltage.",
+            "“Test all” tries the devices one by one.",
+            "An Electricity block on the home page, leading to the page.",
+            "The control unit must be updated too."
+          ],
+          "ou": "Devices › Electricity"
+        },
+        "it": {
+          "titre": "Un modulo Elettricità per provare la centralina",
+          "pourquoi": "Quando la centralina si riavvia all'avvio di un apparecchio, bisogna poter provare ogni apparecchio da solo e vedere cosa fa ogni tensione.",
+          "changements": [
+            "La diagnosi in una frase, e cosa fare.",
+            "Un banco di prova: ogni apparecchio acceso da solo per 2 secondi, con la curva di ogni tensione.",
+            "«Prova tutto» prova gli apparecchi uno alla volta.",
+            "Un blocco Elettricità nella home, che porta alla pagina.",
+            "Bisogna aggiornare anche la centralina."
+          ],
+          "ou": "Apparecchi › Elettricità"
+        },
+        "es": {
+          "titre": "Un módulo Electricidad para probar la central",
+          "pourquoi": "Cuando la central se reinicia al arrancar un aparato, hay que poder probar cada aparato solo y ver qué hace cada tensión.",
+          "changements": [
+            "El diagnóstico en una frase, y qué hacer.",
+            "Un banco de pruebas: cada aparato encendido solo durante 2 segundos, con la curva de cada tensión.",
+            "«Probar todo» prueba los aparatos uno a uno.",
+            "Un bloque Electricidad en el inicio, que lleva a la página.",
+            "También hay que actualizar la central."
+          ],
+          "ou": "Aparatos › Electricidad"
+        },
+        "de": {
+          "titre": "Ein Strom-Modul zum Testen der Zentrale",
+          "pourquoi": "Wenn die Zentrale beim Start eines Geräts neu startet, muss man jedes Gerät allein testen und sehen können, was jede Spannung macht.",
+          "changements": [
+            "Die Diagnose in einem Satz, und was zu tun ist.",
+            "Ein Prüfstand: jedes Gerät 2 Sekunden allein eingeschaltet, mit der Kurve jeder Spannung.",
+            "„Alles testen“ testet die Geräte nacheinander.",
+            "Ein Strom-Block auf der Startseite, der zur Seite führt.",
+            "Auch die Zentrale muss aktualisiert werden."
+          ],
+          "ou": "Geräte › Strom"
+        }
+      }
+    },
+    {
       "version": "2.2.223",
       "date": "2026-12-09",
       "cartes": [
