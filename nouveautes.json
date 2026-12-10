@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.225",
+      "date": "2026-12-10",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred ne redémarre plus en se reliant au Wi-Fi",
+          "pourquoi": "Juste après s'être relié à la box, Alfred pouvait redémarrer tout seul : la météo et l'horloge cherchaient leur serveur en même temps.",
+          "changements": [
+            "L'heure d'Internet démarre une fois le Wi-Fi relié, juste après une première recherche faite par Alfred.",
+            "Plus de redémarrage d'Alfred quelques secondes après le Wi-Fi."
+          ],
+          "ou": "Rien à régler : c'est automatique."
+        },
+        "en": {
+          "titre": "Alfred no longer restarts when joining Wi-Fi",
+          "pourquoi": "Right after joining the router, Alfred could restart by itself: the weather and the clock were looking up their servers at the same time.",
+          "changements": [
+            "Internet time starts once Wi-Fi is connected, right after a first lookup made by Alfred.",
+            "No more Alfred restart a few seconds after Wi-Fi connects."
+          ],
+          "ou": "Nothing to set: it is automatic."
+        },
+        "it": {
+          "titre": "Alfred non si riavvia più collegandosi al Wi-Fi",
+          "pourquoi": "Subito dopo essersi collegato al router, Alfred poteva riavviarsi da solo: il meteo e l'orologio cercavano il loro server nello stesso momento.",
+          "changements": [
+            "L'ora di Internet parte una volta collegato il Wi-Fi, subito dopo una prima ricerca fatta da Alfred.",
+            "Niente più riavvio di Alfred pochi secondi dopo il Wi-Fi."
+          ],
+          "ou": "Niente da regolare: è automatico."
+        },
+        "es": {
+          "titre": "Alfred ya no se reinicia al conectarse al Wi-Fi",
+          "pourquoi": "Justo después de conectarse al router, Alfred podía reiniciarse solo: el tiempo y el reloj buscaban su servidor a la vez.",
+          "changements": [
+            "La hora de Internet arranca una vez conectado el Wi-Fi, justo después de una primera búsqueda hecha por Alfred.",
+            "Se acabaron los reinicios de Alfred unos segundos después del Wi-Fi."
+          ],
+          "ou": "Nada que ajustar: es automático."
+        },
+        "de": {
+          "titre": "Alfred startet beim WLAN-Verbinden nicht mehr neu",
+          "pourquoi": "Direkt nach dem Verbinden mit dem Router konnte Alfred von selbst neu starten: Wetter und Uhr suchten gleichzeitig ihren Server.",
+          "changements": [
+            "Die Internetzeit startet erst, wenn das WLAN verbunden ist, direkt nach einer ersten Suche durch Alfred.",
+            "Kein Neustart von Alfred mehr wenige Sekunden nach dem WLAN."
+          ],
+          "ou": "Nichts einzustellen: Das geht automatisch."
+        }
+      }
+    },
+    {
       "version": "2.2.224",
       "date": "2026-12-10",
       "cartes": [
