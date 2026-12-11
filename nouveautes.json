@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.226",
+      "date": "2026-12-11",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Mes sorties : un bouton pour revenir au tableau d'origine",
+          "pourquoi": "Après plusieurs changements de croix et de broches dans Mes sorties, on ne savait plus revenir au câblage du départ.",
+          "changements": [
+            "« ↺ Revenir à l'origine » remet le tableau du plan de câblage : relais 1 à 8, puis les zones 7 à 10 branchées.",
+            "Rien ne change dans la centrale avant « Enregistrer » : vous pouvez vérifier d'abord."
+          ],
+          "ou": "Appareils › Tester avant de démarrer › Mes sorties."
+        },
+        "en": {
+          "titre": "My outputs: a button to go back to the original table",
+          "pourquoi": "After several changes of ticks and pins in My outputs, there was no way back to the starting wiring.",
+          "changements": [
+            "\"↺ Back to original\" restores the table from the wiring plan: relays 1 to 8, then the connected zones 7 to 10.",
+            "Nothing changes in the control unit before \"Save\": you can check first."
+          ],
+          "ou": "Devices › Test before starting › My outputs."
+        },
+        "it": {
+          "titre": "Le mie uscite: un pulsante per tornare alla tabella d'origine",
+          "pourquoi": "Dopo vari cambi di crocette e di pin in Le mie uscite, non si sapeva più tornare al cablaggio di partenza.",
+          "changements": [
+            "«↺ Tornare all'origine» rimette la tabella dello schema di cablaggio: relè da 1 a 8, poi le zone da 7 a 10 collegate.",
+            "Nulla cambia nella centralina prima di «Salvare»: potete controllare prima."
+          ],
+          "ou": "Apparecchi › Prova prima di iniziare › Le mie uscite."
+        },
+        "es": {
+          "titre": "Mis salidas: un botón para volver a la tabla original",
+          "pourquoi": "Tras varios cambios de cruces y pines en Mis salidas, no había forma de volver al cableado inicial.",
+          "changements": [
+            "«↺ Volver al origen» restaura la tabla del plano de cableado: relés 1 a 8, luego las zonas 7 a 10 conectadas.",
+            "Nada cambia en la central antes de «Guardar»: puede revisarla primero."
+          ],
+          "ou": "Aparatos › Probar antes de empezar › Mis salidas."
+        },
+        "de": {
+          "titre": "Meine Ausgänge: ein Knopf zurück zur ursprünglichen Tabelle",
+          "pourquoi": "Nach mehreren Änderungen an Kreuzen und Pins in Meine Ausgänge gab es keinen Weg zurück zur ursprünglichen Verdrahtung.",
+          "changements": [
+            "„↺ Zurück zum Original“ stellt die Tabelle aus dem Schaltplan wieder her: Relais 1 bis 8, dann die angeschlossenen Zonen 7 bis 10.",
+            "In der Zentrale ändert sich nichts vor „Speichern“: Sie können zuerst prüfen."
+          ],
+          "ou": "Geräte › Vor dem Start testen › Meine Ausgänge."
+        }
+      }
+    },
+    {
       "version": "2.2.225",
       "date": "2026-12-10",
       "cartes": [
