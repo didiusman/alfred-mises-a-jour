@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.228",
+      "date": "2026-12-11",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une sonde de température dans chaque zone, si vous voulez",
+          "pourquoi": "Le boîtier n'est pas forcément à côté des plantes : une zone au soleil et une zone à l'ombre n'ont pas la même température.",
+          "changements": [
+            "Dans la page d'une zone, cochez « Une sonde de température dans cette zone » et choisissez la sonde (tenez-la dans la main : sa température monte, vous la reconnaissez).",
+            "La zone décide alors de sa canicule et de son gel avec sa propre température ; les autres zones gardent la température commune.",
+            "Le plan de câblage montre comment brancher plusieurs sondes sur le même fil."
+          ],
+          "ou": "Zones › la zone › Sonde de température ; Aide › Plan de câblage, section 13"
+        },
+        "en": {
+          "titre": "A temperature probe in each zone, if you want",
+          "pourquoi": "The box is not always next to the plants: a zone in the sun and a zone in the shade are not at the same temperature.",
+          "changements": [
+            "In a zone's page, tick “A temperature probe in this zone” and choose the probe (hold it in your hand: its temperature rises, you recognise it).",
+            "The zone then decides on heatwave and frost with its own temperature; the other zones keep the common temperature.",
+            "The wiring plan shows how to connect several probes on the same wire."
+          ],
+          "ou": "Zones › the zone › Temperature probe; Help › Wiring plan, section 13"
+        },
+        "it": {
+          "titre": "Una sonda di temperatura in ogni zona, se vuoi",
+          "pourquoi": "Il box non è sempre vicino alle piante: una zona al sole e una all'ombra non hanno la stessa temperatura.",
+          "changements": [
+            "Nella pagina di una zona, spunta «Una sonda di temperatura in questa zona» e scegli la sonda (tienila in mano: la temperatura sale, la riconosci).",
+            "La zona decide allora caldo e gelo con la propria temperatura; le altre zone tengono la temperatura comune.",
+            "Lo schema di cablaggio mostra come collegare più sonde sullo stesso filo."
+          ],
+          "ou": "Zone › la zona › Sonda di temperatura; Aiuto › Schema di cablaggio, sezione 13"
+        },
+        "es": {
+          "titre": "Una sonda de temperatura en cada zona, si quieres",
+          "pourquoi": "La caja no siempre está junto a las plantas: una zona al sol y otra a la sombra no tienen la misma temperatura.",
+          "changements": [
+            "En la página de una zona, marca «Una sonda de temperatura en esta zona» y elige la sonda (sujétala en la mano: su temperatura sube, la reconoces).",
+            "La zona decide entonces el calor y la helada con su propia temperatura; las demás zonas mantienen la temperatura común.",
+            "El plano de cableado muestra cómo conectar varias sondas en el mismo cable."
+          ],
+          "ou": "Zonas › la zona › Sonda de temperatura; Ayuda › Plano de cableado, sección 13"
+        },
+        "de": {
+          "titre": "Ein Temperaturfühler in jeder Zone, wenn Sie möchten",
+          "pourquoi": "Das Gehäuse steht nicht immer bei den Pflanzen: eine Zone in der Sonne und eine im Schatten haben nicht dieselbe Temperatur.",
+          "changements": [
+            "Auf der Seite einer Zone „Ein Temperaturfühler in dieser Zone“ ankreuzen und den Fühler wählen (in der Hand halten: seine Temperatur steigt, Sie erkennen ihn).",
+            "Die Zone entscheidet dann mit ihrer eigenen Temperatur über Hitze und Frost; die anderen Zonen behalten die gemeinsame Temperatur.",
+            "Der Schaltplan zeigt, wie mehrere Fühler an dasselbe Kabel kommen."
+          ],
+          "ou": "Zonen › die Zone › Temperaturfühler; Hilfe › Schaltplan, Abschnitt 13"
+        }
+      }
+    },
+    {
       "version": "2.2.227",
       "date": "2026-12-11",
       "cartes": [
