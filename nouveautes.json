@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.227",
+      "date": "2026-12-11",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plan de câblage : 8 relais sur 2 modules, et comment éviter les redémarrages",
+          "pourquoi": "Avec des relais en 5 V et d'autres en 12 V, on ne savait plus quelle broche donner à chacun ; et la centrale redémarrait quand la pompe ou la vanne changeait d'état.",
+          "changements": [
+            "Un dessin montre 2 modules de 4 relais : pour chaque relais, sa broche, sa tension et ce qu'il commande.",
+            "Il rappelle que la broche dépend de l'appareil, pas de la tension du relais, et ce qu'il faut régler dans Alfred.",
+            "Section 3 : ce qui empêche la centrale de redémarrer quand une vanne ou une pompe s'arrête ou démarre (condensateurs, masses en étoile, vanne en 24 V alternatif)."
+          ],
+          "ou": "Aide › Plan de câblage, sections 3 et 6"
+        },
+        "en": {
+          "titre": "Wiring plan: 8 relays on 2 modules, and how to avoid restarts",
+          "pourquoi": "With some relays on 5 V and others on 12 V, it was no longer clear which pin each one should get; and the control unit restarted when the pump or the valve switched.",
+          "changements": [
+            "A drawing shows 2 modules of 4 relays: for each relay, its pin, its voltage and what it drives.",
+            "It reminds you that the pin depends on the device, not on the relay voltage, and what to set in Alfred.",
+            "Section 3: what stops the control unit restarting when a valve or a pump stops or starts (capacitors, star grounding, 24 V AC valve)."
+          ],
+          "ou": "Help › Wiring plan, sections 3 and 6"
+        },
+        "it": {
+          "titre": "Schema di cablaggio: 8 relè su 2 moduli, e come evitare i riavvii",
+          "pourquoi": "Con relè a 5 V e altri a 12 V, non si sapeva più quale pin dare a ciascuno; e la centralina si riavviava quando la pompa o la valvola cambiava stato.",
+          "changements": [
+            "Un disegno mostra 2 moduli da 4 relè: per ogni relè, il suo pin, la sua tensione e cosa comanda.",
+            "Ricorda che il pin dipende dall'apparecchio, non dalla tensione del relè, e cosa regolare in Alfred.",
+            "Sezione 3: cosa impedisce alla centralina di riavviarsi quando una valvola o una pompa si ferma o parte (condensatori, masse a stella, valvola a 24 V alternata)."
+          ],
+          "ou": "Aiuto › Schema di cablaggio, sezioni 3 e 6"
+        },
+        "es": {
+          "titre": "Plano de cableado: 8 relés en 2 módulos, y cómo evitar los reinicios",
+          "pourquoi": "Con relés de 5 V y otros de 12 V, ya no se sabía qué pin dar a cada uno; y la central se reiniciaba cuando la bomba o la válvula cambiaba de estado.",
+          "changements": [
+            "Un dibujo muestra 2 módulos de 4 relés: para cada relé, su pin, su tensión y lo que manda.",
+            "Recuerda que el pin depende del aparato, no de la tensión del relé, y qué ajustar en Alfred.",
+            "Sección 3: lo que impide que la central se reinicie cuando una válvula o una bomba se para o arranca (condensadores, masas en estrella, válvula de 24 V alterna)."
+          ],
+          "ou": "Ayuda › Plano de cableado, secciones 3 y 6"
+        },
+        "de": {
+          "titre": "Verdrahtungsplan: 8 Relais auf 2 Modulen, und wie man Neustarts vermeidet",
+          "pourquoi": "Mit Relais an 5 V und anderen an 12 V war nicht mehr klar, welchen Pin jedes bekommt; und die Zentrale startete neu, wenn Pumpe oder Ventil schalteten.",
+          "changements": [
+            "Eine Zeichnung zeigt 2 Module mit je 4 Relais: für jedes Relais seinen Pin, seine Spannung und was es schaltet.",
+            "Sie erinnert daran, dass der Pin vom Gerät abhängt, nicht von der Spannung des Relais, und was in Alfred einzustellen ist.",
+            "Abschnitt 3: was verhindert, dass die Zentrale neu startet, wenn ein Ventil oder eine Pumpe stoppt oder anläuft (Kondensatoren, sternförmige Masse, Ventil mit 24 V Wechselspannung)."
+          ],
+          "ou": "Hilfe › Verdrahtungsplan, Abschnitte 3 und 6"
+        }
+      }
+    },
+    {
       "version": "2.2.226",
       "date": "2026-12-11",
       "cartes": [
