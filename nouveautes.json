@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.231",
+      "date": "2026-12-12",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Voir pousser vos plantes en accéléré",
+          "pourquoi": "Avec une photo par jour, on voit la zone grandir comme dans un film.",
+          "changements": [
+            "Dans le bloc Module de zone, « Voir la pousse » fait défiler les photos du jour (lent, normal, rapide), ou un jour après l'autre avec la glissière.",
+            "Au soleil, le module dort : demandez-lui de rester éveillé à son prochain réveil.",
+            "Le module de zone est à réinstaller pour en profiter."
+          ],
+          "ou": "Zones › la zone › Module de zone › La pousse en accéléré"
+        },
+        "en": {
+          "titre": "Watch your plants grow in time-lapse",
+          "pourquoi": "With one photo a day, you see the zone grow like in a film.",
+          "changements": [
+            "In the Zone module block, “See the growth” plays the daily photos (slow, normal, fast), or one day after another with the slider.",
+            "On solar, the module sleeps: ask it to stay awake at its next wake-up.",
+            "The zone module must be reinstalled to use it."
+          ],
+          "ou": "Zones › the zone › Zone module › Time-lapse growth"
+        },
+        "it": {
+          "titre": "Guarda crescere le piante in accelerato",
+          "pourquoi": "Con una foto al giorno, vedi la zona crescere come in un film.",
+          "changements": [
+            "Nel blocco Modulo di zona, «Vedi la crescita» fa scorrere le foto del giorno (lento, normale, veloce), o un giorno dopo l'altro con il cursore.",
+            "A energia solare il modulo dorme: chiedigli di restare sveglio al prossimo risveglio.",
+            "Il modulo di zona va reinstallato per usarlo."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › La crescita in accelerato"
+        },
+        "es": {
+          "titre": "Vea crecer sus plantas en acelerado",
+          "pourquoi": "Con una foto al día, se ve crecer la zona como en una película.",
+          "changements": [
+            "En el bloque Módulo de zona, «Ver el crecimiento» pasa las fotos del día (lento, normal, rápido), o un día tras otro con el deslizador.",
+            "Con sol, el módulo duerme: pídale que siga despierto en su próximo despertar.",
+            "Hay que reinstalar el módulo de zona para usarlo."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › El crecimiento en acelerado"
+        },
+        "de": {
+          "titre": "Ihre Pflanzen im Zeitraffer wachsen sehen",
+          "pourquoi": "Mit einem Foto pro Tag sieht man die Zone wie in einem Film wachsen.",
+          "changements": [
+            "Im Block Zonenmodul spielt „Wachstum ansehen“ die Tagesfotos ab (langsam, normal, schnell), oder Tag für Tag mit dem Schieberegler.",
+            "Mit Solar schläft das Modul: bitten Sie es, beim nächsten Aufwachen wach zu bleiben.",
+            "Das Zonenmodul muss dafür neu installiert werden."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › Das Wachstum im Zeitraffer"
+        }
+      }
+    },
+    {
       "version": "2.2.230",
       "date": "2026-12-12",
       "cartes": [
