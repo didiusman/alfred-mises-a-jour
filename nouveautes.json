@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.230",
+      "date": "2026-12-12",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La prise de chaque pompe sur le plan de câblage",
+          "pourquoi": "Savoir sur quelle prise du boîtier brancher chaque appareil.",
+          "changements": [
+            "La pompe à engrais 12 V est sur la prise 5, la pompe de la zone 3 (5 V) sur la prise 11.",
+            "L'exemple des 8 relais montre la prise de chaque appareil."
+          ],
+          "ou": "Aide › Plan de câblage, sections 6 et 22"
+        },
+        "en": {
+          "titre": "Each pump's socket on the wiring plan",
+          "pourquoi": "Know which box socket each device plugs into.",
+          "changements": [
+            "The 12 V fertiliser pump is on socket 5, the zone 3 pump (5 V) on socket 11.",
+            "The 8-relay example shows each device's socket."
+          ],
+          "ou": "Help › Wiring plan, sections 6 and 22"
+        },
+        "it": {
+          "titre": "La presa di ogni pompa nello schema di cablaggio",
+          "pourquoi": "Sapere a quale presa del box collegare ogni apparecchio.",
+          "changements": [
+            "La pompa del concime 12 V è sulla presa 5, la pompa della zona 3 (5 V) sulla presa 11.",
+            "L'esempio degli 8 relè mostra la presa di ogni apparecchio."
+          ],
+          "ou": "Aiuto › Schema di cablaggio, sezioni 6 e 22"
+        },
+        "es": {
+          "titre": "La toma de cada bomba en el plano de cableado",
+          "pourquoi": "Saber en qué toma de la caja conectar cada aparato.",
+          "changements": [
+            "La bomba de abono de 12 V está en la toma 5, la bomba de la zona 3 (5 V) en la toma 11.",
+            "El ejemplo de 8 relés muestra la toma de cada aparato."
+          ],
+          "ou": "Ayuda › Plano de cableado, secciones 6 y 22"
+        },
+        "de": {
+          "titre": "Die Buchse jeder Pumpe im Verkabelungsplan",
+          "pourquoi": "Wissen, an welche Gehäusebuchse jedes Gerät kommt.",
+          "changements": [
+            "Die 12-V-Düngerpumpe ist an Buchse 5, die Pumpe von Zone 3 (5 V) an Buchse 11.",
+            "Das Beispiel mit 8 Relais zeigt die Buchse jedes Geräts."
+          ],
+          "ou": "Hilfe › Verkabelungsplan, Abschnitte 6 und 22"
+        }
+      }
+    },
+    {
       "version": "2.2.229",
       "date": "2026-12-12",
       "cartes": [
