@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.235",
+      "date": "2026-12-12",
+      "cartes": [
+        "jardinc5"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La cuve se remplit toute seule",
+          "pourquoi": "Avec un flotteur en haut de la cuve et une vanne sur l'eau de ville, plus besoin de la remplir à la main.",
+          "changements": [
+            "La vanne s'ouvre quand l'eau passe sous la réserve et se ferme quand la cuve est pleine.",
+            "Jamais pendant le gel, et elle se ferme d'elle-même si le remplissage dure trop longtemps."
+          ],
+          "ou": "Réglages › Eau › Remplissage automatique de la cuve"
+        },
+        "en": {
+          "titre": "The tank fills itself",
+          "pourquoi": "With a float at the top of the tank and a valve on mains water, no more filling it by hand.",
+          "changements": [
+            "The valve opens when the water drops below the reserve and closes when the tank is full.",
+            "Never during frost, and it closes by itself if filling takes too long."
+          ],
+          "ou": "Settings › Water › Automatic tank filling"
+        },
+        "it": {
+          "titre": "Il serbatoio si riempie da solo",
+          "pourquoi": "Con un galleggiante in cima al serbatoio e una valvola sull'acqua di rete, non serve più riempirlo a mano.",
+          "changements": [
+            "La valvola si apre quando l'acqua scende sotto la riserva e si chiude quando il serbatoio è pieno.",
+            "Mai durante il gelo, e si chiude da sola se il riempimento dura troppo."
+          ],
+          "ou": "Impostazioni › Acqua › Riempimento automatico del serbatoio"
+        },
+        "es": {
+          "titre": "El depósito se llena solo",
+          "pourquoi": "Con una boya arriba del depósito y una válvula en el agua de red, ya no hay que llenarlo a mano.",
+          "changements": [
+            "La válvula se abre cuando el agua baja de la reserva y se cierra cuando el depósito está lleno.",
+            "Nunca con helada, y se cierra sola si el llenado dura demasiado."
+          ],
+          "ou": "Ajustes › Agua › Llenado automático del depósito"
+        },
+        "de": {
+          "titre": "Der Tank füllt sich selbst",
+          "pourquoi": "Mit einem Schwimmer oben im Tank und einem Ventil an der Wasserleitung müssen Sie ihn nicht mehr von Hand füllen.",
+          "changements": [
+            "Das Ventil öffnet, wenn das Wasser unter die Reserve fällt, und schließt, wenn der Tank voll ist.",
+            "Nie bei Frost, und es schließt von selbst, wenn das Füllen zu lange dauert."
+          ],
+          "ou": "Einstellungen › Wasser › Automatische Tankbefüllung"
+        }
+      }
+    },
+    {
       "version": "2.2.234",
       "date": "2026-12-13",
       "cartes": [
