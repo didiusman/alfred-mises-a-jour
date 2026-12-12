@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.234",
+      "date": "2026-12-13",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Confier une zone à l'IA",
+          "pourquoi": "Pour que l'arrosage s'adapte tout seul à ce que l'IA voit chaque jour sur vos plantes.",
+          "changements": [
+            "Chaque jour vers 13 h, l'IA règle le seuil et le temps d'arrosage de la zone, entre les bornes que vous choisissez.",
+            "Les sécurités (gel, cuve vide) restent ; sans réponse 2 jours de suite, la zone reprend ses réglages d'avant."
+          ],
+          "ou": "Zones › une zone › L'avis de l'IA › Confier la zone à l'IA"
+        },
+        "en": {
+          "titre": "Hand a zone over to the AI",
+          "pourquoi": "So that watering adapts by itself to what the AI sees on your plants every day.",
+          "changements": [
+            "Every day around 1 pm, the AI sets the zone's watering threshold and time, within the limits you choose.",
+            "The safeties (frost, empty tank) stay; with no answer 2 days in a row, the zone goes back to its previous settings."
+          ],
+          "ou": "Zones › a zone › The AI's opinion › Hand the zone over to the AI"
+        },
+        "it": {
+          "titre": "Affidare una zona all'IA",
+          "pourquoi": "Perché l'irrigazione si adatti da sola a quello che l'IA vede ogni giorno sulle piante.",
+          "changements": [
+            "Ogni giorno verso le 13, l'IA regola la soglia e il tempo di irrigazione della zona, entro i limiti che scegli.",
+            "Le sicurezze (gelo, serbatoio vuoto) restano; senza risposta per 2 giorni di fila, la zona riprende le regolazioni di prima."
+          ],
+          "ou": "Zone › una zona › Il parere dell'IA › Affidare la zona all'IA"
+        },
+        "es": {
+          "titre": "Confiar una zona a la IA",
+          "pourquoi": "Para que el riego se adapte solo a lo que la IA ve cada día en tus plantas.",
+          "changements": [
+            "Cada día hacia las 13 h, la IA ajusta el umbral y el tiempo de riego de la zona, dentro de los límites que elijas.",
+            "Las seguridades (helada, depósito vacío) se mantienen; sin respuesta 2 días seguidos, la zona recupera sus ajustes de antes."
+          ],
+          "ou": "Zonas › una zona › La opinión de la IA › Confiar la zona a la IA"
+        },
+        "de": {
+          "titre": "Eine Zone der KI überlassen",
+          "pourquoi": "Damit sich das Gießen von selbst an das anpasst, was die KI jeden Tag an Ihren Pflanzen sieht.",
+          "changements": [
+            "Jeden Tag gegen 13 Uhr stellt die KI Gießschwelle und Gießzeit der Zone ein, innerhalb der Grenzen, die Sie wählen.",
+            "Die Sicherungen (Frost, leerer Tank) bleiben; ohne Antwort 2 Tage nacheinander erhält die Zone ihre vorherigen Einstellungen zurück."
+          ],
+          "ou": "Zonen › eine Zone › Die Meinung der KI › Die Zone der KI überlassen"
+        }
+      }
+    },
+    {
       "version": "2.2.233",
       "date": "2026-12-12",
       "cartes": [
