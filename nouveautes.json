@@ -1,6 +1,57 @@
 {
   "versions": [
     {
+      "version": "2.2.236",
+      "date": "2026-12-12",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le clavier ne saute plus pendant la saisie",
+          "pourquoi": "Quand Alfred mettait du temps à répondre, la page d'une zone pouvait reprendre le clavier au milieu de ce qu'on tapait.",
+          "changements": [
+            "Ce que vous tapez dans un bloc de la zone (étalonnage, module, IA) reste dans le champ, même si les plantes de la zone arrivent tard."
+          ],
+          "ou": "Zones › une zone"
+        },
+        "en": {
+          "titre": "The keyboard no longer jumps while typing",
+          "pourquoi": "When Alfred was slow to answer, a zone's page could take the keyboard away in the middle of what you were typing.",
+          "changements": [
+            "What you type in a block of the zone (calibration, module, AI) stays in the field, even when the zone's plants arrive late."
+          ],
+          "ou": "Zones › a zone"
+        },
+        "it": {
+          "titre": "La tastiera non salta più durante la digitazione",
+          "pourquoi": "Quando Alfred era lento a rispondere, la pagina di una zona poteva riprendersi la tastiera a metà di ciò che si scriveva.",
+          "changements": [
+            "Ciò che scrivete in un blocco della zona (taratura, modulo, IA) resta nel campo, anche se le piante della zona arrivano tardi."
+          ],
+          "ou": "Zone › una zona"
+        },
+        "es": {
+          "titre": "El teclado ya no salta mientras escribe",
+          "pourquoi": "Cuando Alfred tardaba en responder, la página de una zona podía quitarle el teclado en mitad de lo que escribía.",
+          "changements": [
+            "Lo que escribe en un bloque de la zona (calibración, módulo, IA) se queda en el campo, aunque las plantas de la zona lleguen tarde."
+          ],
+          "ou": "Zonas › una zona"
+        },
+        "de": {
+          "titre": "Die Tastatur springt beim Tippen nicht mehr weg",
+          "pourquoi": "Wenn Alfred langsam antwortete, konnte die Seite einer Zone mitten im Tippen die Tastatur an sich nehmen.",
+          "changements": [
+            "Was Sie in einem Block der Zone eingeben (Kalibrierung, Modul, KI), bleibt im Feld, auch wenn die Pflanzen der Zone spät ankommen."
+          ],
+          "ou": "Zonen › eine Zone"
+        }
+      }
+    },
+    {
       "version": "2.2.235",
       "date": "2026-12-12",
       "cartes": [
