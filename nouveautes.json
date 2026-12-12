@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.233",
+      "date": "2026-12-12",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'avis de l'IA sur une zone",
+          "pourquoi": "Un deuxième regard sur vos plantes : une IA regarde la photo et les mesures, et dit ce qu'elle en pense.",
+          "changements": [
+            "Elle dit si les plantes vont bien et ce qu'elle voit sur la photo.",
+            "Elle propose au plus 3 changements ; le seuil et le temps d'arrosage s'appliquent d'un clic, rien ne change sans vous.",
+            "Il faut une clé d'Anthropic ; chaque avis dit ce qu'il a coûté (quelques centimes)."
+          ],
+          "ou": "Zones › une zone › L'avis de l'IA"
+        },
+        "en": {
+          "titre": "The AI's opinion on a zone",
+          "pourquoi": "A second look at your plants: an AI looks at the photo and the readings, and says what it thinks.",
+          "changements": [
+            "It says whether the plants are doing well and what it sees in the photo.",
+            "It suggests up to 3 changes; the watering threshold and time apply in one click, nothing changes without you.",
+            "You need an Anthropic key; each opinion shows what it cost (a few cents)."
+          ],
+          "ou": "Zones › a zone › The AI's opinion"
+        },
+        "it": {
+          "titre": "Il parere dell'IA su una zona",
+          "pourquoi": "Un secondo sguardo sulle piante: un'IA guarda la foto e le misure, e dice cosa ne pensa.",
+          "changements": [
+            "Dice se le piante stanno bene e cosa vede nella foto.",
+            "Propone al massimo 3 modifiche; la soglia e il tempo di irrigazione si applicano con un clic, niente cambia senza di te.",
+            "Serve una chiave Anthropic; ogni parere dice quanto è costato (pochi centesimi)."
+          ],
+          "ou": "Zone › una zona › Il parere dell'IA"
+        },
+        "es": {
+          "titre": "La opinión de la IA sobre una zona",
+          "pourquoi": "Una segunda mirada a tus plantas: una IA mira la foto y las medidas, y dice lo que piensa.",
+          "changements": [
+            "Dice si las plantas están bien y lo que ve en la foto.",
+            "Propone como mucho 3 cambios; el umbral y el tiempo de riego se aplican con un clic, nada cambia sin ti.",
+            "Hace falta una clave de Anthropic; cada opinión dice lo que ha costado (unos céntimos)."
+          ],
+          "ou": "Zonas › una zona › La opinión de la IA"
+        },
+        "de": {
+          "titre": "Die Meinung der KI zu einer Zone",
+          "pourquoi": "Ein zweiter Blick auf Ihre Pflanzen: Eine KI betrachtet das Foto und die Messwerte und sagt, was sie davon hält.",
+          "changements": [
+            "Sie sagt, ob es den Pflanzen gut geht und was sie auf dem Foto sieht.",
+            "Sie schlägt höchstens 3 Änderungen vor; Gießschwelle und Gießzeit werden mit einem Klick übernommen, ohne Sie ändert sich nichts.",
+            "Sie brauchen einen Anthropic-Schlüssel; jede Meinung zeigt, was sie gekostet hat (ein paar Cent)."
+          ],
+          "ou": "Zonen › eine Zone › Die Meinung der KI"
+        }
+      }
+    },
+    {
       "version": "2.2.232",
       "date": "2026-12-12",
       "cartes": [
