@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.229",
+      "date": "2026-12-12",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une caméra et des capteurs dans chaque zone, si vous voulez",
+          "pourquoi": "Voir vos plantes chaque jour et connaître leur température, leur lumière et l'humidité de leur terre, là où elles poussent.",
+          "changements": [
+            "Un module de zone : une petite carte avec caméra posée dans la zone, sur câble ou au soleil. Vous y mettez seulement les capteurs que vous voulez.",
+            "Dans la page de la zone : sa photo du jour, « Prendre une photo », ses mesures et ses réglages (heure de la photo, câble ou soleil, capteur d'humidité).",
+            "Sans sonde à elle, la zone prend la température du module pour sa canicule et son gel.",
+            "Le plan de câblage donne le matériel, les prix et le câblage (section 26), et le numéro de prise du boîtier sur l'exemple des 8 relais."
+          ],
+          "ou": "Zones › la zone › Module de zone ; Aide › Plan de câblage, section 26"
+        },
+        "en": {
+          "titre": "A camera and sensors in each zone, if you want",
+          "pourquoi": "See your plants every day and know their temperature, light and soil moisture, right where they grow.",
+          "changements": [
+            "A zone module: a small board with a camera placed in the zone, on cable or solar power. You fit only the sensors you want.",
+            "In the zone's page: its daily photo, “Take a photo”, its readings and its settings (photo time, cable or solar, moisture sensor).",
+            "Without its own probe, the zone uses the module's temperature for heatwave and frost.",
+            "The wiring plan gives the hardware, prices and wiring (section 26), and the box socket number on the 8-relay example."
+          ],
+          "ou": "Zones › the zone › Zone module; Help › Wiring plan, section 26"
+        },
+        "it": {
+          "titre": "Una fotocamera e dei sensori in ogni zona, se vuoi",
+          "pourquoi": "Vedere le piante ogni giorno e conoscere temperatura, luce e umidità del terreno, proprio dove crescono.",
+          "changements": [
+            "Un modulo di zona: una piccola scheda con fotocamera posata nella zona, a cavo o a energia solare. Ci metti solo i sensori che vuoi.",
+            "Nella pagina della zona: la foto del giorno, «Scatta una foto», le misure e le impostazioni (ora della foto, cavo o sole, sensore di umidità).",
+            "Senza una sonda propria, la zona usa la temperatura del modulo per caldo e gelo.",
+            "Lo schema di cablaggio indica materiale, prezzi e cablaggio (sezione 26), e il numero di presa del box nell'esempio degli 8 relè."
+          ],
+          "ou": "Zone › la zona › Modulo di zona; Aiuto › Schema di cablaggio, sezione 26"
+        },
+        "es": {
+          "titre": "Una cámara y sensores en cada zona, si quiere",
+          "pourquoi": "Ver sus plantas cada día y conocer su temperatura, su luz y la humedad de su tierra, allí donde crecen.",
+          "changements": [
+            "Un módulo de zona: una pequeña placa con cámara colocada en la zona, con cable o con sol. Solo pone los sensores que quiera.",
+            "En la página de la zona: su foto del día, «Hacer una foto», sus medidas y sus ajustes (hora de la foto, cable o sol, sensor de humedad).",
+            "Sin sonda propia, la zona usa la temperatura del módulo para el calor y la helada.",
+            "El plano de cableado da el material, los precios y el cableado (sección 26), y el número de toma de la caja en el ejemplo de 8 relés."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona; Ayuda › Plano de cableado, sección 26"
+        },
+        "de": {
+          "titre": "Eine Kamera und Sensoren in jeder Zone, wenn Sie möchten",
+          "pourquoi": "Ihre Pflanzen jeden Tag sehen und ihre Temperatur, ihr Licht und ihre Bodenfeuchte kennen, genau dort, wo sie wachsen.",
+          "changements": [
+            "Ein Zonenmodul: eine kleine Platine mit Kamera in der Zone, mit Kabel oder Solarstrom. Sie bauen nur die Sensoren ein, die Sie möchten.",
+            "Auf der Seite der Zone: ihr Tagesfoto, „Foto aufnehmen“, ihre Messwerte und Einstellungen (Uhrzeit des Fotos, Kabel oder Solar, Feuchtesensor).",
+            "Ohne eigenen Fühler nimmt die Zone die Temperatur des Moduls für Hitze und Frost.",
+            "Der Verkabelungsplan nennt Material, Preise und Verkabelung (Abschnitt 26) und die Gehäusebuchse im Beispiel mit 8 Relais."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul; Hilfe › Verkabelungsplan, Abschnitt 26"
+        }
+      }
+    },
+    {
       "version": "2.2.228",
       "date": "2026-12-11",
       "cartes": [
