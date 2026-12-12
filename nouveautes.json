@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.232",
+      "date": "2026-12-12",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Des fiches de plantes plus complètes",
+          "pourquoi": "Pour savoir si une plante va bien, il faut connaître ce qu'elle aime vraiment.",
+          "changements": [
+            "Chaque fiche dit quand la terre est trop mouillée pour elle, et la lumière qu'il lui faut à midi, en lux.",
+            "L'engrais : combien, lequel et tous les combien.",
+            "La couleur normale de ses feuilles : un olivier gris n'est pas malade."
+          ],
+          "ou": "Les plantes › une plante › Ce qu'elle aime"
+        },
+        "en": {
+          "titre": "Fuller plant sheets",
+          "pourquoi": "To know whether a plant is doing well, you need to know what it really likes.",
+          "changements": [
+            "Each sheet says when the soil is too wet for it, and the light it needs at noon, in lux.",
+            "Fertiliser: how much, which kind and how often.",
+            "The normal colour of its leaves: a grey olive tree is not sick."
+          ],
+          "ou": "Plants › a plant › What it likes"
+        },
+        "it": {
+          "titre": "Schede delle piante più complete",
+          "pourquoi": "Per sapere se una pianta sta bene, bisogna sapere cosa le piace davvero.",
+          "changements": [
+            "Ogni scheda dice quando la terra è troppo bagnata per lei, e la luce che le serve a mezzogiorno, in lux.",
+            "Il concime: quanto, quale e ogni quanto.",
+            "Il colore normale delle foglie: un olivo grigio non è malato."
+          ],
+          "ou": "Le piante › una pianta › Cosa le piace"
+        },
+        "es": {
+          "titre": "Fichas de plantas más completas",
+          "pourquoi": "Para saber si una planta está bien, hay que saber lo que de verdad le gusta.",
+          "changements": [
+            "Cada ficha dice cuándo la tierra está demasiado mojada para ella, y la luz que necesita a mediodía, en lux.",
+            "El abono: cuánto, cuál y cada cuánto.",
+            "El color normal de sus hojas: un olivo gris no está enfermo."
+          ],
+          "ou": "Las plantas › una planta › Lo que le gusta"
+        },
+        "de": {
+          "titre": "Vollständigere Pflanzenblätter",
+          "pourquoi": "Um zu wissen, ob es einer Pflanze gut geht, muss man wissen, was sie wirklich mag.",
+          "changements": [
+            "Jedes Blatt sagt, wann die Erde für sie zu nass ist, und welches Licht sie am Mittag braucht, in Lux.",
+            "Der Dünger: wie viel, welcher und wie oft.",
+            "Die normale Blattfarbe: ein grauer Olivenbaum ist nicht krank."
+          ],
+          "ou": "Pflanzen › eine Pflanze › Was sie mag"
+        }
+      }
+    },
+    {
       "version": "2.2.231",
       "date": "2026-12-12",
       "cartes": [
