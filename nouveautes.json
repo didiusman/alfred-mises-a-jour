@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.238",
+      "date": "2026-12-13",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La sonde extérieure passe sur la broche 48",
+          "pourquoi": "La sonde d'air extérieure ne répondait pas sur la broche 46 de la centrale.",
+          "changements": [
+            "Branchez le fil de données de la sonde extérieure sur la broche 48 (à côté de la 46). Le 5 V et la masse ne changent pas.",
+            "La broche 48 n'est plus proposée pour les sorties."
+          ],
+          "ou": "Climat ; guide de câblage, sondes d'air"
+        },
+        "en": {
+          "titre": "The outdoor probe moves to pin 48",
+          "pourquoi": "The outdoor air probe did not answer on pin 46 of the control unit.",
+          "changements": [
+            "Connect the outdoor probe's data wire to pin 48 (next to 46). The 5 V and ground wires do not change.",
+            "Pin 48 is no longer offered for outputs."
+          ],
+          "ou": "Climate; wiring guide, air probes"
+        },
+        "it": {
+          "titre": "La sonda esterna passa al pin 48",
+          "pourquoi": "La sonda dell'aria esterna non rispondeva sul pin 46 della centralina.",
+          "changements": [
+            "Collegate il filo dati della sonda esterna al pin 48 (accanto al 46). I fili 5 V e massa non cambiano.",
+            "Il pin 48 non è più proposto per le uscite."
+          ],
+          "ou": "Clima; guida al cablaggio, sonde dell'aria"
+        },
+        "es": {
+          "titre": "La sonda exterior pasa al pin 48",
+          "pourquoi": "La sonda de aire exterior no respondía en el pin 46 de la central.",
+          "changements": [
+            "Conecte el cable de datos de la sonda exterior al pin 48 (junto al 46). Los cables de 5 V y masa no cambian.",
+            "El pin 48 ya no se ofrece para las salidas."
+          ],
+          "ou": "Clima; guía de cableado, sondas de aire"
+        },
+        "de": {
+          "titre": "Der Außenfühler wechselt auf Pin 48",
+          "pourquoi": "Der Außenluftfühler antwortete an Pin 46 der Zentrale nicht.",
+          "changements": [
+            "Schließen Sie die Datenleitung des Außenfühlers an Pin 48 an (neben Pin 46). 5 V und Masse bleiben gleich.",
+            "Pin 48 wird für Ausgänge nicht mehr angeboten."
+          ],
+          "ou": "Klima; Verkabelungsanleitung, Luftfühler"
+        }
+      }
+    },
+    {
       "version": "2.2.237",
       "date": "2026-12-13",
       "cartes": [
