@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.237",
+      "date": "2026-12-13",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plus de faux « 0 °C » pour la sonde extérieure",
+          "pourquoi": "Une sonde d'air mal reliée renvoyait des zéros que la centrale prenait pour une vraie mesure : Alfred affichait 0 °C dehors.",
+          "changements": [
+            "Une lecture à 0 °C et 0 % ensemble est écartée : la sonde est dite absente au lieu d'un faux gel.",
+            "La centrale aide la sonde à répondre sur un long fil (tirage interne de la broche)."
+          ],
+          "ou": "Climat"
+        },
+        "en": {
+          "titre": "No more false “0 °C” from the outdoor probe",
+          "pourquoi": "A poorly connected air probe sent zeros that the control unit took for a real reading: Alfred showed 0 °C outdoors.",
+          "changements": [
+            "A reading of 0 °C and 0 % together is rejected: the probe is shown as missing instead of a false frost.",
+            "The control unit helps the probe answer over a long wire (the pin's internal pull-up)."
+          ],
+          "ou": "Climate"
+        },
+        "it": {
+          "titre": "Niente più falsi « 0 °C » dalla sonda esterna",
+          "pourquoi": "Una sonda dell'aria collegata male mandava degli zeri che la centralina prendeva per una vera misura: Alfred mostrava 0 °C fuori.",
+          "changements": [
+            "Una lettura di 0 °C e 0 % insieme viene scartata: la sonda risulta assente invece di un falso gelo.",
+            "La centralina aiuta la sonda a rispondere su un filo lungo (pull-up interno del pin)."
+          ],
+          "ou": "Clima"
+        },
+        "es": {
+          "titre": "Se acabaron los falsos « 0 °C » de la sonda exterior",
+          "pourquoi": "Una sonda de aire mal conectada enviaba ceros que la central tomaba por una medida real: Alfred mostraba 0 °C fuera.",
+          "changements": [
+            "Una lectura de 0 °C y 0 % a la vez se descarta: la sonda aparece ausente en lugar de una falsa helada.",
+            "La central ayuda a la sonda a responder con un cable largo (pull-up interno del pin)."
+          ],
+          "ou": "Clima"
+        },
+        "de": {
+          "titre": "Keine falschen „0 °C“ mehr vom Außenfühler",
+          "pourquoi": "Ein schlecht verbundener Luftfühler schickte Nullen, die die Zentrale für einen echten Messwert hielt: Alfred zeigte draußen 0 °C.",
+          "changements": [
+            "Ein Messwert von 0 °C und 0 % zugleich wird verworfen: Der Fühler gilt als fehlend statt als falscher Frost.",
+            "Die Zentrale hilft dem Fühler, über ein langes Kabel zu antworten (interner Pull-up des Pins)."
+          ],
+          "ou": "Klima"
+        }
+      }
+    },
+    {
       "version": "2.2.236",
       "date": "2026-12-12",
       "cartes": [
