@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.239",
+      "date": "2026-12-13",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La sonde extérieure s'affiche enfin",
+          "pourquoi": "La centrale lisait bien la sonde d'air extérieure, mais gardait 0 °C au lieu de la mesure : une erreur dans son programme.",
+          "changements": [
+            "La température et l'humidité extérieures s'affichent de nouveau dans Alfred."
+          ],
+          "ou": "Climat"
+        },
+        "en": {
+          "titre": "The outdoor probe finally shows up",
+          "pourquoi": "The control unit did read the outdoor air probe, but kept 0 °C instead of the reading: a mistake in its program.",
+          "changements": [
+            "The outdoor temperature and humidity show up in Alfred again."
+          ],
+          "ou": "Climate"
+        },
+        "it": {
+          "titre": "La sonda esterna finalmente compare",
+          "pourquoi": "La centralina leggeva la sonda dell'aria esterna, ma teneva 0 °C invece della misura: un errore nel suo programma.",
+          "changements": [
+            "La temperatura e l'umidità esterne compaiono di nuovo in Alfred."
+          ],
+          "ou": "Clima"
+        },
+        "es": {
+          "titre": "La sonda exterior por fin aparece",
+          "pourquoi": "La central leía la sonda de aire exterior, pero guardaba 0 °C en lugar de la medida: un error en su programa.",
+          "changements": [
+            "La temperatura y la humedad exteriores vuelven a aparecer en Alfred."
+          ],
+          "ou": "Clima"
+        },
+        "de": {
+          "titre": "Der Außenfühler wird endlich angezeigt",
+          "pourquoi": "Die Zentrale las den Außenluftfühler zwar, behielt aber 0 °C statt des Messwerts: ein Fehler in ihrem Programm.",
+          "changements": [
+            "Außentemperatur und -feuchte werden in Alfred wieder angezeigt."
+          ],
+          "ou": "Klima"
+        }
+      }
+    },
+    {
       "version": "2.2.238",
       "date": "2026-12-13",
       "cartes": [
