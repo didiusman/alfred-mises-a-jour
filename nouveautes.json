@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.245",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le plan des prises du boîtier à jour",
+          "pourquoi": "Les prises du boîtier ont changé.",
+          "changements": [
+            "Pompe à engrais sur la prise 3 (la 5 est vide), pompe de la cuve 5 V sur la prise 8, débitmètre sur la prise 11."
+          ],
+          "ou": "Aide › Plan de câblage › Les prises du boîtier"
+        },
+        "en": {
+          "titre": "The box sockets plan updated",
+          "pourquoi": "The box sockets have changed.",
+          "changements": [
+            "Fertiliser pump on socket 3 (socket 5 is empty), tank pump 5 V on socket 8, flow meter on socket 11."
+          ],
+          "ou": "Help › Wiring plan › The box sockets"
+        },
+        "it": {
+          "titre": "Il piano delle prese del box aggiornato",
+          "pourquoi": "Le prese del box sono cambiate.",
+          "changements": [
+            "Pompa del concime sulla presa 3 (la 5 è vuota), pompa del serbatoio 5 V sulla presa 8, flussometro sulla presa 11."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › Le prese del box"
+        },
+        "es": {
+          "titre": "El plano de las tomas de la caja, al día",
+          "pourquoi": "Las tomas de la caja han cambiado.",
+          "changements": [
+            "Bomba de abono en la toma 3 (la 5 queda vacía), bomba del depósito 5 V en la toma 8, caudalímetro en la toma 11."
+          ],
+          "ou": "Ayuda › Plano de cableado › Las tomas de la caja"
+        },
+        "de": {
+          "titre": "Der Plan der Gehäusebuchsen ist aktuell",
+          "pourquoi": "Die Buchsen des Gehäuses haben sich geändert.",
+          "changements": [
+            "Düngerpumpe an Buchse 3 (Buchse 5 bleibt frei), Tankpumpe 5 V an Buchse 8, Durchflussmesser an Buchse 11."
+          ],
+          "ou": "Hilfe › Schaltplan › Die Buchsen des Gehäuses"
+        }
+      }
+    },
+    {
       "version": "2.2.244",
       "date": "2026-12-14",
       "cartes": [
