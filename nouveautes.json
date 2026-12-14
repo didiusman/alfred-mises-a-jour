@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.247",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La prise 8 du boîtier posée",
+          "pourquoi": "La prise 8 du boîtier est posée.",
+          "changements": [
+            "Plan des prises : la prise 8 est une GX12 à 4 broches, pour la pompe de la cuve 5 V."
+          ],
+          "ou": "Aide › Plan de câblage › Les prises du boîtier"
+        },
+        "en": {
+          "titre": "Box socket 8 fitted",
+          "pourquoi": "Socket 8 of the box is now fitted.",
+          "changements": [
+            "Sockets plan: socket 8 is a 4-pin GX12, for the 5 V tank pump."
+          ],
+          "ou": "Help › Wiring plan › The box sockets"
+        },
+        "it": {
+          "titre": "La presa 8 del box montata",
+          "pourquoi": "La presa 8 del box è montata.",
+          "changements": [
+            "Piano delle prese: la presa 8 è una GX12 a 4 pin, per la pompa del serbatoio 5 V."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › Le prese del box"
+        },
+        "es": {
+          "titre": "La toma 8 de la caja, montada",
+          "pourquoi": "La toma 8 de la caja está montada.",
+          "changements": [
+            "Plano de las tomas: la toma 8 es una GX12 de 4 pines, para la bomba del depósito 5 V."
+          ],
+          "ou": "Ayuda › Plano de cableado › Las tomas de la caja"
+        },
+        "de": {
+          "titre": "Buchse 8 des Gehäuses eingebaut",
+          "pourquoi": "Buchse 8 des Gehäuses ist eingebaut.",
+          "changements": [
+            "Buchsenplan: Buchse 8 ist eine 4-polige GX12 für die Tankpumpe 5 V."
+          ],
+          "ou": "Hilfe › Schaltplan › Die Buchsen des Gehäuses"
+        }
+      }
+    },
+    {
       "version": "2.2.246",
       "date": "2026-12-14",
       "cartes": [
