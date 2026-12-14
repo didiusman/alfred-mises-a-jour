@@ -1,6 +1,119 @@
 {
   "versions": [
     {
+      "version": "2.2.242",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les LED clignotent à votre goût",
+          "pourquoi": "Un voyant fixe se remarque peu, et vous vouliez choisir quelles LED clignotent.",
+          "changements": [
+            "Courrier arrivé : le voyant du courrier clignote (violet, ou la LED blanche).",
+            "La LED blanche du courrier se branche sur la broche 46 et sa force se règle.",
+            "Chaque LED peut clignoter : fixe, ou de 0,1 à 5 s. Le voyant de la cuve garde le sien."
+          ],
+          "ou": "Tester avant de démarrer › Réglage fin, et la façade de la centrale"
+        },
+        "en": {
+          "titre": "LEDs blink the way you like",
+          "pourquoi": "A steady light is easy to miss, and you wanted to choose which LEDs blink.",
+          "changements": [
+            "Mail arrived: the mail light flashes (purple, or the white LED).",
+            "The white mail LED goes on pin 46 and its brightness can be set.",
+            "Each LED can blink: steady, or 0.1 to 5 s. The tank LED keeps its own."
+          ],
+          "ou": "Test before starting › Fine tuning, and the front of the control unit"
+        },
+        "it": {
+          "titre": "I LED lampeggiano come preferite",
+          "pourquoi": "Una spia fissa si nota poco, e volevate scegliere quali LED lampeggiano.",
+          "changements": [
+            "Posta arrivata: la spia della posta lampeggia (viola, o il LED bianco).",
+            "Il LED bianco della posta va sul pin 46 e la sua intensità si regola.",
+            "Ogni LED può lampeggiare: fisso, o da 0,1 a 5 s. Il LED del serbatoio tiene il suo."
+          ],
+          "ou": "Prova prima di iniziare › Regolazione fine, e il frontale della centralina"
+        },
+        "es": {
+          "titre": "Los LED parpadean a su gusto",
+          "pourquoi": "Un piloto fijo se ve poco, y quería elegir qué LED parpadean.",
+          "changements": [
+            "Correo recibido: el piloto del correo parpadea (violeta, o el LED blanco).",
+            "El LED blanco del correo va en el pin 46 y su intensidad se ajusta.",
+            "Cada LED puede parpadear: fijo, o de 0,1 a 5 s. El LED del depósito conserva el suyo."
+          ],
+          "ou": "Probar antes de empezar › Ajuste fino, y el frontal de la central"
+        },
+        "de": {
+          "titre": "Die LEDs blinken nach Wunsch",
+          "pourquoi": "Eine dauerhaft leuchtende Lampe fällt kaum auf, und Sie wollten wählen, welche LEDs blinken.",
+          "changements": [
+            "Post da: die Post-Leuchte blinkt (violett, oder die weiße LED).",
+            "Die weiße Post-LED kommt an Pin 46, ihre Helligkeit ist einstellbar.",
+            "Jede LED kann blinken: dauerhaft, oder 0,1 bis 5 s. Die Tank-LED behält ihr eigenes."
+          ],
+          "ou": "Vor dem Start testen › Feineinstellung, und die Front der Zentrale"
+        }
+      }
+    },
+    {
+      "version": "2.2.241",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le réglage fin des sondes, plus clair",
+          "pourquoi": "En corrigeant une sonde, on ne voyait pas ce que la sonde mesurait vraiment ni ce qui serait affiché.",
+          "changements": [
+            "Sous chaque correction : la mesure réelle de la sonde, puis la mesure affichée avec la correction.",
+            "La mesure affichée suit le curseur tout de suite."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Réglage fin"
+        },
+        "en": {
+          "titre": "Clearer probe fine tuning",
+          "pourquoi": "When correcting a probe, you could not see what it really measured nor what would be shown.",
+          "changements": [
+            "Under each correction: the probe's actual reading, then the reading shown with the correction.",
+            "The shown reading follows the slider right away."
+          ],
+          "ou": "Settings › Test before starting › Fine tuning"
+        },
+        "it": {
+          "titre": "La regolazione fine delle sonde, più chiara",
+          "pourquoi": "Correggendo una sonda non si vedeva cosa misurasse davvero né cosa sarebbe stato mostrato.",
+          "changements": [
+            "Sotto ogni correzione: la misura reale della sonda, poi quella mostrata con la correzione.",
+            "La misura mostrata segue subito il cursore."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Regolazione fine"
+        },
+        "es": {
+          "titre": "El ajuste fino de las sondas, más claro",
+          "pourquoi": "Al corregir una sonda no se veía lo que medía realmente ni lo que se iba a mostrar.",
+          "changements": [
+            "Debajo de cada corrección: la medida real de la sonda y luego la mostrada con la corrección.",
+            "La medida mostrada sigue al cursor enseguida."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Ajuste fino"
+        },
+        "de": {
+          "titre": "Feineinstellung der Fühler, klarer",
+          "pourquoi": "Beim Korrigieren eines Fühlers sah man weder, was er wirklich misst, noch, was angezeigt wird.",
+          "changements": [
+            "Unter jeder Korrektur: der tatsächliche Wert des Fühlers, dann der angezeigte Wert mit der Korrektur.",
+            "Der angezeigte Wert folgt dem Regler sofort."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Feineinstellung"
+        }
+      }
+    },
+    {
       "version": "2.2.240",
       "date": "2026-12-14",
       "cartes": [
