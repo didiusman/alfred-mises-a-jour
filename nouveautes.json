@@ -1,6 +1,75 @@
 {
   "versions": [
     {
+      "version": "2.2.243",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La loupe mène au mot, la terre et l'eau dans l'historique",
+          "pourquoi": "La loupe trouvait les mots, mais il fallait ensuite les chercher soi-même dans la page.",
+          "changements": [
+            "Toucher un résultat ouvre la page, déplie ce qu'il faut et descend jusqu'à la ligne, mots surlignés.",
+            "Sur une case ou un bouton, le doigt est déjà dessus : la sonde de terre, par exemple, se trouve dans Climat › Sondes, ventilateur et horloge.",
+            "Dans le manuel et le guide de câblage aussi, sans les ouvrir soi-même.",
+            "« Tout montrer » donne tous les résultats.",
+            "La sonde de terre et l'eau consommée dans « Climat et lumière » : vues Terre et Eau, avec l'eau de la période choisie."
+          ],
+          "ou": "La loupe, en haut de chaque page et Climat › Climat et lumière"
+        },
+        "en": {
+          "titre": "Search goes to the word, soil and water in the history",
+          "pourquoi": "Search found the words, but you then had to look for them yourself on the page.",
+          "changements": [
+            "Tapping a result opens the page, expands what is needed and scrolls to the line, words highlighted.",
+            "On a switch or a button, the focus is already on it: the soil probe, for example, is in Climate › Sensors, fan and clock.",
+            "In the manual and the wiring guide too, without opening them yourself.",
+            "“Show all” gives every result.",
+            "The soil probe and the water used in “Climate and light”: Soil and Water views, with the water of the chosen period."
+          ],
+          "ou": "The magnifying glass, at the top of each page and Climate › Climate and light"
+        },
+        "it": {
+          "titre": "La ricerca porta alla parola, terreno e acqua nello storico",
+          "pourquoi": "La ricerca trovava le parole, ma poi bisognava cercarle da soli nella pagina.",
+          "changements": [
+            "Toccare un risultato apre la pagina, apre ciò che serve e scende fino alla riga, parole evidenziate.",
+            "Su un interruttore o un pulsante, il fuoco è già lì: la sonda del terreno, per esempio, è in Clima › Sonde, ventola e orologio.",
+            "Anche nel manuale e nella guida di cablaggio, senza aprirli da soli.",
+            "«Mostra tutto» dà tutti i risultati.",
+            "La sonda del terreno e l'acqua consumata in «Clima e luce»: viste Terreno e Acqua, con l'acqua del periodo scelto."
+          ],
+          "ou": "La lente, in alto in ogni pagina e Clima › Clima e luce"
+        },
+        "es": {
+          "titre": "La lupa lleva a la palabra, tierra y agua en el historial",
+          "pourquoi": "La lupa encontraba las palabras, pero luego había que buscarlas uno mismo en la página.",
+          "changements": [
+            "Tocar un resultado abre la página, despliega lo necesario y baja hasta la línea, con las palabras resaltadas.",
+            "En un interruptor o un botón, el foco ya está ahí: la sonda de tierra, por ejemplo, está en Clima › Sondas, ventilador y reloj.",
+            "También en el manual y la guía de cableado, sin abrirlos uno mismo.",
+            "«Mostrar todo» da todos los resultados.",
+            "La sonda de tierra y el agua consumida en «Clima y luz»: vistas Tierra y Agua, con el agua del periodo elegido."
+          ],
+          "ou": "La lupa, arriba en cada página y Clima › Clima y luz"
+        },
+        "de": {
+          "titre": "Die Suche führt zum Wort, Boden und Wasser im Verlauf",
+          "pourquoi": "Die Suche fand die Wörter, aber man musste sie danach selbst auf der Seite suchen.",
+          "changements": [
+            "Ein Tipp auf ein Ergebnis öffnet die Seite, klappt das Nötige auf und scrollt zur Zeile, Wörter hervorgehoben.",
+            "Bei einem Schalter oder Knopf ist der Fokus schon darauf: der Bodenfühler zum Beispiel liegt unter Klima › Fühler, Lüfter und Uhr.",
+            "Auch im Handbuch und in der Verdrahtungsanleitung, ohne sie selbst zu öffnen.",
+            "„Alle zeigen“ zeigt alle Ergebnisse.",
+            "Der Bodenfühler und der Wasserverbrauch in „Klima und Licht“: Ansichten Boden und Wasser, mit dem Wasser des gewählten Zeitraums."
+          ],
+          "ou": "Die Lupe, oben auf jeder Seite und Klima › Klima und Licht"
+        }
+      }
+    },
+    {
       "version": "2.2.242",
       "date": "2026-12-14",
       "cartes": [
