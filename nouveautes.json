@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.240",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La mesure lue à côté de la mesure corrigée",
+          "pourquoi": "Dans le réglage fin, seule la mesure corrigée s'affichait, même sans correction : on ne savait pas ce que la sonde mesurait vraiment.",
+          "changements": [
+            "Chaque correction des sondes affiche la mesure lue et la mesure corrigée."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Réglage fin"
+        },
+        "en": {
+          "titre": "The measured reading next to the corrected one",
+          "pourquoi": "In fine tuning, only the corrected reading was shown, even without a correction: you could not tell what the probe really measured.",
+          "changements": [
+            "Each probe correction shows the measured and the corrected reading."
+          ],
+          "ou": "Settings › Test before starting › Fine tuning"
+        },
+        "it": {
+          "titre": "La misura letta accanto a quella corretta",
+          "pourquoi": "Nella regolazione fine si vedeva solo la misura corretta, anche senza correzione: non si sapeva cosa misurasse davvero la sonda.",
+          "changements": [
+            "Ogni correzione delle sonde mostra la misura letta e quella corretta."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Regolazione fine"
+        },
+        "es": {
+          "titre": "La medida leída junto a la corregida",
+          "pourquoi": "En el ajuste fino solo se veía la medida corregida, incluso sin corrección: no se sabía qué medía realmente la sonda.",
+          "changements": [
+            "Cada corrección de las sondas muestra la medida leída y la corregida."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Ajuste fino"
+        },
+        "de": {
+          "titre": "Der gemessene Wert neben dem korrigierten",
+          "pourquoi": "In der Feineinstellung wurde nur der korrigierte Wert angezeigt, auch ohne Korrektur: man wusste nicht, was der Fühler wirklich misst.",
+          "changements": [
+            "Jede Fühlerkorrektur zeigt den gemessenen und den korrigierten Wert."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Feineinstellung"
+        }
+      }
+    },
+    {
       "version": "2.2.239",
       "date": "2026-12-13",
       "cartes": [
