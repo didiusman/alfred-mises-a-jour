@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.248",
+      "date": "2026-12-14",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le mode et la température sur les tuiles",
+          "pourquoi": "Pour voir d'un coup d'œil comment arrose chaque zone et quelle température il y fait, sans ouvrir sa page.",
+          "changements": [
+            "Sous le nom de chaque zone : son mode (Nuit, Jour, 24 h, Minuterie) et la température de sa sonde.",
+            "Sur la tuile d'un module déporté : le mode et la température de chacune de ses zones, et le temps d'arrosage dépassé.",
+            "L'écran de la centrale affiche « ALFRED : PAS RELIE » quand Alfred ne lui parle plus.",
+            "Le module déporté doit lui aussi être à jour pour donner ses températures."
+          ],
+          "ou": "Accueil et Zones : les tuiles"
+        },
+        "en": {
+          "titre": "Mode and temperature on the tiles",
+          "pourquoi": "To see at a glance how each zone waters and its temperature, without opening its page.",
+          "changements": [
+            "Under each zone's name: its mode (Night, Day, 24 h, Timer) and its probe's temperature.",
+            "On a remote module's tile: the mode and temperature of each of its zones, and watering time exceeded.",
+            "The control unit's screen shows « ALFRED: NO LINK » when Alfred stops talking to it.",
+            "The remote module must be updated too to send its temperatures."
+          ],
+          "ou": "Home and Zones: the tiles"
+        },
+        "it": {
+          "titre": "Modalità e temperatura sulle tessere",
+          "pourquoi": "Per vedere a colpo d'occhio come irriga ogni zona e la sua temperatura, senza aprirne la pagina.",
+          "changements": [
+            "Sotto il nome di ogni zona: la modalità (Notte, Giorno, 24 h, Timer) e la temperatura della sua sonda.",
+            "Sulla tessera di un modulo remoto: modalità e temperatura di ciascuna zona, e il tempo di irrigazione superato.",
+            "Lo schermo della centralina mostra « ALFRED: NON COLLEG. » quando Alfred non le parla più.",
+            "Anche il modulo remoto deve essere aggiornato per inviare le temperature."
+          ],
+          "ou": "Home e Zone: le tessere"
+        },
+        "es": {
+          "titre": "Modo y temperatura en las fichas",
+          "pourquoi": "Para ver de un vistazo cómo riega cada zona y su temperatura, sin abrir su página.",
+          "changements": [
+            "Bajo el nombre de cada zona: su modo (Noche, Día, 24 h, Horario) y la temperatura de su sonda.",
+            "En la ficha de un módulo remoto: el modo y la temperatura de cada zona, y el tiempo de riego superado.",
+            "La pantalla de la central muestra « ALFRED: SIN ENLACE » cuando Alfred deja de hablarle.",
+            "El módulo remoto también debe estar actualizado para enviar sus temperaturas."
+          ],
+          "ou": "Inicio y Zonas: las fichas"
+        },
+        "de": {
+          "titre": "Modus und Temperatur auf den Kacheln",
+          "pourquoi": "Auf einen Blick sehen, wie jede Zone bewässert und wie warm es dort ist, ohne ihre Seite zu öffnen.",
+          "changements": [
+            "Unter dem Namen jeder Zone: ihr Modus (Nacht, Tag, 24 h, Zeitschaltung) und die Temperatur ihres Fühlers.",
+            "Auf der Kachel eines entfernten Moduls: Modus und Temperatur jeder Zone, und überschrittene Bewässerungszeit.",
+            "Der Bildschirm der Zentrale zeigt « ALFRED: GETRENNT », wenn Alfred nicht mehr mit ihr spricht.",
+            "Auch das entfernte Modul muss aktualisiert sein, um seine Temperaturen zu senden."
+          ],
+          "ou": "Startseite und Zonen: die Kacheln"
+        }
+      }
+    },
+    {
       "version": "2.2.247",
       "date": "2026-12-14",
       "cartes": [
