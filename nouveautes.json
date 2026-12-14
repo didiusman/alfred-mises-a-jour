@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.246",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les guides à jour dès la mise à jour",
+          "pourquoi": "Après une mise à jour, le téléphone pouvait montrer encore une heure l'ancien plan de câblage.",
+          "changements": [
+            "Les guides (manuel, plan de câblage) sont relus dès qu'Alfred change de version."
+          ],
+          "ou": "Aide › Plan de câblage"
+        },
+        "en": {
+          "titre": "Guides up to date right after the update",
+          "pourquoi": "After an update, the phone could still show the old wiring plan for an hour.",
+          "changements": [
+            "The guides (manual, wiring plan) are read again as soon as Alfred changes version."
+          ],
+          "ou": "Help › Wiring plan"
+        },
+        "it": {
+          "titre": "Guide aggiornate subito dopo l'aggiornamento",
+          "pourquoi": "Dopo un aggiornamento, il telefono poteva mostrare ancora per un'ora il vecchio schema di cablaggio.",
+          "changements": [
+            "Le guide (manuale, schema di cablaggio) vengono rilette appena Alfred cambia versione."
+          ],
+          "ou": "Aiuto › Schema di cablaggio"
+        },
+        "es": {
+          "titre": "Las guías al día justo tras la actualización",
+          "pourquoi": "Tras una actualización, el teléfono podía mostrar todavía una hora el plano de cableado anterior.",
+          "changements": [
+            "Las guías (manual, plano de cableado) se vuelven a leer en cuanto Alfred cambia de versión."
+          ],
+          "ou": "Ayuda › Plano de cableado"
+        },
+        "de": {
+          "titre": "Anleitungen gleich nach dem Update aktuell",
+          "pourquoi": "Nach einem Update konnte das Handy noch eine Stunde lang den alten Schaltplan zeigen.",
+          "changements": [
+            "Die Anleitungen (Handbuch, Schaltplan) werden neu gelesen, sobald Alfred die Version wechselt."
+          ],
+          "ou": "Hilfe › Schaltplan"
+        }
+      }
+    },
+    {
       "version": "2.2.245",
       "date": "2026-12-14",
       "cartes": [
