@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.244",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La barre du bas reste en place sur le téléphone",
+          "pourquoi": "Dans « Tester avant de démarrer », la barre du bas était décalée et toute la page glissait de côté sur le téléphone.",
+          "changements": [
+            "La page reste à la largeur de l'écran ; le tableau « Mes sorties » défile seul, dans son cadre."
+          ],
+          "ou": "Appareils › Tester avant de démarrer, sur le téléphone"
+        },
+        "en": {
+          "titre": "The bottom bar stays in place on the phone",
+          "pourquoi": "In “Test before starting”, the bottom bar was shifted and the whole page slid sideways on the phone.",
+          "changements": [
+            "The page keeps the width of the screen; the “My outputs” table scrolls on its own, in its frame."
+          ],
+          "ou": "Devices › Test before starting, on the phone"
+        },
+        "it": {
+          "titre": "La barra in basso resta al suo posto sul telefono",
+          "pourquoi": "In «Prova prima di iniziare», la barra in basso era spostata e tutta la pagina scivolava di lato sul telefono.",
+          "changements": [
+            "La pagina resta larga quanto lo schermo; la tabella «Le mie uscite» scorre da sola, nel suo riquadro."
+          ],
+          "ou": "Apparecchi › Prova prima di iniziare, sul telefono"
+        },
+        "es": {
+          "titre": "La barra inferior se queda en su sitio en el teléfono",
+          "pourquoi": "En «Probar antes de empezar», la barra inferior estaba desplazada y toda la página se deslizaba de lado en el teléfono.",
+          "changements": [
+            "La página conserva el ancho de la pantalla; la tabla «Mis salidas» se desplaza sola, en su marco."
+          ],
+          "ou": "Aparatos › Probar antes de empezar, en el teléfono"
+        },
+        "de": {
+          "titre": "Die untere Leiste bleibt auf dem Handy an ihrem Platz",
+          "pourquoi": "In „Vor dem Start testen“ war die untere Leiste verschoben und die ganze Seite rutschte auf dem Handy zur Seite.",
+          "changements": [
+            "Die Seite behält die Breite des Bildschirms; die Tabelle „Meine Ausgänge“ scrollt allein in ihrem Rahmen."
+          ],
+          "ou": "Geräte › Vor dem Start testen, auf dem Handy"
+        }
+      }
+    },
+    {
       "version": "2.2.243",
       "date": "2026-12-14",
       "cartes": [
