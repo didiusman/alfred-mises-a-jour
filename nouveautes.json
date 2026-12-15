@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.255",
+      "date": "2026-12-15",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La santé d'Alfred, d'un coup d'œil",
+          "pourquoi": "Pour qu'un petit programme du PC puisse surveiller Alfred et dire si tout va bien.",
+          "changements": [
+            "Une nouvelle case dans la sécurité : « Laisser lire la santé d'Alfred sans mot de passe ». Elle est décochée au départ.",
+            "Cochée, l'adresse /sante dit si tout va bien, ce qu'il faut voir, et l'état de la centrale, de la cuve, du gel, des zones et des modules.",
+            "C'est seulement à lire : personne ne peut rien changer, et aucun mot de passe n'y apparaît."
+          ],
+          "ou": "Réglages › Wi-Fi et sécurité, sous « Mot de passe oublié »"
+        },
+        "en": {
+          "titre": "Alfred's health at a glance",
+          "pourquoi": "So a small PC program can watch Alfred and tell whether all is well.",
+          "changements": [
+            "A new box in security: « Let Alfred's health be read without a password ». It starts unticked.",
+            "Once ticked, the /sante address tells whether all is well, what to check, and the state of the control unit, the tank, frost, the zones and the modules.",
+            "It is read only: nobody can change anything, and no password appears there."
+          ],
+          "ou": "Settings › Wi-Fi and security, under « Forgotten password »"
+        },
+        "it": {
+          "titre": "La salute di Alfred, a colpo d'occhio",
+          "pourquoi": "Perché un piccolo programma del PC possa sorvegliare Alfred e dire se va tutto bene.",
+          "changements": [
+            "Una nuova casella nella sicurezza: « Lasciar leggere la salute di Alfred senza password ». All'inizio è senza spunta.",
+            "Con la spunta, l'indirizzo /sante dice se va tutto bene, cosa controllare, e lo stato della centralina, del serbatoio, del gelo, delle zone e dei moduli.",
+            "È solo da leggere: nessuno può cambiare niente, e nessuna password vi compare."
+          ],
+          "ou": "Impostazioni › Wi-Fi e sicurezza, sotto « Password dimenticata »"
+        },
+        "es": {
+          "titre": "La salud de Alfred, de un vistazo",
+          "pourquoi": "Para que un pequeño programa del PC pueda vigilar a Alfred y decir si todo va bien.",
+          "changements": [
+            "Una casilla nueva en la seguridad: « Dejar leer la salud de Alfred sin contraseña ». Al principio está sin marcar.",
+            "Marcada, la dirección /sante dice si todo va bien, qué revisar, y el estado de la central, del depósito, de la helada, de las zonas y de los módulos.",
+            "Es solo para leer: nadie puede cambiar nada, y no aparece ninguna contraseña."
+          ],
+          "ou": "Ajustes › Wi-Fi y seguridad, debajo de « Contraseña olvidada »"
+        },
+        "de": {
+          "titre": "Alfreds Zustand auf einen Blick",
+          "pourquoi": "Damit ein kleines PC-Programm Alfred überwachen und sagen kann, ob alles gut ist.",
+          "changements": [
+            "Ein neues Kästchen in der Sicherheit: « Alfreds Zustand ohne Passwort lesen lassen ». Am Anfang ist es leer.",
+            "Angekreuzt sagt die Adresse /sante, ob alles gut ist, was zu prüfen ist, und den Zustand der Zentrale, des Tanks, des Frosts, der Zonen und der Module.",
+            "Nur zum Lesen: Niemand kann etwas ändern, und kein Passwort erscheint dort."
+          ],
+          "ou": "Einstellungen › WLAN und Sicherheit, unter « Passwort vergessen »"
+        }
+      }
+    },
+    {
       "version": "2.2.254",
       "date": "2026-12-14",
       "cartes": [
