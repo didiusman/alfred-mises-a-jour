@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.253",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Centrale OK, module déconnecté",
+          "pourquoi": "« Module déconnecté » seul faisait croire que la centrale était perdue.",
+          "changements": [
+            "Quand un boîtier Wi-Fi ne répond plus, l'accueil dit « Centrale OK, module … déconnecté », avec son nom ou son adresse."
+          ],
+          "ou": "L'accueil, en haut"
+        },
+        "en": {
+          "titre": "Control unit OK, module disconnected",
+          "pourquoi": "« Module disconnected » alone made you think the control unit was lost.",
+          "changements": [
+            "When a Wi-Fi box stops answering, the home page says « Control unit OK, module … disconnected », with its name or address."
+          ],
+          "ou": "The home page, at the top"
+        },
+        "it": {
+          "titre": "Centralina OK, modulo scollegato",
+          "pourquoi": "« Modulo scollegato » da solo faceva pensare che la centralina fosse persa.",
+          "changements": [
+            "Quando una scatola Wi-Fi non risponde più, la home dice « Centralina OK, modulo … scollegato », con il nome o l'indirizzo."
+          ],
+          "ou": "La home, in alto"
+        },
+        "es": {
+          "titre": "Central OK, módulo desconectado",
+          "pourquoi": "« Módulo desconectado » solo hacía creer que la central estaba perdida.",
+          "changements": [
+            "Cuando una caja Wi-Fi deja de responder, el inicio dice « Central OK, módulo … desconectado », con su nombre o su dirección."
+          ],
+          "ou": "El inicio, arriba"
+        },
+        "de": {
+          "titre": "Zentrale OK, Modul getrennt",
+          "pourquoi": "« Modul getrennt » allein ließ glauben, die Zentrale sei verloren.",
+          "changements": [
+            "Wenn eine WLAN-Box nicht mehr antwortet, sagt die Startseite « Zentrale OK, Modul … getrennt », mit Name oder Adresse."
+          ],
+          "ou": "Die Startseite, oben"
+        }
+      }
+    },
+    {
       "version": "2.2.252",
       "date": "2026-12-14",
       "cartes": [
