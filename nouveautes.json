@@ -1,6 +1,67 @@
 {
   "versions": [
     {
+      "version": "2.2.249",
+      "date": "2026-12-14",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Des tuiles à mon goût, une loupe précise",
+          "pourquoi": "Pour voir sur l'accueil seulement ce qui compte, et trouver un réglage ou un branchement du premier coup.",
+          "changements": [
+            "Personnaliser l'accueil › Ce que montrent les tuiles : une ligne par zone, on coche l'humidité, l'état, le mode, la température. Rien de coché : le nom seul.",
+            "La loupe va pile au bon endroit : « câblage électrovanne » ouvre la partie des électrovannes du plan de câblage, « réglage de la lumière » le capteur de lumière.",
+            "Le meilleur résultat est encadré : Entrée y mène tout droit."
+          ],
+          "ou": "Personnaliser l'accueil, et la loupe en haut"
+        },
+        "en": {
+          "titre": "Tiles my way, a precise search",
+          "pourquoi": "To see on the home page only what matters, and find a setting or a connection first time.",
+          "changements": [
+            "Customise the home page › What the tiles show: one row per zone, tick moisture, status, mode, temperature. Nothing ticked: just the name.",
+            "The search goes straight to the right place: « wiring valve » opens the valves part of the wiring plan, « light setting » the light sensor.",
+            "The best result is framed: Enter takes you straight there."
+          ],
+          "ou": "Customise the home page, and the magnifier at the top"
+        },
+        "it": {
+          "titre": "Tessere a modo mio, una ricerca precisa",
+          "pourquoi": "Per vedere nella home solo ciò che conta, e trovare un'impostazione o un collegamento al primo colpo.",
+          "changements": [
+            "Personalizza la home › Cosa mostrano le tessere: una riga per zona, spunta umidità, stato, modalità, temperatura. Niente spuntato: solo il nome.",
+            "La lente va dritta al posto giusto: « cablaggio elettrovalvola » apre la parte delle elettrovalvole dello schema, « impostazione luce » il sensore di luce.",
+            "Il risultato migliore è incorniciato: Invio ci porta subito."
+          ],
+          "ou": "Personalizza la home, e la lente in alto"
+        },
+        "es": {
+          "titre": "Fichas a mi gusto, una búsqueda precisa",
+          "pourquoi": "Para ver en el inicio solo lo que importa, y encontrar un ajuste o una conexión a la primera.",
+          "changements": [
+            "Personalizar el inicio › Qué muestran las fichas: una fila por zona, marca humedad, estado, modo, temperatura. Nada marcado: solo el nombre.",
+            "La lupa va directa al sitio correcto: « cableado electroválvula » abre la parte de las electroválvulas del esquema, « ajuste luz » el sensor de luz.",
+            "El mejor resultado está enmarcado: Intro lleva directamente."
+          ],
+          "ou": "Personalizar el inicio, y la lupa arriba"
+        },
+        "de": {
+          "titre": "Kacheln nach Wunsch, eine genaue Suche",
+          "pourquoi": "Auf der Startseite nur das Wichtige sehen und eine Einstellung oder einen Anschluss sofort finden.",
+          "changements": [
+            "Startseite anpassen › Was die Kacheln zeigen: eine Zeile pro Zone, Feuchte, Zustand, Modus, Temperatur anhaken. Nichts angehakt: nur der Name.",
+            "Die Lupe führt direkt an die richtige Stelle: « Verkabelung Ventil » öffnet die Ventile im Schaltplan, « Einstellung Licht » den Lichtsensor.",
+            "Der beste Treffer ist umrahmt: Eingabe führt direkt dorthin."
+          ],
+          "ou": "Startseite anpassen, und die Lupe oben"
+        }
+      }
+    },
+    {
       "version": "2.2.248",
       "date": "2026-12-14",
       "cartes": [
