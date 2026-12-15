@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.254",
+      "date": "2026-12-14",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Essayer la cuve vide, en réserve ou pleine",
+          "pourquoi": "Pour tout essayer sans toucher aux flotteurs, avant de laisser Alfred arroser seul.",
+          "changements": [
+            "Dans « Tester avant de démarrer », quatre boutons : Réelle, Vide, Réserve, Pleine. La centrale fait comme si la cuve était à ce niveau jusqu'à la fin des essais.",
+            "La pompe de la cuve suit ce faux niveau : elle peut tourner à sec, alors elle s'arrête seule au bout de 10 secondes. Jamais s'il gèle.",
+            "Pendant ce faux niveau, aucune alerte sur le téléphone."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs, sous la cuve"
+        },
+        "en": {
+          "titre": "Try the tank empty, on reserve or full",
+          "pourquoi": "To test everything without touching the floats, before letting Alfred water on its own.",
+          "changements": [
+            "In « Test before starting », four buttons: Real, Empty, Reserve, Full. The control unit acts as if the tank were at that level until the tests end.",
+            "The tank pump follows this pretend level: it may run dry, so it stops by itself after 10 seconds. Never when it freezes.",
+            "During this pretend level, no alert on the phone."
+          ],
+          "ou": "Settings › Test before starting › Sensors, under the tank"
+        },
+        "it": {
+          "titre": "Provare il serbatoio vuoto, in riserva o pieno",
+          "pourquoi": "Per provare tutto senza toccare i galleggianti, prima di lasciare irrigare Alfred da solo.",
+          "changements": [
+            "In « Prova prima di iniziare », quattro pulsanti: Reale, Vuoto, Riserva, Pieno. La centralina fa come se il serbatoio fosse a quel livello fino alla fine delle prove.",
+            "La pompa del serbatoio segue questo livello finto: può girare a secco, quindi si ferma da sola dopo 10 secondi. Mai se gela.",
+            "Durante il livello finto, nessun avviso sul telefono."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori, sotto il serbatoio"
+        },
+        "es": {
+          "titre": "Probar el depósito vacío, en reserva o lleno",
+          "pourquoi": "Para probarlo todo sin tocar las boyas, antes de dejar que Alfred riegue solo.",
+          "changements": [
+            "En « Probar antes de empezar », cuatro botones: Real, Vacío, Reserva, Lleno. La central hace como si el depósito estuviera a ese nivel hasta el final de las pruebas.",
+            "La bomba del depósito sigue este nivel ficticio: puede girar en seco, así que se para sola a los 10 segundos. Nunca si hiela.",
+            "Durante el nivel ficticio, ninguna alerta en el teléfono."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores, bajo el depósito"
+        },
+        "de": {
+          "titre": "Den Tank leer, auf Reserve oder voll testen",
+          "pourquoi": "Um alles zu testen, ohne die Schwimmer zu berühren, bevor Alfred allein bewässert.",
+          "changements": [
+            "In « Vor dem Start testen » vier Knöpfe: Echt, Leer, Reserve, Voll. Die Zentrale tut bis zum Ende der Tests so, als wäre der Tank auf diesem Stand.",
+            "Die Tankpumpe folgt diesem vorgetäuschten Stand: Sie kann trocken laufen und stoppt daher nach 10 Sekunden von selbst. Nie bei Frost.",
+            "Während des vorgetäuschten Stands kein Alarm auf dem Telefon."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren, unter dem Tank"
+        }
+      }
+    },
+    {
       "version": "2.2.253",
       "date": "2026-12-14",
       "cartes": [
