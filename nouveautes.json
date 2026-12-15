@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.252",
+      "date": "2026-12-14",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le bouton bleu s'appelle ARROSER",
+          "pourquoi": "Il lance la marche forcée (toutes les zones arrosent) : le nom « POMPE » faisait croire qu'il commandait une pompe.",
+          "changements": [
+            "Plan de câblage, manuel et essais : le bouton bleu (broche 26) s'appelle ARROSER (marche forcée).",
+            "L'accueil dit quel module est déconnecté : « Module Jardin déconnecté », pour ne pas croire que c'est la centrale."
+          ],
+          "ou": "Aide › Plan de câblage › Les boutons"
+        },
+        "en": {
+          "titre": "The blue button is called WATER",
+          "pourquoi": "It starts forced watering (all zones water): the name « PUMP » suggested it drove a pump.",
+          "changements": [
+            "Wiring plan, manual and tests: the blue button (pin 26) is called WATER (forced watering).",
+            "The home page says which module is disconnected: « Module Garden disconnected », so you don't think it is the control unit."
+          ],
+          "ou": "Help › Wiring plan › The buttons"
+        },
+        "it": {
+          "titre": "Il pulsante blu si chiama IRRIGA",
+          "pourquoi": "Avvia l'irrigazione forzata (tutte le zone): il nome « POMPA » faceva pensare a una pompa.",
+          "changements": [
+            "Schema, manuale e prove: il pulsante blu (pin 26) si chiama IRRIGA (irrigazione forzata).",
+            "La home dice quale modulo è scollegato: « Modulo Giardino scollegato », per non pensare che sia la centralina."
+          ],
+          "ou": "Aiuto › Schema di cablaggio › I pulsanti"
+        },
+        "es": {
+          "titre": "El botón azul se llama REGAR",
+          "pourquoi": "Lanza el riego forzado (todas las zonas riegan): el nombre « BOMBA » hacía pensar en una bomba.",
+          "changements": [
+            "Esquema, manual y pruebas: el botón azul (pin 26) se llama REGAR (riego forzado).",
+            "El inicio dice qué módulo está desconectado: « Módulo Jardín desconectado », para no creer que es la central."
+          ],
+          "ou": "Ayuda › Esquema de cableado › Los botones"
+        },
+        "de": {
+          "titre": "Die blaue Taste heißt GIESSEN",
+          "pourquoi": "Sie startet die Zwangsbewässerung (alle Zonen): der Name « PUMPE » ließ an eine Pumpe denken.",
+          "changements": [
+            "Schaltplan, Handbuch und Tests: die blaue Taste (Pin 26) heißt GIESSEN (Zwangsbewässerung).",
+            "Die Startseite sagt, welches Modul getrennt ist: « Modul Garten getrennt », damit man nicht an die Zentrale denkt."
+          ],
+          "ou": "Hilfe › Schaltplan › Die Tasten"
+        }
+      }
+    },
+    {
       "version": "2.2.251",
       "date": "2026-12-14",
       "cartes": [
