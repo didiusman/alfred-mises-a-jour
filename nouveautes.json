@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.256",
+      "date": "2026-12-15",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une guirlande de Noël sur la centrale",
+          "pourquoi": "Pour les fêtes : les voyants de la centrale clignotent comme une guirlande.",
+          "changements": [
+            "Cinq choix : Arrêt, Chenillard, Clignotant, Étoiles et Vague. Le choix part tout de suite.",
+            "Chaque voyant garde sa force réglée, et celui du courrier passe par sept couleurs.",
+            "La guirlande s'arrête pendant les essais et dès qu'il y a un défaut, pour que les voyants reprennent leur sens. Le gel ne l'arrête pas."
+          ],
+          "ou": "Accueil › Personnaliser › Guirlande de Noël"
+        },
+        "en": {
+          "titre": "Christmas lights on the control unit",
+          "pourquoi": "For the holidays: the control unit lights blink like Christmas lights.",
+          "changements": [
+            "Five choices: Off, Chaser, Blink, Stars and Wave. The choice applies at once.",
+            "Each light keeps its set brightness, and the mail light goes through seven colours.",
+            "The lights stop during the tests and as soon as there is a fault, so the lights get their meaning back. Frost does not stop them."
+          ],
+          "ou": "Home › Customise › Christmas lights"
+        },
+        "it": {
+          "titre": "Luci di Natale sulla centralina",
+          "pourquoi": "Per le feste: le spie della centralina lampeggiano come una ghirlanda.",
+          "changements": [
+            "Cinque scelte: Spenta, Rincorsa, Lampeggio, Stelle e Onda. La scelta parte subito.",
+            "Ogni spia tiene la sua intensità, e quella della posta passa per sette colori.",
+            "Le luci si fermano durante le prove e appena c'è un guasto, perché le spie ritrovino il loro significato. Il gelo non le ferma."
+          ],
+          "ou": "Home › Personalizza › Luci di Natale"
+        },
+        "es": {
+          "titre": "Una guirnalda de Navidad en la central",
+          "pourquoi": "Para las fiestas: las luces de la central parpadean como una guirnalda.",
+          "changements": [
+            "Cinco opciones: Apagada, Persecución, Parpadeo, Estrellas y Ola. La elección se aplica en el acto.",
+            "Cada luz conserva su intensidad, y la del correo pasa por siete colores.",
+            "La guirnalda se detiene durante las pruebas y en cuanto hay un fallo, para que las luces recuperen su sentido. La helada no la detiene."
+          ],
+          "ou": "Inicio › Personalizar › Guirnalda de Navidad"
+        },
+        "de": {
+          "titre": "Weihnachtslichter an der Zentrale",
+          "pourquoi": "Für die Feiertage: Die Leuchten der Zentrale blinken wie eine Lichterkette.",
+          "changements": [
+            "Fünf Möglichkeiten: Aus, Lauflicht, Blinken, Sterne und Welle. Die Wahl gilt sofort.",
+            "Jede Leuchte behält ihre eingestellte Helligkeit, und die Post-Leuchte geht durch sieben Farben.",
+            "Die Lichter hören während der Tests auf und sobald ein Fehler da ist, damit die Leuchten ihre Bedeutung zurückbekommen. Frost hält sie nicht an."
+          ],
+          "ou": "Startseite › Anpassen › Weihnachtslichter"
+        }
+      }
+    },
+    {
       "version": "2.2.255",
       "date": "2026-12-15",
       "cartes": [
