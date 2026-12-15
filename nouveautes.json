@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.250",
+      "date": "2026-12-14",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La loupe va jusqu'à la bonne partie",
+          "pourquoi": "Sur l'écran de Didier, la loupe s'arrêtait sur le sommaire d'un guide, ou sur un mot qui en cachait un autre.",
+          "changements": [
+            "« câblage électrovanne », « pompe à engrais » : la page descend jusqu'à la partie, plus sur la ligne du sommaire.",
+            "« sonde aire » trouve les sondes d'air, et plus « une paire » d'un câble."
+          ],
+          "ou": "La loupe, en haut"
+        },
+        "en": {
+          "titre": "The search goes all the way to the right part",
+          "pourquoi": "On Didier's screen, the search stopped on a guide's contents list, or on a word hidden inside another.",
+          "changements": [
+            "« wiring valve », « fertiliser pump »: the page scrolls to the part itself, not to its line in the contents.",
+            "A word found at the start of a word now comes before the same letters inside another word."
+          ],
+          "ou": "The magnifier, at the top"
+        },
+        "it": {
+          "titre": "La lente arriva alla parte giusta",
+          "pourquoi": "Sullo schermo di Didier, la lente si fermava sull'indice di una guida, o su una parola nascosta in un'altra.",
+          "changements": [
+            "« cablaggio elettrovalvola », « pompa concime »: la pagina scende fino alla parte, non più alla riga dell'indice.",
+            "Una parola trovata all'inizio di una parola passa prima delle stesse lettere dentro un'altra."
+          ],
+          "ou": "La lente, in alto"
+        },
+        "es": {
+          "titre": "La lupa llega a la parte correcta",
+          "pourquoi": "En la pantalla de Didier, la lupa se paraba en el índice de una guía, o en una palabra escondida dentro de otra.",
+          "changements": [
+            "« cableado electroválvula », « bomba de abono »: la página baja hasta la parte, ya no a la línea del índice.",
+            "Una palabra encontrada al inicio de una palabra pasa antes que las mismas letras dentro de otra."
+          ],
+          "ou": "La lupa, arriba"
+        },
+        "de": {
+          "titre": "Die Lupe führt bis zum richtigen Abschnitt",
+          "pourquoi": "Auf Didiers Bildschirm blieb die Lupe am Inhaltsverzeichnis einer Anleitung hängen oder an einem Wort, das in einem anderen steckte.",
+          "changements": [
+            "« Verkabelung Ventil », « Düngerpumpe »: die Seite scrollt bis zum Abschnitt, nicht mehr zur Zeile im Inhaltsverzeichnis.",
+            "Ein Wort am Wortanfang kommt jetzt vor denselben Buchstaben mitten in einem anderen Wort."
+          ],
+          "ou": "Die Lupe, oben"
+        }
+      }
+    },
+    {
       "version": "2.2.249",
       "date": "2026-12-14",
       "cartes": [
