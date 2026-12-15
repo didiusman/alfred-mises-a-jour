@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.251",
+      "date": "2026-12-14",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La loupe prévient avant un endroit protégé",
+          "pourquoi": "Les essais commandent les vannes et les relais : on sait avant d'y aller qu'il faudra leur mot de passe.",
+          "changements": [
+            "Un résultat dans « Tester avant de démarrer » porte « 🔒 Endroit protégé ».",
+            "La page met en garde, le clavier est dans le mot de passe ; s'il est bon, elle va pile au réglage."
+          ],
+          "ou": "La loupe, en haut"
+        },
+        "en": {
+          "titre": "The search warns before a protected place",
+          "pourquoi": "The tests drive the valves and relays: you know before going there that their password is needed.",
+          "changements": [
+            "A result in « Test before starting » shows « 🔒 Protected place ».",
+            "The page warns you, the keyboard is in the password; if it is right, it goes straight to the setting."
+          ],
+          "ou": "The magnifier, at the top"
+        },
+        "it": {
+          "titre": "La lente avverte prima di un luogo protetto",
+          "pourquoi": "Le prove comandano le valvole e i relè: si sa prima di andarci che servirà la loro password.",
+          "changements": [
+            "Un risultato in « Provare prima di iniziare » porta « 🔒 Luogo protetto ».",
+            "La pagina avverte, la tastiera è nella password; se è giusta, va dritta all'impostazione."
+          ],
+          "ou": "La lente, in alto"
+        },
+        "es": {
+          "titre": "La lupa avisa antes de un lugar protegido",
+          "pourquoi": "Las pruebas mandan las válvulas y los relés: se sabe antes de ir que hará falta su contraseña.",
+          "changements": [
+            "Un resultado en « Probar antes de empezar » lleva « 🔒 Lugar protegido ».",
+            "La página avisa, el teclado está en la contraseña; si es correcta, va directa al ajuste."
+          ],
+          "ou": "La lupa, arriba"
+        },
+        "de": {
+          "titre": "Die Lupe warnt vor einem geschützten Bereich",
+          "pourquoi": "Die Tests steuern Ventile und Relais: man weiß vorher, dass ihr Passwort nötig ist.",
+          "changements": [
+            "Ein Treffer in « Vor dem Start testen » zeigt « 🔒 Geschützter Bereich ».",
+            "Die Seite warnt, die Tastatur ist im Passwortfeld; ist es richtig, geht sie direkt zur Einstellung."
+          ],
+          "ou": "Die Lupe, oben"
+        }
+      }
+    },
+    {
       "version": "2.2.250",
       "date": "2026-12-14",
       "cartes": [
