@@ -1,6 +1,55 @@
 {
   "versions": [
     {
+      "version": "2.2.258",
+      "date": "2026-12-17",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Trouver pourquoi la centrale ne se met pas à jour",
+          "pourquoi": "La mise à jour de la centrale par le Wi-Fi échoue avec « La centrale ne répond pas ».",
+          "changements": [
+            "Alfred écoute son fil de réponse pendant l'envoi et note ce qu'il entend, pour trouver où la réponse se perd."
+          ],
+          "ou": "Réglages › Mise à jour › Centrale"
+        },
+        "en": {
+          "titre": "Finding why the control unit does not update",
+          "pourquoi": "Updating the control unit over Wi-Fi fails with “The control unit does not answer”.",
+          "changements": [
+            "Alfred listens to its answer wire during the update and notes what it hears, to find where the answer gets lost."
+          ],
+          "ou": "Settings › Update › Control unit"
+        },
+        "it": {
+          "titre": "Capire perché la centralina non si aggiorna",
+          "pourquoi": "L'aggiornamento della centralina via Wi-Fi fallisce con « La centralina non risponde ».",
+          "changements": [
+            "Alfred ascolta il filo di risposta durante l'invio e annota ciò che sente, per capire dove si perde la risposta."
+          ],
+          "ou": "Impostazioni › Aggiornamento › Centralina"
+        },
+        "es": {
+          "titre": "Encontrar por qué la central no se actualiza",
+          "pourquoi": "La actualización de la central por Wi-Fi falla con « La central no responde ».",
+          "changements": [
+            "Alfred escucha su cable de respuesta durante el envío y anota lo que oye, para encontrar dónde se pierde la respuesta."
+          ],
+          "ou": "Ajustes › Actualización › Central"
+        },
+        "de": {
+          "titre": "Herausfinden, warum sich die Zentrale nicht aktualisiert",
+          "pourquoi": "Das Update der Zentrale über WLAN scheitert mit „Die Zentrale antwortet nicht“.",
+          "changements": [
+            "Alfred hört beim Senden seinen Antwortdraht ab und notiert, was er hört, um zu finden, wo die Antwort verloren geht."
+          ],
+          "ou": "Einstellungen › Update › Zentrale"
+        }
+      }
+    },
+    {
       "version": "2.2.257",
       "date": "2026-12-16",
       "cartes": [
