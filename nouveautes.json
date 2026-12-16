@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.257",
+      "date": "2026-12-16",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Des essais de la pompe plus longs",
+          "pourquoi": "Pour essayer la pompe de la cuve à la maison, loin des flotteurs : 10 secondes, c'était trop court.",
+          "changements": [
+            "Nouveau réglage : la durée d'un essai de la pompe, de 10 secondes à 5 minutes. Alfred la garde pour les essais suivants.",
+            "« Essayer la séquence » arrose ce temps-là, et avec « Faire comme si la cuve était » la pompe s'arrête au bout de ce temps.",
+            "L'aide le rappelle : cuve vide, la pompe ne part pas. Pour essayer sans eau, choisissez « Pleine »."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Pompe de la cuve"
+        },
+        "en": {
+          "titre": "Longer pump tests",
+          "pourquoi": "To try the tank pump at home, far from the floats: 10 seconds was too short.",
+          "changements": [
+            "New setting: the length of a pump test, from 10 seconds to 5 minutes. Alfred keeps it for the next tests.",
+            "“Try the sequence” waters for this long, and with “Act as if the tank were” the pump stops after this time.",
+            "The help says it again: with an empty tank the pump does not start. To try without water, choose “Full”."
+          ],
+          "ou": "Settings › Test before starting › Tank pump"
+        },
+        "it": {
+          "titre": "Prove della pompa più lunghe",
+          "pourquoi": "Per provare la pompa del serbatoio a casa, lontano dai galleggianti: 10 secondi erano troppo pochi.",
+          "changements": [
+            "Nuova impostazione: la durata di una prova della pompa, da 10 secondi a 5 minuti. Alfred la tiene per le prove seguenti.",
+            "«Provare la sequenza» irriga per questo tempo, e con «Fare come se il serbatoio fosse» la pompa si ferma dopo questo tempo.",
+            "L'aiuto lo ricorda: con il serbatoio vuoto la pompa non parte. Per provare senz'acqua, scegliete «Pieno»."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Pompa del serbatoio"
+        },
+        "es": {
+          "titre": "Pruebas de la bomba más largas",
+          "pourquoi": "Para probar la bomba del depósito en casa, lejos de los flotadores: 10 segundos era muy poco.",
+          "changements": [
+            "Nuevo ajuste: la duración de una prueba de la bomba, de 10 segundos a 5 minutos. Alfred la guarda para las pruebas siguientes.",
+            "«Probar la secuencia» riega este tiempo, y con «Hacer como si el depósito estuviera» la bomba se para al cabo de este tiempo.",
+            "La ayuda lo recuerda: con el depósito vacío la bomba no arranca. Para probar sin agua, elija «Lleno»."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Bomba del depósito"
+        },
+        "de": {
+          "titre": "Längere Pumpentests",
+          "pourquoi": "Um die Tankpumpe zu Hause zu testen, weit weg von den Schwimmern: 10 Sekunden waren zu kurz.",
+          "changements": [
+            "Neue Einstellung: die Dauer eines Pumpentests, von 10 Sekunden bis 5 Minuten. Alfred behält sie für die nächsten Tests.",
+            "„Ablauf testen“ bewässert so lange, und mit „So tun, als wäre der Tank“ stoppt die Pumpe nach dieser Zeit.",
+            "Die Hilfe sagt es noch einmal: Bei leerem Tank startet die Pumpe nicht. Um ohne Wasser zu testen, wählen Sie „Voll“."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Tankpumpe"
+        }
+      }
+    },
+    {
       "version": "2.2.256",
       "date": "2026-12-15",
       "cartes": [
