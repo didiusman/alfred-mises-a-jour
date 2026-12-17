@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.262",
+      "date": "2026-12-17",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'écran de Noël de la centrale, et un minuteur pour la guirlande",
+          "pourquoi": "Pour fêter Noël aussi sur l'écran de la centrale, et que la guirlande s'arrête toute seule à l'heure voulue.",
+          "changements": [
+            "Quand la guirlande tourne, des flocons tombent sur tout l'écran de la centrale, « Mode Noel » reste écrit, et « Joyeux Noel » traverse l'écran chaque minute.",
+            "Pendant la fête, l'écran reste allumé. S'il y a un problème, tout s'arrête et l'écran montre le problème ; la fête reprend une fois le problème réglé.",
+            "Un minuteur éteint la guirlande au bout du temps choisi (15 min à 12 h, ou jamais). Un bouton « Rallumer » la relance. Après une coupure de courant, elle attend que vous la rallumiez."
+          ],
+          "ou": "Personnaliser › Guirlande de Noël"
+        },
+        "en": {
+          "titre": "The control unit's Christmas screen, and a timer for the lights",
+          "pourquoi": "To celebrate Christmas on the control unit's screen too, and to have the lights stop by themselves when you want.",
+          "changements": [
+            "While the lights run, snowflakes fall over the whole control unit screen, “Christmas mode” stays written, and “Merry Christmas” crosses the screen every minute.",
+            "During the celebration, the screen stays on. If there is a problem, everything stops and the screen shows it; the celebration resumes once the problem is fixed.",
+            "A timer turns the lights off after the time you choose (15 min to 12 h, or never). A “Switch on again” button restarts them. After a power cut, they wait for you to switch them on."
+          ],
+          "ou": "Customise › Christmas lights"
+        },
+        "it": {
+          "titre": "Lo schermo di Natale della centralina, e un timer per la ghirlanda",
+          "pourquoi": "Per festeggiare il Natale anche sullo schermo della centralina, e perché la ghirlanda si fermi da sola all'ora voluta.",
+          "changements": [
+            "Quando la ghirlanda è accesa, fiocchi di neve cadono su tutto lo schermo della centralina, «Modalita Natale» resta scritto, e «Buon Natale» attraversa lo schermo ogni minuto.",
+            "Durante la festa, lo schermo resta acceso. Se c'è un problema, tutto si ferma e lo schermo lo mostra; la festa riprende una volta risolto il problema.",
+            "Un timer spegne la ghirlanda dopo il tempo scelto (da 15 min a 12 h, o mai). Un pulsante «Riaccendi» la fa ripartire. Dopo un'interruzione di corrente, aspetta che la riaccendi."
+          ],
+          "ou": "Personalizza › Luci di Natale"
+        },
+        "es": {
+          "titre": "La pantalla de Navidad de la central, y un temporizador para la guirnalda",
+          "pourquoi": "Para celebrar la Navidad también en la pantalla de la central, y que la guirnalda se pare sola a la hora deseada.",
+          "changements": [
+            "Cuando la guirnalda está encendida, caen copos de nieve por toda la pantalla de la central, «Modo Navidad» queda escrito, y «Feliz Navidad» cruza la pantalla cada minuto.",
+            "Durante la fiesta, la pantalla se queda encendida. Si hay un problema, todo se para y la pantalla lo muestra; la fiesta vuelve una vez resuelto el problema.",
+            "Un temporizador apaga la guirnalda tras el tiempo elegido (de 15 min a 12 h, o nunca). Un botón «Volver a encender» la relanza. Después de un corte de luz, espera a que la vuelvas a encender."
+          ],
+          "ou": "Personalizar › Guirnalda de Navidad"
+        },
+        "de": {
+          "titre": "Der Weihnachtsbildschirm der Zentrale und ein Timer für die Lichterkette",
+          "pourquoi": "Um Weihnachten auch auf der Anzeige der Zentrale zu feiern, und damit die Lichterkette zur gewünschten Zeit von selbst ausgeht.",
+          "changements": [
+            "Während die Lichterkette läuft, fallen Schneeflocken über die ganze Anzeige der Zentrale, „Weihnachtsmodus“ bleibt stehen, und „Frohe Weihnachten“ läuft jede Minute über die Anzeige.",
+            "Während des Festes bleibt die Anzeige an. Bei einem Problem stoppt alles und die Anzeige zeigt es; das Fest geht weiter, sobald das Problem behoben ist.",
+            "Ein Timer schaltet die Lichterkette nach der gewählten Zeit ab (15 Min. bis 12 Std., oder nie). Ein Knopf „Wieder einschalten“ startet sie neu. Nach einem Stromausfall wartet sie, bis Sie sie wieder einschalten."
+          ],
+          "ou": "Anpassen › Weihnachtslichter"
+        }
+      }
+    },
+    {
       "version": "2.2.261",
       "date": "2026-12-17",
       "cartes": [
