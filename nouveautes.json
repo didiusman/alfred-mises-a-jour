@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.264",
+      "date": "2026-12-17",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les mises à jour sans mot de passe, si vous le voulez",
+          "pourquoi": "Pour qu'un programme du PC puisse tenir Alfred et sa centrale à jour sans connaître votre mot de passe.",
+          "changements": [
+            "Une nouvelle case, décochée au départ : « Installer les mises à jour sans mot de passe ».",
+            "Cochée, elle permet seulement d'installer les versions publiées et signées d'Alfred et de sa centrale. Aucun réglage, aucune commande.",
+            "Laissez-la décochée si d'autres personnes utilisent votre Wi-Fi."
+          ],
+          "ou": "Réglages › Wi-Fi et sécurité"
+        },
+        "en": {
+          "titre": "Updates without a password, if you want",
+          "pourquoi": "So that a PC program can keep Alfred and its control unit up to date without knowing your password.",
+          "changements": [
+            "A new box, unticked at first: “Install updates without a password”.",
+            "Ticked, it only allows installing the published and signed versions of Alfred and its control unit. No settings, no commands.",
+            "Leave it unticked if other people use your Wi-Fi."
+          ],
+          "ou": "Settings › Wi-Fi and security"
+        },
+        "it": {
+          "titre": "Gli aggiornamenti senza password, se volete",
+          "pourquoi": "Perché un programma del PC possa tenere aggiornati Alfred e la sua centralina senza conoscere la vostra password.",
+          "changements": [
+            "Una nuova casella, senza spunta all'inizio: «Installare gli aggiornamenti senza password».",
+            "Spuntata, permette solo di installare le versioni pubblicate e firmate di Alfred e della sua centralina. Nessuna impostazione, nessun comando.",
+            "Lasciatela senza spunta se altre persone usano il vostro Wi-Fi."
+          ],
+          "ou": "Impostazioni › Wi-Fi e sicurezza"
+        },
+        "es": {
+          "titre": "Las actualizaciones sin contraseña, si lo desea",
+          "pourquoi": "Para que un programa del PC pueda mantener actualizados a Alfred y su central sin conocer su contraseña.",
+          "changements": [
+            "Una casilla nueva, sin marcar al principio: «Instalar las actualizaciones sin contraseña».",
+            "Marcada, solo permite instalar las versiones publicadas y firmadas de Alfred y de su central. Ningún ajuste, ninguna orden.",
+            "Déjela sin marcar si otras personas usan su Wi-Fi."
+          ],
+          "ou": "Ajustes › Wi-Fi y seguridad"
+        },
+        "de": {
+          "titre": "Updates ohne Passwort, wenn Sie möchten",
+          "pourquoi": "Damit ein PC-Programm Alfred und seine Zentrale aktuell halten kann, ohne Ihr Passwort zu kennen.",
+          "changements": [
+            "Ein neues Kästchen, anfangs nicht angekreuzt: „Updates ohne Passwort installieren“.",
+            "Angekreuzt erlaubt es nur, die veröffentlichten und signierten Versionen von Alfred und seiner Zentrale zu installieren. Keine Einstellung, kein Befehl.",
+            "Lassen Sie es frei, wenn andere Personen Ihr WLAN benutzen."
+          ],
+          "ou": "Einstellungen › WLAN und Sicherheit"
+        }
+      }
+    },
+    {
       "version": "2.2.263",
       "date": "2026-12-17",
       "cartes": [
