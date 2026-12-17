@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.263",
+      "date": "2026-12-17",
+      "cartes": [
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La centrale ne se fige plus, et « Joyeux Noël » en lettres géantes",
+          "pourquoi": "Alfred affichait « centrale non connectée » sans fin : la centrale restait bloquée sur un échange avec son écran ou son horloge.",
+          "changements": [
+            "Au démarrage, la centrale débloque les fils de l'écran et de l'horloge. Un échange qui ne répond pas est abandonné au lieu de tout figer.",
+            "Chaque minute, « JOYEUX NOEL » traverse l'écran de la centrale en lettres hautes de tout l'écran.",
+            "L'écran de Noël écrit moins souvent sur l'écran : seulement ce qui change."
+          ],
+          "ou": "L'écran de la centrale, quand la guirlande de Noël tourne"
+        },
+        "en": {
+          "titre": "The control unit no longer freezes, and “Merry Christmas” in giant letters",
+          "pourquoi": "Alfred kept showing “control unit not connected”: the control unit was stuck on an exchange with its screen or clock.",
+          "changements": [
+            "At start-up, the control unit frees the screen and clock wires. An exchange that does not answer is dropped instead of freezing everything.",
+            "Every minute, “MERRY CHRISTMAS” crosses the control unit screen in letters as tall as the whole screen.",
+            "The Christmas screen writes to the display less often: only what changes."
+          ],
+          "ou": "The control unit screen, while the Christmas lights run"
+        },
+        "it": {
+          "titre": "La centralina non si blocca più, e «Buon Natale» a lettere giganti",
+          "pourquoi": "Alfred mostrava «centralina non connessa» senza fine: la centralina restava bloccata in uno scambio con il suo schermo o il suo orologio.",
+          "changements": [
+            "All'avvio, la centralina sblocca i fili dello schermo e dell'orologio. Uno scambio che non risponde viene abbandonato invece di bloccare tutto.",
+            "Ogni minuto, «BUON NATALE» attraversa lo schermo della centralina a lettere alte quanto tutto lo schermo.",
+            "Lo schermo di Natale scrive meno spesso sul display: solo ciò che cambia."
+          ],
+          "ou": "Lo schermo della centralina, quando la ghirlanda di Natale è accesa"
+        },
+        "es": {
+          "titre": "La central ya no se bloquea, y «Feliz Navidad» en letras gigantes",
+          "pourquoi": "Alfred mostraba «central no conectada» sin fin: la central se quedaba bloqueada en un intercambio con su pantalla o su reloj.",
+          "changements": [
+            "Al arrancar, la central desbloquea los cables de la pantalla y del reloj. Un intercambio que no responde se abandona en lugar de bloquearlo todo.",
+            "Cada minuto, «FELIZ NAVIDAD» cruza la pantalla de la central en letras tan altas como toda la pantalla.",
+            "La pantalla de Navidad escribe menos a menudo en el display: solo lo que cambia."
+          ],
+          "ou": "La pantalla de la central, cuando la guirnalda de Navidad está encendida"
+        },
+        "de": {
+          "titre": "Die Zentrale friert nicht mehr ein, und „Frohe Weihnachten“ in Riesenbuchstaben",
+          "pourquoi": "Alfred zeigte endlos „Zentrale nicht verbunden“: Die Zentrale hing bei einem Austausch mit ihrer Anzeige oder ihrer Uhr fest.",
+          "changements": [
+            "Beim Start gibt die Zentrale die Leitungen von Anzeige und Uhr frei. Ein Austausch ohne Antwort wird abgebrochen, statt alles einzufrieren.",
+            "Jede Minute läuft „FROHE WEIHNACHTEN“ in Buchstaben so hoch wie die ganze Anzeige über die Zentrale.",
+            "Der Weihnachtsbildschirm schreibt seltener auf die Anzeige: nur was sich ändert."
+          ],
+          "ou": "Die Anzeige der Zentrale, während die Weihnachtslichter laufen"
+        }
+      }
+    },
+    {
       "version": "2.2.262",
       "date": "2026-12-17",
       "cartes": [
