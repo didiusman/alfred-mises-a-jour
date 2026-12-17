@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.265",
+      "date": "2026-12-17",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'écran de Noël de la centrale, comme vous le voulez",
+          "pourquoi": "Pour écrire votre propre message sur l'écran de la centrale, avec des dessins, en petit ou en grand.",
+          "changements": [
+            "Votre texte, avec des cœurs, des étoiles, des sourires, un sapin, un bonhomme de neige et d'autres dessins.",
+            "En petit sur une ligne, ou en lettres géantes sur 2, 3 ou 4 lignes, à la place que vous choisissez.",
+            "Qui défile chaque minute ou sans arrêt, lentement ou vite, ou qui reste fixe ; avec ou sans flocons."
+          ],
+          "ou": "Personnaliser › Guirlande de Noël › L'écran de la centrale"
+        },
+        "en": {
+          "titre": "The control unit's Christmas screen, the way you like it",
+          "pourquoi": "To write your own message on the control unit screen, with drawings, small or large.",
+          "changements": [
+            "Your text, with hearts, stars, smiles, a Christmas tree, a snowman and other drawings.",
+            "Small on one line, or in giant letters on 2, 3 or 4 lines, where you choose.",
+            "Scrolling every minute or non-stop, slowly or fast, or standing still; with or without snowflakes."
+          ],
+          "ou": "Customise › Christmas lights › The control unit screen"
+        },
+        "it": {
+          "titre": "Lo schermo di Natale della centralina, come lo volete",
+          "pourquoi": "Per scrivere il vostro messaggio sullo schermo della centralina, con dei disegni, in piccolo o in grande.",
+          "changements": [
+            "Il vostro testo, con cuori, stelle, sorrisi, un albero di Natale, un pupazzo di neve e altri disegni.",
+            "In piccolo su una riga, o in lettere giganti su 2, 3 o 4 righe, dove scegliete.",
+            "Che scorre ogni minuto o senza sosta, lento o veloce, o fisso; con o senza fiocchi di neve."
+          ],
+          "ou": "Personalizza › Luci di Natale › Lo schermo della centralina"
+        },
+        "es": {
+          "titre": "La pantalla de Navidad de la central, como usted quiera",
+          "pourquoi": "Para escribir su propio mensaje en la pantalla de la central, con dibujos, en pequeño o en grande.",
+          "changements": [
+            "Su texto, con corazones, estrellas, sonrisas, un árbol de Navidad, un muñeco de nieve y otros dibujos.",
+            "En pequeño en una línea, o en letras gigantes en 2, 3 o 4 líneas, donde usted elija.",
+            "Que se desplaza cada minuto o sin parar, despacio o rápido, o fijo; con o sin copos de nieve."
+          ],
+          "ou": "Personalizar › Guirnalda de Navidad › La pantalla de la central"
+        },
+        "de": {
+          "titre": "Der Weihnachtsbildschirm der Zentrale, wie Sie ihn möchten",
+          "pourquoi": "Um Ihre eigene Nachricht auf die Anzeige der Zentrale zu schreiben, mit Bildern, klein oder groß.",
+          "changements": [
+            "Ihr Text, mit Herzen, Sternen, Smileys, einem Tannenbaum, einem Schneemann und anderen Bildern.",
+            "Klein auf einer Zeile oder in Riesenbuchstaben auf 2, 3 oder 4 Zeilen, wo Sie möchten.",
+            "Als Laufschrift jede Minute oder ohne Pause, langsam oder schnell, oder fest; mit oder ohne Schneeflocken."
+          ],
+          "ou": "Anpassen › Weihnachtslichter › Die Anzeige der Zentrale"
+        }
+      }
+    },
+    {
       "version": "2.2.264",
       "date": "2026-12-17",
       "cartes": [
