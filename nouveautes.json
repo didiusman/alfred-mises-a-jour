@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.261",
+      "date": "2026-12-17",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La mise à jour de la centrale par le Wi-Fi marche",
+          "pourquoi": "La centrale ne répondait pas quand Alfred lui envoyait un nouveau programme par le Wi-Fi.",
+          "changements": [
+            "Le fil de la réponse de la centrale va maintenant sur la broche GPIO8 d'Alfred, au lieu de GPIO6. Le pont 1 kΩ / 2 kΩ ne change pas.",
+            "Après une mise à jour réussie de la centrale, le bouton d'installation ne reste plus grisé.",
+            "Quand la centrale ne répond pas, Alfred garde ce qu'il a entendu sur le fil de la réponse, pour trouver la panne."
+          ],
+          "ou": "Réglages › Mise à jour › Centrale ; guide de câblage, section 5"
+        },
+        "en": {
+          "titre": "Updating the control unit over Wi-Fi works",
+          "pourquoi": "The control unit did not answer when Alfred sent it a new program over Wi-Fi.",
+          "changements": [
+            "The control unit's answer wire now goes to Alfred's GPIO8 pin instead of GPIO6. The 1 kΩ / 2 kΩ divider does not change.",
+            "After a successful update of the control unit, the install button no longer stays greyed out.",
+            "When the control unit does not answer, Alfred keeps what it heard on the answer wire, to find the fault."
+          ],
+          "ou": "Settings › Update › Control unit; wiring guide, section 5"
+        },
+        "it": {
+          "titre": "L'aggiornamento della centralina via Wi-Fi funziona",
+          "pourquoi": "La centralina non rispondeva quando Alfred le inviava un nuovo programma via Wi-Fi.",
+          "changements": [
+            "Il filo della risposta della centralina va ora sul pin GPIO8 di Alfred, invece di GPIO6. Il partitore 1 kΩ / 2 kΩ non cambia.",
+            "Dopo un aggiornamento riuscito della centralina, il pulsante di installazione non resta più grigio.",
+            "Quando la centralina non risponde, Alfred conserva ciò che ha sentito sul filo della risposta, per trovare il guasto."
+          ],
+          "ou": "Impostazioni › Aggiornamento › Centralina; guida di cablaggio, sezione 5"
+        },
+        "es": {
+          "titre": "La actualización de la central por Wi-Fi funciona",
+          "pourquoi": "La central no respondía cuando Alfred le enviaba un programa nuevo por Wi-Fi.",
+          "changements": [
+            "El cable de la respuesta de la central va ahora al pin GPIO8 de Alfred, en lugar de GPIO6. El divisor 1 kΩ / 2 kΩ no cambia.",
+            "Tras una actualización correcta de la central, el botón de instalación ya no se queda en gris.",
+            "Cuando la central no responde, Alfred guarda lo que oyó en el cable de la respuesta, para encontrar la avería."
+          ],
+          "ou": "Ajustes › Actualización › Central; guía de cableado, sección 5"
+        },
+        "de": {
+          "titre": "Das Update der Zentrale über WLAN funktioniert",
+          "pourquoi": "Die Zentrale antwortete nicht, wenn Alfred ihr ein neues Programm über WLAN schickte.",
+          "changements": [
+            "Der Antwortdraht der Zentrale geht jetzt an Alfreds Pin GPIO8 statt GPIO6. Der Spannungsteiler 1 kΩ / 2 kΩ bleibt gleich.",
+            "Nach einem erfolgreichen Update der Zentrale bleibt die Installationstaste nicht mehr grau.",
+            "Wenn die Zentrale nicht antwortet, behält Alfred, was er auf dem Antwortdraht gehört hat, um den Fehler zu finden."
+          ],
+          "ou": "Einstellungen › Update › Zentrale; Verkabelungsanleitung, Abschnitt 5"
+        }
+      }
+    },
+    {
       "version": "2.2.258",
       "date": "2026-12-17",
       "cartes": [
