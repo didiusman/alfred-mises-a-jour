@@ -1,6 +1,61 @@
 {
   "versions": [
     {
+      "version": "2.2.266",
+      "date": "2026-12-17",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La mise à jour de la centrale ne reste plus bloquée",
+          "pourquoi": "La mise à jour 2.2.265 de la centrale s'arrêtait à 9 % : trois points d'exclamation cachés dans le programme l'interrompaient.",
+          "changements": [
+            "La centrale reçoit de nouveau son programme par les 3 fils jusqu'au bout.",
+            "Alfred vérifie chaque programme avant de l'envoyer et refuse celui que la centrale ne saurait pas recevoir : l'ancien programme reste."
+          ],
+          "ou": "Réglages › Mise à jour › Centrale"
+        },
+        "en": {
+          "titre": "The control unit update no longer gets stuck",
+          "pourquoi": "The 2.2.265 control unit update stopped at 9%: three exclamation marks hidden in the program interrupted it.",
+          "changements": [
+            "The control unit again receives its program over the 3 wires all the way through.",
+            "Alfred checks each program before sending it and refuses one the control unit could not receive: the old program stays."
+          ],
+          "ou": "Settings › Update › Control unit"
+        },
+        "it": {
+          "titre": "L'aggiornamento della centralina non si blocca più",
+          "pourquoi": "L'aggiornamento 2.2.265 della centralina si fermava al 9%: tre punti esclamativi nascosti nel programma lo interrompevano.",
+          "changements": [
+            "La centralina riceve di nuovo il suo programma dai 3 fili fino alla fine.",
+            "Alfred controlla ogni programma prima di inviarlo e rifiuta quello che la centralina non saprebbe ricevere: il vecchio programma resta."
+          ],
+          "ou": "Impostazioni › Aggiornamento › Centralina"
+        },
+        "es": {
+          "titre": "La actualización de la central ya no se queda bloqueada",
+          "pourquoi": "La actualización 2.2.265 de la central se paraba al 9 %: tres signos de exclamación escondidos en el programa la interrumpían.",
+          "changements": [
+            "La central vuelve a recibir su programa por los 3 cables hasta el final.",
+            "Alfred comprueba cada programa antes de enviarlo y rechaza el que la central no sabría recibir: el programa anterior se mantiene."
+          ],
+          "ou": "Ajustes › Actualización › Central"
+        },
+        "de": {
+          "titre": "Das Update der Zentrale bleibt nicht mehr hängen",
+          "pourquoi": "Das Update 2.2.265 der Zentrale stoppte bei 9 %: drei im Programm versteckte Ausrufezeichen unterbrachen es.",
+          "changements": [
+            "Die Zentrale empfängt ihr Programm über die 3 Drähte wieder bis zum Ende.",
+            "Alfred prüft jedes Programm vor dem Senden und lehnt eines ab, das die Zentrale nicht empfangen könnte: Das alte Programm bleibt."
+          ],
+          "ou": "Einstellungen › Update › Zentrale"
+        }
+      }
+    },
+    {
       "version": "2.2.265",
       "date": "2026-12-17",
       "cartes": [
