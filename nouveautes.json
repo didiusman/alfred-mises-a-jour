@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.268",
+      "date": "2026-12-18",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le vent, la neige et le gel, vus par le module de zone",
+          "pourquoi": "Pour savoir le temps qu'il fait là où est le module, dans un arbre ou au fond du jardin, et être prévenu du gel, de la neige et du vent fort.",
+          "changements": [
+            "Chaque minute, le micro du module écoute une seconde et sa caméra compare deux images : le vent, le bruit, ce qui bouge et le blanc de l'image.",
+            "Le vent en mots (calme, léger, moyen, fort, tempête) et la courbe des dernières 24 heures : vent, son, blanc ou température.",
+            "Une alerte quand il gèle au module, quand il neige (l'image devient blanche et il fait froid) et quand le vent devient fort.",
+            "Ce sont des estimations : le micro et la caméra ne remplacent pas un anémomètre. La neige demande la sonde de température."
+          ],
+          "ou": "Zones › la zone › Module de zone › Le temps dans la zone"
+        },
+        "en": {
+          "titre": "Wind, snow and frost, seen by the zone module",
+          "pourquoi": "To know the weather where the module is, in a tree or at the far end of the garden, and to be warned of frost, snow and strong wind.",
+          "changements": [
+            "Every minute, the module's microphone listens for one second and its camera compares two pictures: the wind, the noise, what moves and the white in the picture.",
+            "The wind in words (calm, light, moderate, strong, storm) and the curve of the last 24 hours: wind, sound, white or temperature.",
+            "An alert when it freezes at the module, when it snows (the picture turns white and it is cold) and when the wind gets strong.",
+            "These are estimates: the microphone and the camera do not replace an anemometer. Snow needs the temperature probe."
+          ],
+          "ou": "Zones › the zone › Zone module › The weather in the zone"
+        },
+        "it": {
+          "titre": "Vento, neve e gelo, visti dal modulo di zona",
+          "pourquoi": "Per sapere che tempo fa dove si trova il modulo, su un albero o in fondo al giardino, ed essere avvisati di gelo, neve e vento forte.",
+          "changements": [
+            "Ogni minuto il microfono del modulo ascolta un secondo e la fotocamera confronta due immagini: il vento, il rumore, ciò che si muove e il bianco dell'immagine.",
+            "Il vento a parole (calmo, leggero, moderato, forte, tempesta) e la curva delle ultime 24 ore: vento, suono, bianco o temperatura.",
+            "Un allarme quando gela al modulo, quando nevica (l'immagine diventa bianca e fa freddo) e quando il vento diventa forte.",
+            "Sono stime: il microfono e la fotocamera non sostituiscono un anemometro. La neve richiede la sonda di temperatura."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › Il tempo nella zona"
+        },
+        "es": {
+          "titre": "El viento, la nieve y la helada, vistos por el módulo de zona",
+          "pourquoi": "Para saber el tiempo que hace donde está el módulo, en un árbol o al fondo del jardín, y recibir un aviso de helada, nieve y viento fuerte.",
+          "changements": [
+            "Cada minuto, el micrófono del módulo escucha un segundo y su cámara compara dos imágenes: el viento, el ruido, lo que se mueve y el blanco de la imagen.",
+            "El viento en palabras (en calma, ligero, moderado, fuerte, tormenta) y la curva de las últimas 24 horas: viento, sonido, blanco o temperatura.",
+            "Una alerta cuando hiela en el módulo, cuando nieva (la imagen se vuelve blanca y hace frío) y cuando el viento se vuelve fuerte.",
+            "Son estimaciones: el micrófono y la cámara no sustituyen a un anemómetro. La nieve necesita la sonda de temperatura."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › El tiempo en la zona"
+        },
+        "de": {
+          "titre": "Wind, Schnee und Frost, vom Zonenmodul gesehen",
+          "pourquoi": "Damit Sie wissen, wie das Wetter dort ist, wo das Modul hängt, in einem Baum oder hinten im Garten, und bei Frost, Schnee und starkem Wind gewarnt werden.",
+          "changements": [
+            "Jede Minute hört das Mikrofon des Moduls eine Sekunde lang zu und die Kamera vergleicht zwei Bilder: der Wind, der Lärm, was sich bewegt und das Weiß im Bild.",
+            "Der Wind in Worten (still, leicht, mäßig, stark, Sturm) und die Kurve der letzten 24 Stunden: Wind, Ton, Weiß oder Temperatur.",
+            "Eine Warnung, wenn es am Modul friert, wenn es schneit (das Bild wird weiß und es ist kalt) und wenn der Wind stark wird.",
+            "Das sind Schätzungen: Mikrofon und Kamera ersetzen kein Anemometer. Für Schnee braucht es den Temperaturfühler."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › Das Wetter in der Zone"
+        }
+      }
+    },
+    {
       "version": "2.2.267",
       "date": "2026-12-18",
       "cartes": [
