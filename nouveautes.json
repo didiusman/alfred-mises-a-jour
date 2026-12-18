@@ -1,6 +1,82 @@
 {
   "versions": [
     {
+      "version": "2.2.267",
+      "date": "2026-12-18",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Est-ce que ça pousse ? Le module de zone mesure la plante",
+          "pourquoi": "Pour savoir d'un coup d'œil si la plante pousse, ne pousse plus ou jaunit, sans comparer les photos une à une.",
+          "changements": [
+            "Chaque jour, le module repère la plante sur sa photo du jour et mesure sa hauteur (ou sa surface), sa couleur, la lumière et la température. Il faut la carte microSD.",
+            "Sur la dernière photo, un trait par jour au sommet de la plante et son contour : aujourd'hui en rose vif, hier et avant-hier plus pâles, le reste de la semaine en pointillés.",
+            "Alfred dit si ça pousse depuis une semaine, si ça ne pousse plus, si ça baisse ou si la plante jaunit, avec les courbes de chaque jour.",
+            "Dans les réglages du module, dites si la caméra voit les plantes de côté (leur hauteur) ou d'au-dessus (la place qu'elles prennent).",
+            "Au millimètre : sur la photo d'un jour, placez un trait au sommet de la plante et un à son pied, donnez sa hauteur mesurée au mètre ; Alfred donne la hauteur de chaque jour et la pousse en mm par jour.",
+            "Chaque module prend les 4 derniers chiffres de son adresse, par exemple « AlfredZone-6270 », au lieu de « AlfredZone-0000 » pour tous."
+          ],
+          "ou": "Zones › la zone › Module de zone › Voir la pousse"
+        },
+        "en": {
+          "titre": "Is it growing? The zone module measures the plant",
+          "pourquoi": "To see at a glance whether the plant is growing, has stopped or is turning yellow, without comparing the photos one by one.",
+          "changements": [
+            "Each day, the module finds the plant on its daily photo and measures its height (or its area), its colour, the light and the temperature. It needs the microSD card.",
+            "On the latest photo, one line per day at the top of the plant and its outline: today in bright pink, yesterday and the day before paler, the rest of the week dotted.",
+            "Alfred tells you whether it has grown over the week, stopped growing, shrunk or turned yellow, with a chart for each day.",
+            "In the module settings, say whether the camera sees the plants from the side (their height) or from above (the room they take).",
+            "To the millimetre: on the photo of a day, put one line at the top of the plant and one at its foot, give its height measured with a tape; Alfred gives the height of every day and the growth in mm per day.",
+            "Each module takes the last 4 digits of its address, for example “AlfredZone-6270”, instead of “AlfredZone-0000” for all of them."
+          ],
+          "ou": "Zones › the zone › Zone module › See the growth"
+        },
+        "it": {
+          "titre": "Sta crescendo? Il modulo di zona misura la pianta",
+          "pourquoi": "Per vedere a colpo d'occhio se la pianta cresce, non cresce più o ingiallisce, senza confrontare le foto una per una.",
+          "changements": [
+            "Ogni giorno il modulo trova la pianta nella foto del giorno e ne misura l'altezza (o la superficie), il colore, la luce e la temperatura. Serve la scheda microSD.",
+            "Sull'ultima foto, una linea al giorno in cima alla pianta e il suo contorno: oggi in rosa vivo, ieri e l'altro ieri più chiari, il resto della settimana a puntini.",
+            "Alfred dice se è cresciuta in una settimana, se non cresce più, se diminuisce o se ingiallisce, con i grafici di ogni giorno.",
+            "Nelle impostazioni del modulo, indicate se la fotocamera vede le piante di lato (la loro altezza) o dall'alto (lo spazio che occupano).",
+            "Al millimetro: sulla foto di un giorno, mettete una linea in cima alla pianta e una alla base, indicate l'altezza misurata col metro; Alfred dà l'altezza di ogni giorno e la crescita in mm al giorno.",
+            "Ogni modulo prende le ultime 4 cifre del suo indirizzo, per esempio «AlfredZone-6270», invece di «AlfredZone-0000» per tutti."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › Vedi la crescita"
+        },
+        "es": {
+          "titre": "¿Está creciendo? El módulo de zona mide la planta",
+          "pourquoi": "Para ver de un vistazo si la planta crece, ya no crece o amarillea, sin comparar las fotos una a una.",
+          "changements": [
+            "Cada día, el módulo encuentra la planta en su foto del día y mide su altura (o su superficie), su color, la luz y la temperatura. Hace falta la tarjeta microSD.",
+            "En la última foto, una línea por día en la cima de la planta y su contorno: hoy en rosa vivo, ayer y anteayer más pálidos, el resto de la semana con puntos.",
+            "Alfred dice si ha crecido en una semana, si ya no crece, si disminuye o si amarillea, con los gráficos de cada día.",
+            "En los ajustes del módulo, indique si la cámara ve las plantas de lado (su altura) o desde arriba (el espacio que ocupan).",
+            "Al milímetro: en la foto de un día, coloque una línea en la cima de la planta y otra en su base, indique su altura medida con el metro; Alfred da la altura de cada día y el crecimiento en mm por día.",
+            "Cada módulo toma las 4 últimas cifras de su dirección, por ejemplo «AlfredZone-6270», en lugar de «AlfredZone-0000» para todos."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › Ver el crecimiento"
+        },
+        "de": {
+          "titre": "Wächst es? Das Zonenmodul misst die Pflanze",
+          "pourquoi": "Um auf einen Blick zu sehen, ob die Pflanze wächst, nicht mehr wächst oder gelb wird, ohne die Fotos einzeln zu vergleichen.",
+          "changements": [
+            "Jeden Tag findet das Modul die Pflanze auf seinem Tagesfoto und misst ihre Höhe (oder Fläche), ihre Farbe, das Licht und die Temperatur. Dafür braucht es die microSD-Karte.",
+            "Auf dem letzten Foto eine Linie pro Tag an der Spitze der Pflanze und ihr Umriss: heute in kräftigem Rosa, gestern und vorgestern blasser, der Rest der Woche gepunktet.",
+            "Alfred sagt, ob sie in einer Woche gewachsen ist, nicht mehr wächst, abnimmt oder gelb wird, mit Diagrammen für jeden Tag.",
+            "Geben Sie in den Einstellungen des Moduls an, ob die Kamera die Pflanzen von der Seite (ihre Höhe) oder von oben (ihre Fläche) sieht.",
+            "Auf den Millimeter: Legen Sie auf dem Foto eines Tages eine Linie an die Spitze der Pflanze und eine an ihren Fuß und geben Sie die mit dem Maßband gemessene Höhe an; Alfred gibt die Höhe jedes Tages und das Wachstum in mm pro Tag an.",
+            "Jedes Modul nimmt die letzten 4 Ziffern seiner Adresse, zum Beispiel „AlfredZone-6270“, statt „AlfredZone-0000“ für alle."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › Wachstum ansehen"
+        }
+      }
+    },
+    {
       "version": "2.2.266",
       "date": "2026-12-17",
       "cartes": [
