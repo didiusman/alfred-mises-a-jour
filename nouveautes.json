@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.271",
+      "date": "2026-12-18",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La caméra du module se règle dans Alfred",
+          "pourquoi": "Pour régler la caméra, il fallait ouvrir la page du module et retrouver sa clé à 6 chiffres.",
+          "changements": [
+            "L'image en direct de la caméra s'affiche dans la page de la zone, avec sa netteté mesurée.",
+            "On y règle la taille et la netteté des photos, la lumière, le contraste, la couleur et l'image à l'envers.",
+            "Alfred ne demande aucune clé : il la connaît déjà.",
+            "La page du module existe toujours ; une fois la clé tapée, le navigateur la retient (nouvelle version du module)."
+          ],
+          "ou": "Zones › la zone › Module de zone › Régler la caméra"
+        },
+        "en": {
+          "titre": "The module's camera is adjusted in Alfred",
+          "pourquoi": "To adjust the camera, you had to open the module's page and find its 6-digit key.",
+          "changements": [
+            "The camera's live picture shows on the zone's page, with its measured sharpness.",
+            "It sets the size and sharpness of the photos, the light, the contrast, the colour and an upside-down picture.",
+            "Alfred asks for no key: it already knows it.",
+            "The module's page is still there; once the key is typed, the browser remembers it (new module version)."
+          ],
+          "ou": "Zones › the zone › Zone module › Adjust the camera"
+        },
+        "it": {
+          "titre": "La fotocamera del modulo si regola in Alfred",
+          "pourquoi": "Per regolare la fotocamera bisognava aprire la pagina del modulo e ritrovare la sua chiave a 6 cifre.",
+          "changements": [
+            "L'immagine in diretta della fotocamera appare nella pagina della zona, con la sua nitidezza misurata.",
+            "Si regolano la dimensione e la nitidezza delle foto, la luce, il contrasto, il colore e l'immagine capovolta.",
+            "Alfred non chiede nessuna chiave: la conosce già.",
+            "La pagina del modulo c'è sempre; una volta scritta la chiave, il browser la ricorda (nuova versione del modulo)."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › Regolare la fotocamera"
+        },
+        "es": {
+          "titre": "La cámara del módulo se ajusta en Alfred",
+          "pourquoi": "Para ajustar la cámara había que abrir la página del módulo y encontrar su clave de 6 cifras.",
+          "changements": [
+            "La imagen en directo de la cámara aparece en la página de la zona, con su nitidez medida.",
+            "Se ajustan el tamaño y la nitidez de las fotos, la luz, el contraste, el color y la imagen al revés.",
+            "Alfred no pide ninguna clave: ya la conoce.",
+            "La página del módulo sigue ahí; una vez escrita la clave, el navegador la recuerda (nueva versión del módulo)."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › Ajustar la cámara"
+        },
+        "de": {
+          "titre": "Die Kamera des Moduls wird in Alfred eingestellt",
+          "pourquoi": "Um die Kamera einzustellen, musste man die Seite des Moduls öffnen und seinen 6-stelligen Schlüssel finden.",
+          "changements": [
+            "Das Live-Bild der Kamera erscheint auf der Seite der Zone, mit seiner gemessenen Schärfe.",
+            "Einstellbar sind Größe und Schärfe der Fotos, Helligkeit, Kontrast, Farbe und ein umgedrehtes Bild.",
+            "Alfred fragt nach keinem Schlüssel: Er kennt ihn schon.",
+            "Die Seite des Moduls gibt es weiterhin; einmal eingegeben, merkt sich der Browser den Schlüssel (neue Version des Moduls)."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › Kamera einstellen"
+        }
+      }
+    },
+    {
       "version": "2.2.270",
       "date": "2026-12-18",
       "cartes": [
