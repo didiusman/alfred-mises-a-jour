@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.269",
+      "date": "2026-12-18",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'eau et l'humidité de chaque zone, dans sa page",
+          "pourquoi": "Pour voir, en allant dans une zone, combien elle a consommé d'eau et comment son humidité a évolué.",
+          "changements": [
+            "L'eau d'aujourd'hui s'affiche à côté du titre « Eau et humidité de la zone », sans rien ouvrir.",
+            "Ouvert : l'eau d'aujourd'hui, des 7 et 30 derniers jours et de chaque mois, comptée pendant que la vanne de la zone est ouverte.",
+            "L'humidité de la terre sur 24 heures, 7 jours et 30 jours : la moyenne, le plus sec, le plus humide, et le temps passé sous le seuil d'arrosage.",
+            "La courbe de l'humidité : les dernières 24 heures heure par heure, ou les 30 derniers jours jour par jour."
+          ],
+          "ou": "Zones › la zone › Eau et humidité de la zone"
+        },
+        "en": {
+          "titre": "Each zone's water and moisture, on its own page",
+          "pourquoi": "To see, when you open a zone, how much water it used and how its moisture changed.",
+          "changements": [
+            "Today's water shows next to the title “Zone water and moisture”, without opening anything.",
+            "Opened: the water of today, the last 7 and 30 days and each month, counted while the zone's valve is open.",
+            "Soil moisture over 24 hours, 7 days and 30 days: the average, the driest, the wettest, and the time spent below the watering threshold.",
+            "The moisture chart: the last 24 hours hour by hour, or the last 30 days day by day."
+          ],
+          "ou": "Zones › the zone › Zone water and moisture"
+        },
+        "it": {
+          "titre": "L'acqua e l'umidità di ogni zona, nella sua pagina",
+          "pourquoi": "Per vedere, aprendo una zona, quanta acqua ha consumato e come è cambiata la sua umidità.",
+          "changements": [
+            "L'acqua di oggi compare accanto al titolo «Acqua e umidità della zona», senza aprire nulla.",
+            "Aperto: l'acqua di oggi, degli ultimi 7 e 30 giorni e di ogni mese, contata mentre la valvola della zona è aperta.",
+            "L'umidità del terreno su 24 ore, 7 giorni e 30 giorni: la media, il più secco, il più umido e il tempo passato sotto la soglia di irrigazione.",
+            "Il grafico dell'umidità: le ultime 24 ore ora per ora, o gli ultimi 30 giorni giorno per giorno."
+          ],
+          "ou": "Zone › la zona › Acqua e umidità della zona"
+        },
+        "es": {
+          "titre": "El agua y la humedad de cada zona, en su página",
+          "pourquoi": "Para ver, al entrar en una zona, cuánta agua ha consumido y cómo ha cambiado su humedad.",
+          "changements": [
+            "El agua de hoy aparece junto al título «Agua y humedad de la zona», sin abrir nada.",
+            "Abierto: el agua de hoy, de los últimos 7 y 30 días y de cada mes, contada mientras la válvula de la zona está abierta.",
+            "La humedad de la tierra en 24 horas, 7 días y 30 días: la media, lo más seco, lo más húmedo y el tiempo pasado bajo el umbral de riego.",
+            "El gráfico de la humedad: las últimas 24 horas hora a hora, o los últimos 30 días día a día."
+          ],
+          "ou": "Zonas › la zona › Agua y humedad de la zona"
+        },
+        "de": {
+          "titre": "Wasser und Feuchtigkeit jeder Zone, auf ihrer Seite",
+          "pourquoi": "Damit Sie beim Öffnen einer Zone sehen, wie viel Wasser sie verbraucht hat und wie sich ihre Feuchtigkeit entwickelt hat.",
+          "changements": [
+            "Das Wasser von heute steht neben dem Titel „Wasser und Feuchtigkeit der Zone“, ohne etwas zu öffnen.",
+            "Geöffnet: das Wasser von heute, der letzten 7 und 30 Tage und jedes Monats, gezählt, solange das Ventil der Zone offen ist.",
+            "Die Bodenfeuchtigkeit über 24 Stunden, 7 Tage und 30 Tage: der Durchschnitt, der trockenste und der feuchteste Wert sowie die Zeit unter der Bewässerungsschwelle.",
+            "Die Feuchtigkeitskurve: die letzten 24 Stunden Stunde für Stunde oder die letzten 30 Tage Tag für Tag."
+          ],
+          "ou": "Zonen › die Zone › Wasser und Feuchtigkeit der Zone"
+        }
+      }
+    },
+    {
       "version": "2.2.268",
       "date": "2026-12-18",
       "cartes": [
