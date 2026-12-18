@@ -1,6 +1,77 @@
 {
   "versions": [
     {
+      "version": "2.2.270",
+      "date": "2026-12-18",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Régler la caméra du module de zone, et des photos plus fines",
+          "pourquoi": "Les photos du module de zone n'étaient pas assez nettes, et il se perdait parfois après un redémarrage.",
+          "changements": [
+            "Les photos du module ont deux fois plus de détails en largeur et en hauteur.",
+            "Une page de réglage avec l'image en direct : un chiffre monte quand l'image devient plus nette, pour trouver la bonne distance.",
+            "On y règle la taille et la netteté des photos, la lumière, le contraste, la couleur, et l'image à l'envers.",
+            "Le module retrouve tout seul le Wi-Fi de la maison après un redémarrage.",
+            "Il faut installer la nouvelle version dans le module de zone aussi."
+          ],
+          "ou": "Zones › la zone › Module de zone › Régler la caméra"
+        },
+        "en": {
+          "titre": "Adjust the zone module's camera, and finer photos",
+          "pourquoi": "The zone module's photos were not sharp enough, and it sometimes got lost after a restart.",
+          "changements": [
+            "The module's photos have twice the detail in width and height.",
+            "A settings page with the live picture: a number goes up as the picture gets sharper, to find the right distance.",
+            "It sets the size and sharpness of the photos, the light, the contrast, the colour, and an upside-down picture.",
+            "The module finds the home Wi-Fi again by itself after a restart.",
+            "The new version must be installed in the zone module too."
+          ],
+          "ou": "Zones › the zone › Zone module › Adjust the camera"
+        },
+        "it": {
+          "titre": "Regolare la fotocamera del modulo di zona, e foto più dettagliate",
+          "pourquoi": "Le foto del modulo di zona non erano abbastanza nitide, e a volte si perdeva dopo un riavvio.",
+          "changements": [
+            "Le foto del modulo hanno il doppio dei dettagli in larghezza e in altezza.",
+            "Una pagina di regolazione con l'immagine in diretta: un numero sale quando l'immagine diventa più nitida, per trovare la distanza giusta.",
+            "Si regolano la dimensione e la nitidezza delle foto, la luce, il contrasto, il colore e l'immagine capovolta.",
+            "Il modulo ritrova da solo il Wi-Fi di casa dopo un riavvio.",
+            "La nuova versione va installata anche nel modulo di zona."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › Regolare la fotocamera"
+        },
+        "es": {
+          "titre": "Ajustar la cámara del módulo de zona, y fotos con más detalle",
+          "pourquoi": "Las fotos del módulo de zona no eran lo bastante nítidas, y a veces se perdía después de un reinicio.",
+          "changements": [
+            "Las fotos del módulo tienen el doble de detalle a lo ancho y a lo alto.",
+            "Una página de ajuste con la imagen en directo: un número sube cuando la imagen es más nítida, para encontrar la distancia correcta.",
+            "Se ajustan el tamaño y la nitidez de las fotos, la luz, el contraste, el color y la imagen al revés.",
+            "El módulo vuelve a encontrar solo el Wi-Fi de casa después de un reinicio.",
+            "Hay que instalar la nueva versión también en el módulo de zona."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › Ajustar la cámara"
+        },
+        "de": {
+          "titre": "Die Kamera des Zonenmoduls einstellen, und feinere Fotos",
+          "pourquoi": "Die Fotos des Zonenmoduls waren nicht scharf genug, und nach einem Neustart ging es manchmal verloren.",
+          "changements": [
+            "Die Fotos des Moduls haben doppelt so viele Details in Breite und Höhe.",
+            "Eine Einstellseite mit Live-Bild: Eine Zahl steigt, wenn das Bild schärfer wird, um den richtigen Abstand zu finden.",
+            "Einstellbar sind Größe und Schärfe der Fotos, Helligkeit, Kontrast, Farbe und ein umgedrehtes Bild.",
+            "Das Modul findet nach einem Neustart das WLAN zu Hause von selbst wieder.",
+            "Die neue Version muss auch im Zonenmodul installiert werden."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › Kamera einstellen"
+        }
+      }
+    },
+    {
       "version": "2.2.269",
       "date": "2026-12-18",
       "cartes": [
