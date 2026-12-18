@@ -1,6 +1,82 @@
 {
   "versions": [
     {
+      "version": "2.2.272",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La pluie ne retient plus que les plantes dehors",
+          "pourquoi": "Une plante dans la maison ou sous une véranda attendait la pluie annoncée, et n'arrosait pas alors que sa terre était sèche. Et à un redémarrage, une zone pouvait arroser une minute malgré la pluie annoncée.",
+          "changements": [
+            "Une zone abritée ou à l'intérieur arrose même si la pluie est annoncée.",
+            "Le réglage de la pluie ne s'affiche que pour une zone dehors.",
+            "Au démarrage, les zones dehors attendent qu'Alfred ait lu la météo, 10 minutes au plus.",
+            "Si Internet coupe, Alfred garde la dernière météo pendant 3 heures.",
+            "Avant d'installer : une zone abritée ou à l'intérieur qui est sèche arrosera tout de suite. Vérifiez son temps d'ouverture de la vanne.",
+            "Installez aussi la mise à jour de la centrale."
+          ],
+          "ou": "Zones › la zone › Réglages de la zone › Emplacement"
+        },
+        "en": {
+          "titre": "Rain now only holds back outdoor plants",
+          "pourquoi": "A plant in the house or in a conservatory waited for the forecast rain and was not watered even though its soil was dry. And after a restart, a zone could water for a minute despite the forecast rain.",
+          "changements": [
+            "A sheltered or indoor zone waters even when rain is forecast.",
+            "The rain setting only appears for an outdoor zone.",
+            "At start-up, outdoor zones wait until Alfred has read the weather, 10 minutes at most.",
+            "If the Internet goes down, Alfred keeps the last weather for 3 hours.",
+            "Before installing: a dry sheltered or indoor zone will water straight away. Check its valve opening time.",
+            "Install the control unit update too."
+          ],
+          "ou": "Zones › the zone › Zone settings › Location"
+        },
+        "it": {
+          "titre": "La pioggia ferma solo le piante all'aperto",
+          "pourquoi": "Una pianta in casa o in una veranda aspettava la pioggia prevista e non veniva irrigata anche se la terra era secca. E dopo un riavvio, una zona poteva irrigare per un minuto nonostante la pioggia prevista.",
+          "changements": [
+            "Una zona riparata o dentro casa irriga anche se è prevista pioggia.",
+            "La regolazione della pioggia appare solo per una zona all'aperto.",
+            "All'avvio, le zone all'aperto aspettano che Alfred abbia letto il meteo, 10 minuti al massimo.",
+            "Se Internet si interrompe, Alfred tiene l'ultimo meteo per 3 ore.",
+            "Prima di installare: una zona riparata o dentro casa con la terra secca irrigherà subito. Controlla il tempo di apertura della valvola.",
+            "Installa anche l'aggiornamento della centralina."
+          ],
+          "ou": "Zone › la zona › Impostazioni della zona › Posizione"
+        },
+        "es": {
+          "titre": "La lluvia solo detiene las plantas del exterior",
+          "pourquoi": "Una planta dentro de casa o en una galería esperaba la lluvia anunciada y no se regaba aunque su tierra estuviera seca. Y tras un reinicio, una zona podía regar un minuto a pesar de la lluvia anunciada.",
+          "changements": [
+            "Una zona resguardada o dentro de casa riega aunque se anuncie lluvia.",
+            "El ajuste de la lluvia solo aparece para una zona exterior.",
+            "Al arrancar, las zonas exteriores esperan a que Alfred haya leído el tiempo, 10 minutos como máximo.",
+            "Si se corta Internet, Alfred conserva el último tiempo durante 3 horas.",
+            "Antes de instalar: una zona resguardada o interior con la tierra seca regará enseguida. Compruebe el tiempo de apertura de su válvula.",
+            "Instale también la actualización de la central."
+          ],
+          "ou": "Zonas › la zona › Ajustes de la zona › Ubicación"
+        },
+        "de": {
+          "titre": "Regen hält nur noch Pflanzen im Freien zurück",
+          "pourquoi": "Eine Pflanze im Haus oder im Wintergarten wartete auf den vorhergesagten Regen und wurde trotz trockener Erde nicht gegossen. Und nach einem Neustart konnte eine Zone trotz vorhergesagtem Regen eine Minute lang gießen.",
+          "changements": [
+            "Eine geschützte Zone oder eine Zone im Haus gießt auch, wenn Regen vorhergesagt ist.",
+            "Die Regen-Einstellung erscheint nur bei einer Zone im Freien.",
+            "Beim Start warten die Zonen im Freien, bis Alfred das Wetter gelesen hat, höchstens 10 Minuten.",
+            "Fällt das Internet aus, behält Alfred das letzte Wetter 3 Stunden lang.",
+            "Vor dem Installieren: Eine trockene geschützte Zone oder Zone im Haus gießt sofort. Prüfen Sie die Öffnungszeit ihres Ventils.",
+            "Installieren Sie auch das Update der Zentrale."
+          ],
+          "ou": "Zonen › die Zone › Einstellungen der Zone › Standort"
+        }
+      }
+    },
+    {
       "version": "2.2.271",
       "date": "2026-12-18",
       "cartes": [
