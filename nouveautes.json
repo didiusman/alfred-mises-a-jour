@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.273",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les réglages d'une zone ne reviennent plus en arrière",
+          "pourquoi": "Si une zone changeait pendant que sa page était ouverte, appuyer sur Enregistrer remettait ses anciens réglages. Une vanne pouvait ainsi revenir à 60 minutes au lieu de 3.",
+          "changements": [
+            "La page d'une zone montre toujours ses vrais réglages du moment.",
+            "Enregistrer ne change que ce que vous avez modifié.",
+            "C'est pareil pour les zones d'un boîtier relié.",
+            "Sur l'accueil, « Alertes » montre les alertes au lieu d'ouvrir les réglages."
+          ],
+          "ou": "Zones › la zone › Réglages de la zone, et Accueil › Alertes"
+        },
+        "en": {
+          "titre": "A zone's settings no longer go back",
+          "pourquoi": "If a zone changed while its page was open, pressing Save put its old settings back. A valve could go back to 60 minutes instead of 3.",
+          "changements": [
+            "A zone's page always shows its real current settings.",
+            "Save only changes what you have edited.",
+            "It is the same for the zones of a linked box.",
+            "On the home page, “Alerts” shows the alerts instead of opening the settings."
+          ],
+          "ou": "Zones › the zone › Zone settings, and Home › Alerts"
+        },
+        "it": {
+          "titre": "Le regolazioni di una zona non tornano più indietro",
+          "pourquoi": "Se una zona cambiava mentre la sua pagina era aperta, premere Salva rimetteva le vecchie regolazioni. Una valvola poteva tornare a 60 minuti invece di 3.",
+          "changements": [
+            "La pagina di una zona mostra sempre le sue vere regolazioni del momento.",
+            "Salva cambia solo ciò che avete modificato.",
+            "Vale anche per le zone di un modulo collegato.",
+            "Nella pagina iniziale, « Avvisi » mostra gli avvisi invece di aprire le impostazioni."
+          ],
+          "ou": "Zone › la zona › Impostazioni della zona, e Home › Avvisi"
+        },
+        "es": {
+          "titre": "Los ajustes de una zona ya no vuelven atrás",
+          "pourquoi": "Si una zona cambiaba mientras su página estaba abierta, pulsar Guardar volvía a poner los ajustes antiguos. Una válvula podía volver a 60 minutos en lugar de 3.",
+          "changements": [
+            "La página de una zona muestra siempre sus ajustes reales del momento.",
+            "Guardar solo cambia lo que usted ha modificado.",
+            "Es igual para las zonas de un módulo conectado.",
+            "En el inicio, « Alertas » muestra las alertas en lugar de abrir los ajustes."
+          ],
+          "ou": "Zonas › la zona › Ajustes de la zona, e Inicio › Alertas"
+        },
+        "de": {
+          "titre": "Die Einstellungen einer Zone springen nicht mehr zurück",
+          "pourquoi": "Änderte sich eine Zone, während ihre Seite offen war, setzte Speichern die alten Einstellungen wieder ein. Ein Ventil konnte so auf 60 statt 3 Minuten zurückspringen.",
+          "changements": [
+            "Die Seite einer Zone zeigt immer ihre aktuellen Einstellungen.",
+            "Speichern ändert nur, was Sie geändert haben.",
+            "Das gilt auch für die Zonen eines verbundenen Moduls.",
+            "Auf der Startseite zeigt „Meldungen“ die Meldungen, statt die Einstellungen zu öffnen."
+          ],
+          "ou": "Zonen › die Zone › Einstellungen der Zone, und Startseite › Meldungen"
+        }
+      }
+    },
+    {
       "version": "2.2.272",
       "date": "2026-12-19",
       "cartes": [
