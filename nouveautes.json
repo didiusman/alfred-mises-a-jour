@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.277",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Ce n'est pas ma plante, cherche-la",
+          "pourquoi": "Vous tapiez « Lilium » et Alfred mettait « Lys » sans rien demander, même si ce n'était pas votre plante.",
+          "changements": [
+            "Quand Alfred trouve une plante sous un autre nom, il vous demande si c'est bien elle, et propose celles qui s'en approchent.",
+            "Ce n'est pas la vôtre ? Écrivez son vrai nom : Alfred le note pour qu'elle soit cherchée, et arrose prudemment en attendant.",
+            "Pour une plante déjà choisie, touchez « Une plante n'est pas la bonne ? ».",
+            "Le lys asiatique et le lys oriental sont maintenant dans la liste."
+          ],
+          "ou": "Une zone › Mes plantations."
+        },
+        "en": {
+          "titre": "This is not my plant, look for it",
+          "pourquoi": "You typed \"Lilium\" and Alfred put \"Lily\" without asking, even when it was not your plant.",
+          "changements": [
+            "When Alfred finds a plant under another name, it asks you if it is the right one and offers the ones that come close.",
+            "Not yours? Write its real name: Alfred notes it so that it can be looked for, and waters cautiously in the meantime.",
+            "For a plant you already chose, tap \"Is a plant not the right one?\".",
+            "The Asiatic lily and the Oriental lily are now in the list."
+          ],
+          "ou": "A zone › My plants."
+        },
+        "it": {
+          "titre": "Non è la mia pianta, cercala",
+          "pourquoi": "Scrivevi «Lilium» e Alfred metteva «Giglio» senza chiedere nulla, anche se non era la tua pianta.",
+          "changements": [
+            "Quando Alfred trova una pianta con un altro nome, ti chiede se è proprio lei e propone quelle che le si avvicinano.",
+            "Non è la tua? Scrivi il suo vero nome: Alfred lo annota perché venga cercata, e nel frattempo irriga con prudenza.",
+            "Per una pianta già scelta, tocca «Una pianta non è quella giusta?».",
+            "Il giglio asiatico e il giglio orientale sono ora nell'elenco."
+          ],
+          "ou": "Una zona › Le mie piante."
+        },
+        "es": {
+          "titre": "No es mi planta, búscala",
+          "pourquoi": "Escribías «Lilium» y Alfred ponía «Azucena» sin preguntar nada, aunque no fuera tu planta.",
+          "changements": [
+            "Cuando Alfred encuentra una planta con otro nombre, te pregunta si es ella y propone las que se le parecen.",
+            "¿No es la tuya? Escribe su verdadero nombre: Alfred lo anota para que se busque, y mientras tanto riega con prudencia.",
+            "Para una planta ya elegida, toca «¿Una planta no es la correcta?».",
+            "La azucena asiática y la azucena oriental ya están en la lista."
+          ],
+          "ou": "Una zona › Mis plantas."
+        },
+        "de": {
+          "titre": "Das ist nicht meine Pflanze, such sie",
+          "pourquoi": "Sie tippten „Lilium“, und Alfred setzte ohne Rückfrage „Lilie“ ein, auch wenn es nicht Ihre Pflanze war.",
+          "changements": [
+            "Findet Alfred eine Pflanze unter einem anderen Namen, fragt er, ob sie es ist, und schlägt ähnliche vor.",
+            "Nicht Ihre? Schreiben Sie den richtigen Namen: Alfred notiert ihn, damit sie gesucht wird, und gießt bis dahin vorsichtig.",
+            "Für eine schon gewählte Pflanze tippen Sie auf „Ist eine Pflanze nicht die richtige?“.",
+            "Die Asiatische Lilie und die Orientalische Lilie stehen jetzt in der Liste."
+          ],
+          "ou": "Eine Zone › Meine Pflanzen."
+        }
+      }
+    },
+    {
       "version": "2.2.276",
       "date": "2026-12-19",
       "cartes": [
