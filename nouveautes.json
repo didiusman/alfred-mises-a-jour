@@ -1,6 +1,67 @@
 {
   "versions": [
     {
+      "version": "2.2.278",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le nom scientifique des plantes, et les inconnues cherchées tout de suite",
+          "pourquoi": "Sur l'étiquette d'une plante, c'est souvent son nom scientifique qui est écrit, et Alfred ne le connaissait pas.",
+          "changements": [
+            "Tapez le nom scientifique ou le nom courant : Alfred trouve la plante avec les deux, pour les 403 plantes de sa liste.",
+            "Une plante qu'il ne connaît pas est cherchée tout de suite dans deux grandes bases botaniques : son vrai nom s'affiche en quelques secondes.",
+            "S'il connaît une plante du même genre, un bouton la fait arroser pareil en attendant ; la vraie fiche prend sa place toute seule."
+          ],
+          "ou": "Une zone › Mes plantations, ou la page Les plantes."
+        },
+        "en": {
+          "titre": "Scientific plant names, and unknown plants looked up right away",
+          "pourquoi": "A plant's label often carries its scientific name, and Alfred did not know it.",
+          "changements": [
+            "Type the scientific name or the common one: Alfred finds the plant with either, for the 403 plants of his list.",
+            "A plant he doesn't know is looked up right away in two large botanical databases: its real name appears within seconds.",
+            "If he knows a plant of the same genus, a button waters yours the same way in the meantime; the real sheet takes its place by itself."
+          ],
+          "ou": "A zone › My plants, or the Plants page."
+        },
+        "it": {
+          "titre": "Il nome scientifico delle piante, e quelle sconosciute cercate subito",
+          "pourquoi": "Sull'etichetta di una pianta c'è spesso il nome scientifico, e Alfred non lo conosceva.",
+          "changements": [
+            "Scrivi il nome scientifico o quello comune: Alfred trova la pianta con entrambi, per le 403 piante del suo elenco.",
+            "Una pianta che non conosce viene cercata subito in due grandi banche dati botaniche: il suo vero nome appare in pochi secondi.",
+            "Se conosce una pianta dello stesso genere, un pulsante la fa irrigare allo stesso modo nel frattempo; la vera scheda prende il suo posto da sola."
+          ],
+          "ou": "Una zona › Le mie piante, o la pagina Le piante."
+        },
+        "es": {
+          "titre": "El nombre científico de las plantas, y las desconocidas buscadas al momento",
+          "pourquoi": "En la etiqueta de una planta suele estar su nombre científico, y Alfred no lo conocía.",
+          "changements": [
+            "Escribe el nombre científico o el común: Alfred encuentra la planta con los dos, para las 403 plantas de su lista.",
+            "Una planta que no conoce se busca al momento en dos grandes bases de datos botánicas: su verdadero nombre aparece en unos segundos.",
+            "Si conoce una planta del mismo género, un botón la riega igual mientras tanto; la ficha verdadera ocupa su lugar sola."
+          ],
+          "ou": "Una zona › Mis plantas, o la página Las plantas."
+        },
+        "de": {
+          "titre": "Der wissenschaftliche Name der Pflanzen, und unbekannte sofort gesucht",
+          "pourquoi": "Auf dem Etikett einer Pflanze steht oft ihr wissenschaftlicher Name, und Alfred kannte ihn nicht.",
+          "changements": [
+            "Tippen Sie den wissenschaftlichen oder den üblichen Namen: Alfred findet die Pflanze mit beiden, für die 403 Pflanzen seiner Liste.",
+            "Eine Pflanze, die er nicht kennt, wird sofort in zwei großen botanischen Datenbanken gesucht: Ihr richtiger Name erscheint in wenigen Sekunden.",
+            "Kennt er eine Pflanze derselben Gattung, bewässert er Ihre auf Knopfdruck bis dahin genauso; das richtige Datenblatt ersetzt sie von selbst."
+          ],
+          "ou": "Eine Zone › Meine Pflanzen, oder die Seite Die Pflanzen."
+        }
+      }
+    },
+    {
       "version": "2.2.277",
       "date": "2026-12-19",
       "cartes": [
