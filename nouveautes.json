@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.283",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La caméra dans le bon sens",
+          "pourquoi": "Sur certains modules, l'image de la caméra montre la gauche à droite, comme dans un miroir.",
+          "changements": [
+            "Un réglage « Inverser la gauche et la droite » remet l'image dans le bon sens.",
+            "Les photos déjà prises ne changent pas. Refaites ensuite les cadres et la hauteur des plantes."
+          ],
+          "ou": "Zones › la zone › Module de zone › Régler la caméra. Le module doit être mis à jour aussi."
+        },
+        "en": {
+          "titre": "The camera the right way round",
+          "pourquoi": "On some modules the camera picture shows left on the right, like a mirror.",
+          "changements": [
+            "A setting, “Swap left and right”, puts the picture the right way round.",
+            "Photos already taken do not change. Then redo the plant frames and height."
+          ],
+          "ou": "Zones › the zone › Zone module › Adjust the camera. The module must be updated too."
+        },
+        "it": {
+          "titre": "La fotocamera nel verso giusto",
+          "pourquoi": "Su alcuni moduli l'immagine mostra la sinistra a destra, come in uno specchio.",
+          "changements": [
+            "Una regolazione, «Scambiare sinistra e destra», rimette l'immagine nel verso giusto.",
+            "Le foto già scattate non cambiano. Poi rifai i riquadri e l'altezza delle piante."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › Regolare la fotocamera. Anche il modulo va aggiornato."
+        },
+        "es": {
+          "titre": "La cámara en el sentido correcto",
+          "pourquoi": "En algunos módulos, la imagen muestra la izquierda a la derecha, como en un espejo.",
+          "changements": [
+            "Un ajuste, «Intercambiar izquierda y derecha», pone la imagen en el sentido correcto.",
+            "Las fotos ya hechas no cambian. Después, repite los marcos y la altura de las plantas."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › Ajustar la cámara. El módulo también debe actualizarse."
+        },
+        "de": {
+          "titre": "Die Kamera richtig herum",
+          "pourquoi": "Bei manchen Modulen zeigt das Kamerabild links und rechts vertauscht, wie in einem Spiegel.",
+          "changements": [
+            "Die Einstellung „Links und rechts vertauschen“ dreht das Bild richtig herum.",
+            "Bereits aufgenommene Fotos ändern sich nicht. Danach Rahmen und Höhe der Pflanzen neu einstellen."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › Kamera einstellen. Das Modul muss ebenfalls aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.282",
       "date": "2026-12-19",
       "cartes": [
