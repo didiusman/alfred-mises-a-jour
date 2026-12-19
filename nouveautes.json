@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.280",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Arroser sans fil, en toute sécurité",
+          "pourquoi": "Tirer des câbles jusqu'au fond du jardin est long ; le Wi-Fi le remplace, à condition que l'eau s'arrête toujours.",
+          "changements": [
+            "Avec Alfred Central, une zone peut arroser d'après l'humidité de son module de zone (sur câble 5 V), sans sonde filaire.",
+            "Une vanne ou une pompe sur une prise Shelly ou Tasmota s'arrête seule en 3 minutes si le Wi-Fi tombe.",
+            "La force du Wi-Fi du module s'affiche.",
+            "Le plan de câblage montre la caméra sur batterie dans un arbre, et une zone tout en Wi-Fi."
+          ],
+          "ou": "Une zone › Module de zone, et Appareils › Prises Wi-Fi. Le plan : Aide › Plan de câblage, section 26."
+        },
+        "en": {
+          "titre": "Watering without wires, safely",
+          "pourquoi": "Running cables to the end of the garden takes long; Wi-Fi replaces them, as long as the water always stops.",
+          "changements": [
+            "With Alfred Central, a zone can water according to its zone module's moisture (on a 5 V cable), without a wired probe.",
+            "A valve or pump on a Shelly or Tasmota plug stops by itself within 3 minutes if the Wi-Fi drops.",
+            "The strength of the module's Wi-Fi is shown.",
+            "The wiring plan shows the battery camera in a tree, and an all-Wi-Fi zone."
+          ],
+          "ou": "A zone › Zone module, and Devices › Wi-Fi plugs. The plan: Help › Wiring plan, section 26."
+        },
+        "it": {
+          "titre": "Irrigare senza fili, in sicurezza",
+          "pourquoi": "Tirare cavi fino in fondo al giardino è lungo; il Wi-Fi li sostituisce, purché l'acqua si fermi sempre.",
+          "changements": [
+            "Con Alfred Central, una zona può irrigare secondo l'umidità del suo modulo di zona (su cavo 5 V), senza sonda a filo.",
+            "Una valvola o una pompa su una presa Shelly o Tasmota si ferma da sola entro 3 minuti se il Wi-Fi cade.",
+            "Si vede la forza del Wi-Fi del modulo.",
+            "Lo schema di cablaggio mostra la fotocamera a batteria su un albero, e una zona tutta in Wi-Fi."
+          ],
+          "ou": "Una zona › Modulo di zona, e Apparecchi › Prese Wi-Fi. Lo schema: Aiuto › Schema di cablaggio, sezione 26."
+        },
+        "es": {
+          "titre": "Regar sin cables, con seguridad",
+          "pourquoi": "Tender cables hasta el fondo del jardín es largo; el Wi-Fi los sustituye, siempre que el agua se pare.",
+          "changements": [
+            "Con Alfred Central, una zona puede regar según la humedad de su módulo de zona (con cable de 5 V), sin sonda con cable.",
+            "Una válvula o una bomba en un enchufe Shelly o Tasmota se para sola en 3 minutos si el Wi-Fi cae.",
+            "Se muestra la fuerza del Wi-Fi del módulo.",
+            "El plano de cableado muestra la cámara con batería en un árbol, y una zona toda por Wi-Fi."
+          ],
+          "ou": "Una zona › Módulo de zona, y Aparatos › Enchufes Wi-Fi. El plano: Ayuda › Plano de cableado, sección 26."
+        },
+        "de": {
+          "titre": "Bewässern ohne Kabel, aber sicher",
+          "pourquoi": "Kabel bis ans Ende des Gartens zu ziehen dauert lange; WLAN ersetzt sie, solange das Wasser immer stoppt.",
+          "changements": [
+            "Mit Alfred Central kann eine Zone nach der Feuchte ihres Zonenmoduls (am 5-V-Kabel) bewässern, ohne Kabelfühler.",
+            "Ein Ventil oder eine Pumpe an einer Steckdose von Shelly oder mit Tasmota stoppt nach höchstens 3 Minuten von selbst, wenn das WLAN ausfällt.",
+            "Die WLAN-Stärke des Moduls wird angezeigt.",
+            "Der Verdrahtungsplan zeigt die Akku-Kamera im Baum und eine Zone ganz über WLAN."
+          ],
+          "ou": "Eine Zone › Zonenmodul und Geräte › WLAN-Steckdosen. Der Plan: Hilfe › Verdrahtungsplan, Abschnitt 26."
+        }
+      }
+    },
+    {
       "version": "2.2.279",
       "date": "2026-12-19",
       "cartes": [
