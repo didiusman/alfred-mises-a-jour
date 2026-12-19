@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.274",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une page pour vos alertes",
+          "pourquoi": "Sur l'accueil, « Alertes » ouvrait un petit cadre tout en haut de l'écran, difficile à voir.",
+          "changements": [
+            "« Alertes » ouvre maintenant une page, comme « Météo » et « Modules ».",
+            "Elle montre ce qui ne va pas en ce moment, ou « Rien à signaler ».",
+            "Elle montre aussi les erreurs des 6 derniers jours.",
+            "Un bouton mène au choix des personnes à prévenir."
+          ],
+          "ou": "Accueil › Alertes"
+        },
+        "en": {
+          "titre": "A page for your alerts",
+          "pourquoi": "On the home page, “Alerts” opened a small box at the very top of the screen, hard to see.",
+          "changements": [
+            "“Alerts” now opens a page, like “Weather” and “Modules”.",
+            "It shows what is wrong right now, or says that everything is fine.",
+            "It also shows the errors of the last 6 days.",
+            "A button leads to choosing who to notify."
+          ],
+          "ou": "Home › Alerts"
+        },
+        "it": {
+          "titre": "Una pagina per i vostri avvisi",
+          "pourquoi": "Nella pagina iniziale, « Avvisi » apriva un piccolo riquadro in cima allo schermo, difficile da vedere.",
+          "changements": [
+            "« Avvisi » apre ora una pagina, come « Meteo » e « Moduli ».",
+            "Mostra che cosa non va in questo momento, oppure dice che va tutto bene.",
+            "Mostra anche gli errori degli ultimi 6 giorni.",
+            "Un pulsante porta alla scelta delle persone da avvisare."
+          ],
+          "ou": "Home › Avvisi"
+        },
+        "es": {
+          "titre": "Una página para sus alertas",
+          "pourquoi": "En el inicio, « Alertas » abría un pequeño recuadro arriba del todo, difícil de ver.",
+          "changements": [
+            "« Alertas » abre ahora una página, como « Tiempo » y « Módulos ».",
+            "Muestra lo que va mal en este momento, o dice que todo va bien.",
+            "También muestra los errores de los últimos 6 días.",
+            "Un botón lleva a elegir a quién avisar."
+          ],
+          "ou": "Inicio › Alertas"
+        },
+        "de": {
+          "titre": "Eine Seite für Ihre Meldungen",
+          "pourquoi": "Auf der Startseite öffnete „Meldungen“ ein kleines Feld ganz oben auf dem Bildschirm, das kaum zu sehen war.",
+          "changements": [
+            "„Meldungen“ öffnet jetzt eine Seite, wie „Wetter“ und „Module“.",
+            "Sie zeigt, was gerade nicht stimmt, oder dass alles in Ordnung ist.",
+            "Sie zeigt auch die Fehler der letzten 6 Tage.",
+            "Eine Taste führt zur Auswahl, wer benachrichtigt wird."
+          ],
+          "ou": "Startseite › Meldungen"
+        }
+      }
+    },
+    {
       "version": "2.2.273",
       "date": "2026-12-19",
       "cartes": [
