@@ -7,6 +7,8 @@ ALFRED-PLANTES 1
 # v2.2.126 : codes 1700 et suivants, des plantes du monde entier (légumes tropicaux et céréales, fruits exotiques,
 # aromatiques, fleurs, plantes d'intérieur, arbres, gazons du Sud) ; 1769 n'est pas utilisé (le laurier-cerise est
 # dans « Haie »). Pour les cultures, FAO-56 ; pour l'ornement, les classes WUCOLS ramenées au barème de la liste.
+# v2.2.277 : 1789 et 1790, les lys asiatiques et orientaux (mêmes besoins en eau que le lys, 1302 ; RHS et gardenia.net
+# pour la floraison : juin et juillet, puis juillet et août).
 1000;0;45;105;1;-5;28;0FC;3F0;3FC;Chou-rave;Kohlrabi;Cavolo rapa;Colirrábano;Kohlrabi;chou rave|choux raves|kohlrabi|cavolo rapa|colirrabano
 1001;0;40;105;1;-15;28;03C;E03;7FC;Panais;Parsnip;Pastinaca;Chirivía;Pastinake;panais|parsnip|parsnips|pastinaca|chirivia|pastinaken
 1002;0;40;105;0;-15;28;01C;E03;7FC;Salsifis;Salsify;Scorzonera;Salsifí;Schwarzwurzel;salsifis|scorsonere|salsify|scorzonera|salsifi|schwarzwurzel
@@ -323,3 +325,5 @@ ALFRED-PLANTES 1
 1786;6;50;75;0;-15;42;038;000;3F8;Zoysia;Zoysia grass;Zoysia japonica;Césped zoysia;Zoysiagras;gazon zoysia|zoysias
 1787;6;55;75;0;-10;45;038;000;3F8;Gazon bermuda;Bermuda grass;Gramigna;Grama bermuda;Hundszahngras;cynodon|bermudagrass|pasto bermuda|cynodon dactylon
 1788;6;40;85;1;-5;35;038;000;3FC;Dichondra;Kidney weed;Dicondra;Oreja de ratón;Nierenwinde;dichondra repens|dichondre
+1789;3;50;80;1;-20;32;60C;060;1FC;Lys asiatique;Asiatic lily;Giglio asiatico;Azucena asiática;Asiatische Lilie;lis asiatique|lys asiatiques|lilium asiatique|lilium asiatic|asiatic lilies|gigli asiatici|azucenas asiaticas|lirio asiatico|asiatische lilien
+1790;3;50;80;1;-20;32;60C;0C0;1FC;Lys oriental;Oriental lily;Giglio orientale;Azucena oriental;Orientalische Lilie;lis oriental|lys orientaux|lilium oriental|lys stargazer|stargazer|oriental lilies|gigli orientali|azucenas orientales|lirio oriental|orientalische lilien
