@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.275",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La nuit, même avec les lampes de la ville",
+          "pourquoi": "Les lampes de la ville éclairent le capteur de lumière : Alfred croyait qu'il faisait toujours jour, et le réglage n'allait pas assez loin pour le corriger.",
+          "changements": [
+            "Le seuil jour / nuit va maintenant de 10 à 990 (avant : 250 au plus).",
+            "Un bouton « Il fait nuit maintenant » règle le seuil tout seul, d'après la lumière du moment.",
+            "Avec un seuil très bas, la nuit arrive enfin.",
+            "Dans une zone, « Réglages de la zone » est un bandeau rouge, facile à trouver."
+          ],
+          "ou": "Climat › Sondes, ventilateur et horloge ; et la page d'une zone."
+        },
+        "en": {
+          "titre": "Night time, even with the city lights",
+          "pourquoi": "City lights shine on the light sensor: Alfred always thought it was day, and the setting did not go far enough to correct it.",
+          "changements": [
+            "The day / night threshold now goes from 10 to 990 (before: 250 at most).",
+            "A button, “It is night now”, sets the threshold by itself from the current light.",
+            "With a very low threshold, night finally comes.",
+            "On a zone page, “Zone settings” is now a red banner, easy to find."
+          ],
+          "ou": "Climate › Sensors, fan and clock; and the page of a zone."
+        },
+        "it": {
+          "titre": "La notte, anche con le luci della città",
+          "pourquoi": "Le luci della città illuminano il sensore di luce: Alfred credeva che fosse sempre giorno, e la regolazione non andava abbastanza lontano per correggerlo.",
+          "changements": [
+            "La soglia giorno / notte va ora da 10 a 990 (prima: 250 al massimo).",
+            "Un pulsante «Adesso è notte» regola la soglia da solo, in base alla luce del momento.",
+            "Con una soglia molto bassa, la notte arriva finalmente.",
+            "Nella pagina di una zona, «Impostazioni della zona» è una fascia rossa, facile da trovare."
+          ],
+          "ou": "Clima › Sonde, ventola e orologio; e la pagina di una zona."
+        },
+        "es": {
+          "titre": "La noche, incluso con las luces de la ciudad",
+          "pourquoi": "Las luces de la ciudad iluminan el sensor de luz: Alfred creía que siempre era de día, y el ajuste no llegaba lo bastante lejos para corregirlo.",
+          "changements": [
+            "El umbral día / noche va ahora de 10 a 990 (antes: 250 como máximo).",
+            "Un botón «Ahora es de noche» ajusta el umbral solo, según la luz del momento.",
+            "Con un umbral muy bajo, la noche por fin llega.",
+            "En la página de una zona, «Ajustes de la zona» es una banda roja, fácil de encontrar."
+          ],
+          "ou": "Clima › Sondas, ventilador y reloj; y la página de una zona."
+        },
+        "de": {
+          "titre": "Nacht, auch mit den Lichtern der Stadt",
+          "pourquoi": "Die Lichter der Stadt beleuchten den Lichtsensor: Alfred glaubte, es sei immer Tag, und die Einstellung reichte nicht weit genug, um das zu korrigieren.",
+          "changements": [
+            "Die Tag/Nacht-Schwelle geht jetzt von 10 bis 990 (vorher höchstens 250).",
+            "Eine Taste „Jetzt ist Nacht“ stellt die Schwelle nach dem aktuellen Licht von selbst ein.",
+            "Bei einer sehr niedrigen Schwelle wird es endlich Nacht.",
+            "Auf der Seite einer Zone sind die „Einstellungen der Zone“ ein rotes Band, leicht zu finden."
+          ],
+          "ou": "Klima › Fühler, Lüfter und Uhr; und die Seite einer Zone."
+        }
+      }
+    },
+    {
       "version": "2.2.274",
       "date": "2026-12-19",
       "cartes": [
