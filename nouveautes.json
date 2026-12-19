@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.282",
+      "date": "2026-12-19",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Jour ou nuit, au choix",
+          "pourquoi": "Le soir, le capteur de lumière peut dire « nuit » alors qu'il fait encore jour, et les lampes de la ville peuvent le tromper ensuite.",
+          "changements": [
+            "Deux cases à cocher : le capteur de lumière, et l'heure du soleil.",
+            "Avec le soleil, la nuit commence une demi-heure après le coucher et finit au lever.",
+            "Les deux cochées : le soleil décide, le capteur le remplace sans météo."
+          ],
+          "ou": "Appareils › Centrale › Jour ou nuit. La centrale doit être mise à jour aussi."
+        },
+        "en": {
+          "titre": "Day or night, your choice",
+          "pourquoi": "In the evening the light sensor may say “night” while it is still day, and street lights may mislead it later.",
+          "changements": [
+            "Two boxes to tick: the light sensor, and the sun times.",
+            "With the sun, night starts half an hour after sunset and ends at sunrise.",
+            "With both ticked: the sun decides, and the sensor takes over without weather."
+          ],
+          "ou": "Devices › Control unit › Day or night. The control unit must be updated too."
+        },
+        "it": {
+          "titre": "Giorno o notte, a scelta",
+          "pourquoi": "La sera il sensore di luce può dire «notte» quando è ancora giorno, e poi i lampioni possono ingannarlo.",
+          "changements": [
+            "Due caselle da spuntare: il sensore di luce e l'ora del sole.",
+            "Con il sole, la notte comincia mezz'ora dopo il tramonto e finisce all'alba.",
+            "Con entrambe spuntate: decide il sole, il sensore lo sostituisce senza meteo."
+          ],
+          "ou": "Apparecchi › Centralina › Giorno o notte. Anche la centralina va aggiornata."
+        },
+        "es": {
+          "titre": "Día o noche, a elegir",
+          "pourquoi": "Por la tarde, el sensor de luz puede decir «noche» cuando aún es de día, y después las farolas pueden engañarlo.",
+          "changements": [
+            "Dos casillas para marcar: el sensor de luz y la hora del sol.",
+            "Con el sol, la noche empieza media hora después de la puesta y termina al amanecer.",
+            "Con las dos marcadas: decide el sol, y el sensor lo sustituye sin el tiempo."
+          ],
+          "ou": "Aparatos › Central › Día o noche. La central también debe actualizarse."
+        },
+        "de": {
+          "titre": "Tag oder Nacht, nach Wahl",
+          "pourquoi": "Abends kann der Lichtsensor „Nacht“ melden, obwohl es noch hell ist, und später können ihn die Straßenlampen täuschen.",
+          "changements": [
+            "Zwei Kästchen zum Ankreuzen: der Lichtsensor und die Sonnenzeiten.",
+            "Mit der Sonne beginnt die Nacht eine halbe Stunde nach Sonnenuntergang und endet bei Sonnenaufgang.",
+            "Sind beide angekreuzt: Die Sonne entscheidet, der Sensor springt ohne Wetter ein."
+          ],
+          "ou": "Geräte › Zentrale › Tag oder Nacht. Die Zentrale muss ebenfalls aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.281",
       "date": "2026-12-19",
       "cartes": [
