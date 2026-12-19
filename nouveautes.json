@@ -1,6 +1,62 @@
 {
   "versions": [
     {
+      "version": "2.2.281",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La caméra filme",
+          "pourquoi": "Une photo par jour ne montre ni le vent dans les feuilles, ni ce qui se passe maintenant.",
+          "changements": [
+            "« Filmer 10 secondes » dans la page d'une zone : la vidéo se montre dès qu'elle est finie, en boucle.",
+            "Le module garde les dix dernières sur sa carte mémoire. On peut les garder sur l'ordinateur ou les effacer."
+          ],
+          "ou": "Une zone › Module de zone › Petites vidéos. Le module de zone doit être en v2.2.281, avec une carte mémoire."
+        },
+        "en": {
+          "titre": "The camera films",
+          "pourquoi": "One photo a day shows neither the wind in the leaves nor what is happening now.",
+          "changements": [
+            "“Film 10 seconds” in a zone's page: the video shows as soon as it is finished, in a loop.",
+            "The module keeps the last ten on its memory card. You can save them on the computer or delete them."
+          ],
+          "ou": "A zone › Zone module › Short videos. The zone module must be in v2.2.281, with a memory card."
+        },
+        "it": {
+          "titre": "La fotocamera filma",
+          "pourquoi": "Una foto al giorno non mostra né il vento tra le foglie, né quello che succede adesso.",
+          "changements": [
+            "«Filmare 10 secondi» nella pagina di una zona: il video si vede appena finito, a ripetizione.",
+            "Il modulo tiene gli ultimi dieci sulla sua scheda di memoria. Si possono salvare sul computer o cancellare."
+          ],
+          "ou": "Una zona › Modulo di zona › Piccoli video. Il modulo di zona deve essere in v2.2.281, con una scheda di memoria."
+        },
+        "es": {
+          "titre": "La cámara graba vídeo",
+          "pourquoi": "Una foto al día no muestra ni el viento en las hojas, ni lo que pasa ahora.",
+          "changements": [
+            "«Grabar 10 segundos» en la página de una zona: el vídeo se ve en cuanto termina, en bucle.",
+            "El módulo guarda los diez últimos en su tarjeta de memoria. Se pueden guardar en el ordenador o borrar."
+          ],
+          "ou": "Una zona › Módulo de zona › Vídeos cortos. El módulo de zona debe estar en v2.2.281, con una tarjeta de memoria."
+        },
+        "de": {
+          "titre": "Die Kamera filmt",
+          "pourquoi": "Ein Foto am Tag zeigt weder den Wind in den Blättern noch, was gerade passiert.",
+          "changements": [
+            "„10 Sekunden filmen“ auf der Seite einer Zone: Das Video erscheint, sobald es fertig ist, in einer Schleife.",
+            "Das Modul behält die letzten zehn auf seiner Speicherkarte. Sie lassen sich auf dem Computer speichern oder löschen."
+          ],
+          "ou": "Eine Zone › Zonenmodul › Kurze Videos. Das Zonenmodul muss v2.2.281 haben, mit einer Speicherkarte."
+        }
+      }
+    },
+    {
       "version": "2.2.280",
       "date": "2026-12-19",
       "cartes": [
