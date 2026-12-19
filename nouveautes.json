@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.279",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plusieurs plantes sur une seule caméra",
+          "pourquoi": "Une caméra voit souvent plusieurs plantes, et Alfred les mesurait toutes ensemble.",
+          "changements": [
+            "Sur la photo du module de zone, tirez un cadre de couleur autour de chaque plante, à la souris ou au doigt, et donnez-lui un nom (six au plus).",
+            "Chaque plante a son verdict : si elle pousse, si elle jaunit, sa hauteur, sa couleur, et l'humidité de la zone qui l'arrose.",
+            "Les photos des jours passés sont reprises : le suivi commence à la première photo.",
+            "Le manuel est à jour."
+          ],
+          "ou": "Une zone › Module de zone, « Dessiner les cadres ». Le module de zone doit être en v2.2.279."
+        },
+        "en": {
+          "titre": "Several plants on a single camera",
+          "pourquoi": "A camera often sees several plants, and Alfred measured them all together.",
+          "changements": [
+            "On the zone module's photo, drag a coloured frame around each plant, with the mouse or your finger, and give it a name (six at most).",
+            "Each plant has its own verdict: whether it grows, whether it turns yellow, its height, its colour, and the moisture of the zone that waters it.",
+            "The photos of the past days are measured again: the follow-up starts with the first photo.",
+            "The manual is up to date."
+          ],
+          "ou": "A zone › Zone module, “Draw the frames”. The zone module must be in v2.2.279."
+        },
+        "it": {
+          "titre": "Più piante con una sola fotocamera",
+          "pourquoi": "Una fotocamera vede spesso più piante, e Alfred le misurava tutte insieme.",
+          "changements": [
+            "Sulla foto del modulo di zona, trascina un riquadro colorato attorno a ogni pianta, con il mouse o con il dito, e dagli un nome (sei al massimo).",
+            "Ogni pianta ha il suo verdetto: se cresce, se ingiallisce, la sua altezza, il suo colore e l'umidità della zona che la irriga.",
+            "Le foto dei giorni passati vengono riprese: il controllo comincia dalla prima foto.",
+            "Il manuale è aggiornato."
+          ],
+          "ou": "Una zona › Modulo di zona, «Disegnare i riquadri». Il modulo di zona deve essere in v2.2.279."
+        },
+        "es": {
+          "titre": "Varias plantas con una sola cámara",
+          "pourquoi": "Una cámara suele ver varias plantas, y Alfred las medía todas juntas.",
+          "changements": [
+            "En la foto del módulo de zona, arrastra un marco de color alrededor de cada planta, con el ratón o con el dedo, y ponle un nombre (seis como máximo).",
+            "Cada planta tiene su veredicto: si crece, si amarillea, su altura, su color y la humedad de la zona que la riega.",
+            "Las fotos de los días pasados se vuelven a medir: el seguimiento empieza con la primera foto.",
+            "El manual está al día."
+          ],
+          "ou": "Una zona › Módulo de zona, «Dibujar los marcos». El módulo de zona debe estar en v2.2.279."
+        },
+        "de": {
+          "titre": "Mehrere Pflanzen mit einer einzigen Kamera",
+          "pourquoi": "Eine Kamera sieht oft mehrere Pflanzen, und Alfred hat sie alle zusammen gemessen.",
+          "changements": [
+            "Ziehen Sie auf dem Foto des Zonenmoduls mit der Maus oder dem Finger einen farbigen Rahmen um jede Pflanze und geben Sie ihm einen Namen (höchstens sechs).",
+            "Jede Pflanze hat ihr eigenes Urteil: ob sie wächst, ob sie gelb wird, ihre Höhe, ihre Farbe und die Feuchte der Zone, die sie bewässert.",
+            "Die Fotos der vergangenen Tage werden neu gemessen: Die Verfolgung beginnt mit dem ersten Foto.",
+            "Das Handbuch ist auf dem neuesten Stand."
+          ],
+          "ou": "Eine Zone › Zonenmodul, „Rahmen zeichnen“. Das Zonenmodul muss v2.2.279 haben."
+        }
+      }
+    },
+    {
       "version": "2.2.278",
       "date": "2026-12-19",
       "cartes": [
