@@ -1,6 +1,72 @@
 {
   "versions": [
     {
+      "version": "2.2.276",
+      "date": "2026-12-19",
+      "cartes": [
+        "central",
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La centrale s'éteint la nuit",
+          "pourquoi": "L'écran et les voyants de la centrale éclairaient toute la nuit.",
+          "changements": [
+            "Vous choisissez l'heure où l'écran et les voyants s'éteignent, et celle où ils se rallument le matin.",
+            "La nuit, un appui sur un bouton rallume tout pendant une minute.",
+            "Le voyant rouge reste allumé s'il y a une panne. L'arrosage et les sécurités continuent comme d'habitude.",
+            "Telegram : vos alertes arrivent sous le nom de votre Alfred. Faites un essai d'alerte, ou changez son nom, et son robot est renommé tout seul."
+          ],
+          "ou": "Appareils › Centrale › La nuit. La centrale doit être mise à jour aussi."
+        },
+        "en": {
+          "titre": "The control unit goes dark at night",
+          "pourquoi": "The control unit's screen and lights stayed on all night.",
+          "changements": [
+            "You choose when the screen and lights go off, and when they come back on in the morning.",
+            "At night, pressing a button turns everything back on for one minute.",
+            "The red light stays on if something is wrong. Watering and safety checks carry on as usual.",
+            "Telegram: your alerts arrive under your Alfred's name. Send a test alert, or change its name, and its bot is renamed by itself."
+          ],
+          "ou": "Devices › Control unit › Night. The control unit must be updated too."
+        },
+        "it": {
+          "titre": "La centralina si spegne di notte",
+          "pourquoi": "Lo schermo e le spie della centralina restavano accesi tutta la notte.",
+          "changements": [
+            "Scegli l'ora in cui lo schermo e le spie si spengono e quella in cui si riaccendono al mattino.",
+            "Di notte, premendo un pulsante si riaccende tutto per un minuto.",
+            "La spia rossa resta accesa in caso di guasto. L'irrigazione e le sicurezze continuano come sempre.",
+            "Telegram: gli avvisi arrivano con il nome del tuo Alfred. Fai una prova degli avvisi, o cambia il suo nome, e il suo bot viene rinominato da solo."
+          ],
+          "ou": "Apparecchi › Centralina › La notte. Anche la centralina va aggiornata."
+        },
+        "es": {
+          "titre": "La central se apaga por la noche",
+          "pourquoi": "La pantalla y los pilotos de la central seguían encendidos toda la noche.",
+          "changements": [
+            "Eliges a qué hora se apagan la pantalla y los pilotos, y a qué hora se encienden por la mañana.",
+            "Por la noche, al pulsar un botón se enciende todo durante un minuto.",
+            "El piloto rojo sigue encendido si hay una avería. El riego y las seguridades continúan como siempre.",
+            "Telegram: tus alertas llegan con el nombre de tu Alfred. Haz una prueba de alerta, o cambia su nombre, y su bot se renombra solo."
+          ],
+          "ou": "Aparatos › Central › La noche. La central también debe actualizarse."
+        },
+        "de": {
+          "titre": "Die Zentrale wird nachts dunkel",
+          "pourquoi": "Bildschirm und Leuchten der Zentrale blieben die ganze Nacht an.",
+          "changements": [
+            "Sie wählen, wann Bildschirm und Leuchten ausgehen und wann sie morgens wieder angehen.",
+            "Nachts schaltet ein Tastendruck alles für eine Minute wieder ein.",
+            "Die rote Leuchte bleibt bei einer Störung an. Bewässerung und Sicherheiten laufen wie gewohnt weiter.",
+            "Telegram: Ihre Alarme kommen unter dem Namen Ihres Alfred an. Senden Sie einen Testalarm oder ändern Sie den Namen, und der Bot wird von selbst umbenannt."
+          ],
+          "ou": "Geräte › Zentrale › Die Nacht. Die Zentrale muss ebenfalls aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.275",
       "date": "2026-12-19",
       "cartes": [
