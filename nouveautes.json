@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.284",
+      "date": "2026-12-20",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Régler le débitmètre en un bouton",
+          "pourquoi": "Pour trouver les impulsions par litre, il fallait un chronomètre et un calcul.",
+          "changements": [
+            "« Marche » fait couler l'eau, « Stop » l'arrête.",
+            "Vous donnez l'eau mesurée dans le récipient : Alfred fait le calcul et le réglage."
+          ],
+          "ou": "Tester avant de démarrer › Débitmètre. La centrale doit être mise à jour aussi."
+        },
+        "en": {
+          "titre": "Set the flow meter with one button",
+          "pourquoi": "Finding the pulses per litre needed a stopwatch and a calculation.",
+          "changements": [
+            "“Start” runs the water, “Stop” stops it.",
+            "You enter the water measured in the jug: Alfred does the maths and the setting."
+          ],
+          "ou": "Test before starting › Flow meter. The control unit must be updated too."
+        },
+        "it": {
+          "titre": "Regolare il flussimetro con un pulsante",
+          "pourquoi": "Per trovare gli impulsi per litro servivano un cronometro e un calcolo.",
+          "changements": [
+            "«Avvia» fa scorrere l'acqua, «Stop» la ferma.",
+            "Indichi l'acqua misurata nel recipiente: Alfred fa il calcolo e la regolazione."
+          ],
+          "ou": "Prova prima di iniziare › Flussimetro. Anche la centralina va aggiornata."
+        },
+        "es": {
+          "titre": "Ajustar el caudalímetro con un botón",
+          "pourquoi": "Para hallar los impulsos por litro hacían falta un cronómetro y un cálculo.",
+          "changements": [
+            "«Marcha» hace correr el agua, «Parar» la detiene.",
+            "Indicas el agua medida en el recipiente: Alfred hace el cálculo y el ajuste."
+          ],
+          "ou": "Probar antes de empezar › Caudalímetro. La central también debe actualizarse."
+        },
+        "de": {
+          "titre": "Durchflussmesser mit einem Knopf einstellen",
+          "pourquoi": "Für die Impulse pro Liter brauchte man eine Stoppuhr und eine Rechnung.",
+          "changements": [
+            "„Start“ lässt das Wasser laufen, „Stopp“ hält es an.",
+            "Sie geben die gemessene Wassermenge ein: Alfred rechnet und stellt ein."
+          ],
+          "ou": "Vor dem Start testen › Durchflussmesser. Die Zentrale muss ebenfalls aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.283",
       "date": "2026-12-19",
       "cartes": [
