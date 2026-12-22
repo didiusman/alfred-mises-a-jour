@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.294",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le module de zone se met à jour par le Wi-Fi",
+          "pourquoi": "Un module posé au jardin ou dans un arbre ne se rebranche pas au PC à chaque version.",
+          "changements": [
+            "La page Mise à jour montre chaque module de zone, sa version et la dernière publiée.",
+            "Un bouton « Mettre à jour ce module » : il télécharge son programme, le vérifie et redémarre en une minute environ.",
+            "Il garde son Wi-Fi, sa clé et ses photos, et revient tout seul à l'ancienne version si la nouvelle ne démarre pas."
+          ],
+          "ou": "Réglages › Sécurité et entretien › Mise à jour, carte « Modules de zone » (le module d'avant la v2.2.294 se met à jour une dernière fois avec son câble)."
+        },
+        "en": {
+          "titre": "The zone module updates over Wi-Fi",
+          "pourquoi": "A module in the garden or in a tree cannot be plugged back into the PC for every version.",
+          "changements": [
+            "The Update page shows each zone module, its version and the latest published one.",
+            "An “Update this module” button: it downloads its program, checks it and restarts in about a minute.",
+            "It keeps its Wi-Fi, its key and its photos, and goes back to the old version by itself if the new one does not start."
+          ],
+          "ou": "Settings › Security and maintenance › Update, “Zone modules” card (a module older than v2.2.294 is updated one last time with its cable)."
+        },
+        "it": {
+          "titre": "Il modulo di zona si aggiorna tramite Wi-Fi",
+          "pourquoi": "Un modulo in giardino o su un albero non si ricollega al PC a ogni versione.",
+          "changements": [
+            "La pagina Aggiornamento mostra ogni modulo di zona, la sua versione e l'ultima pubblicata.",
+            "Un pulsante «Aggiorna questo modulo»: scarica il programma, lo verifica e si riavvia in circa un minuto.",
+            "Mantiene il Wi-Fi, la chiave e le foto, e torna da solo alla versione precedente se la nuova non si avvia."
+          ],
+          "ou": "Impostazioni › Sicurezza e manutenzione › Aggiornamento, scheda «Moduli di zona» (un modulo precedente alla v2.2.294 si aggiorna un'ultima volta con il suo cavo)."
+        },
+        "es": {
+          "titre": "El módulo de zona se actualiza por Wi-Fi",
+          "pourquoi": "Un módulo en el jardín o en un árbol no se vuelve a conectar al PC en cada versión.",
+          "changements": [
+            "La página Actualización muestra cada módulo de zona, su versión y la última publicada.",
+            "Un botón «Actualizar este módulo»: descarga su programa, lo comprueba y se reinicia en un minuto aproximadamente.",
+            "Conserva su Wi-Fi, su clave y sus fotos, y vuelve solo a la versión anterior si la nueva no arranca."
+          ],
+          "ou": "Ajustes › Seguridad y mantenimiento › Actualización, tarjeta «Módulos de zona» (un módulo anterior a la v2.2.294 se actualiza una última vez con su cable)."
+        },
+        "de": {
+          "titre": "Das Zonenmodul aktualisiert sich über WLAN",
+          "pourquoi": "Ein Modul im Garten oder in einem Baum wird nicht bei jeder Version wieder an den PC angeschlossen.",
+          "changements": [
+            "Die Update-Seite zeigt jedes Zonenmodul, seine Version und die neueste veröffentlichte.",
+            "Eine Schaltfläche „Dieses Modul aktualisieren“: es lädt sein Programm herunter, prüft es und startet in etwa einer Minute neu.",
+            "Es behält sein WLAN, seinen Schlüssel und seine Fotos und kehrt von selbst zur alten Version zurück, wenn die neue nicht startet."
+          ],
+          "ou": "Einstellungen › Sicherheit und Wartung › Update, Karte „Zonenmodule“ (ein Modul älter als v2.2.294 wird ein letztes Mal mit seinem Kabel aktualisiert)."
+        }
+      }
+    },
+    {
       "version": "2.2.293",
       "date": "2026-12-22",
       "cartes": [
