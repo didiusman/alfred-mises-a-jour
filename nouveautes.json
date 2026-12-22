@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.290",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La pousse de chaque zone dans le bilan du matin",
+          "pourquoi": "Vous vouliez savoir chaque matin, sans ouvrir le site, si vos plantes ont poussé.",
+          "changements": [
+            "Le bilan du matin dit, pour chaque zone qu'une caméra suit : « a poussé » ou « n'a pas poussé ».",
+            "Il nomme les plantes qui ont poussé, et de combien quand la mesure du cadre est réglée.",
+            "Il part comme le reste du bilan : SMS, WhatsApp, Telegram ou mail."
+          ],
+          "ou": "Réglages › Me prévenir › Alertes › Bilan du matin › « La pousse des plantes (caméras) »."
+        },
+        "en": {
+          "titre": "Each zone's growth in the morning report",
+          "pourquoi": "You wanted to know every morning, without opening the site, whether your plants have grown.",
+          "changements": [
+            "The morning report says, for each zone a camera follows: “has grown” or “has not grown”.",
+            "It names the plants that grew, and by how much when the frame's measurement is set.",
+            "It goes like the rest of the report: SMS, WhatsApp, Telegram or e-mail."
+          ],
+          "ou": "Settings › Notify me › Alerts › Morning report › “Plant growth (cameras)”."
+        },
+        "it": {
+          "titre": "La crescita di ogni zona nel resoconto del mattino",
+          "pourquoi": "Volevate sapere ogni mattina, senza aprire il sito, se le piante sono cresciute.",
+          "changements": [
+            "Il resoconto del mattino dice, per ogni zona seguita da una telecamera: «è cresciuta» o «non è cresciuta».",
+            "Nomina le piante cresciute, e di quanto quando la misura del riquadro è regolata.",
+            "Parte come il resto del resoconto: SMS, WhatsApp, Telegram o mail."
+          ],
+          "ou": "Impostazioni › Avvisarmi › Avvisi › Resoconto del mattino › «Crescita delle piante (telecamere)»."
+        },
+        "es": {
+          "titre": "El crecimiento de cada zona en el resumen de la mañana",
+          "pourquoi": "Quería saber cada mañana, sin abrir el sitio, si sus plantas han crecido.",
+          "changements": [
+            "El resumen de la mañana dice, para cada zona que sigue una cámara: «ha crecido» o «no ha crecido».",
+            "Nombra las plantas que han crecido, y cuánto cuando la medida del recuadro está ajustada.",
+            "Sale como el resto del resumen: SMS, WhatsApp, Telegram o correo."
+          ],
+          "ou": "Ajustes › Avisarme › Alertas › Resumen de la mañana › «Crecimiento de las plantas (cámaras)»."
+        },
+        "de": {
+          "titre": "Das Wachstum jeder Zone im Morgenbericht",
+          "pourquoi": "Sie wollten jeden Morgen wissen, ohne die Seite zu öffnen, ob Ihre Pflanzen gewachsen sind.",
+          "changements": [
+            "Der Morgenbericht sagt für jede Zone, der eine Kamera folgt: „gewachsen“ oder „nicht gewachsen“.",
+            "Er nennt die gewachsenen Pflanzen, und um wie viel, wenn das Maß des Rahmens eingestellt ist.",
+            "Er geht wie der Rest des Berichts: SMS, WhatsApp, Telegram oder E-Mail."
+          ],
+          "ou": "Einstellungen › Mich benachrichtigen › Alarme › Morgenbericht › „Wachstum der Pflanzen (Kameras)“."
+        }
+      }
+    },
+    {
       "version": "2.2.289",
       "date": "2026-12-22",
       "cartes": [
