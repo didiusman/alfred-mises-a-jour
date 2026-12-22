@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.297",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'accueil de l'Interface 3 comme la maquette",
+          "pourquoi": "Pour voir d'un coup d'œil le temps, la terre de vos zones et l'eau, en grand et sans chercher.",
+          "changements": [
+            "La météo en grand sur un paysage, avec la pluie qui vient et les 5 jours.",
+            "Les zones, leur humidité et le trait du seuil ; la température et sa courbe ; l'air, la cuve et l'eau de la semaine.",
+            "Les autres modules en pastilles dessous ; le bouton des capteurs en erreur en haut.",
+            "Au passage de la souris sur un bouton, une bulle explique ce qu'il fait."
+          ],
+          "ou": "Réglages › « Interface 3 : le nouveau design de François »."
+        },
+        "en": {
+          "titre": "The Interface 3 home page like the mock-up",
+          "pourquoi": "To see the weather, your zones' soil and the water at a glance, large and without searching.",
+          "changements": [
+            "The weather large on a landscape, with the coming rain and 5 days.",
+            "The zones, their moisture and the threshold mark; the temperature and its curve; the air, the tank and the week's water.",
+            "The other modules as chips below; the sensors-in-error button at the top.",
+            "When the mouse goes over a button, a bubble explains what it does."
+          ],
+          "ou": "Settings › “Interface 3: François's new design”."
+        },
+        "it": {
+          "titre": "La home dell'Interfaccia 3 come il modello",
+          "pourquoi": "Per vedere a colpo d'occhio il tempo, la terra delle zone e l'acqua, in grande e senza cercare.",
+          "changements": [
+            "Il meteo in grande su un paesaggio, con la pioggia in arrivo e i 5 giorni.",
+            "Le zone, la loro umidità e il segno della soglia; la temperatura e la sua curva; l'aria, la cisterna e l'acqua della settimana.",
+            "Gli altri moduli come pastiglie sotto; il pulsante dei sensori in errore in alto.",
+            "Passando il mouse su un pulsante, una nuvoletta spiega cosa fa."
+          ],
+          "ou": "Impostazioni › «Interfaccia 3: il nuovo design di François»."
+        },
+        "es": {
+          "titre": "El inicio de la Interfaz 3 como la maqueta",
+          "pourquoi": "Para ver de un vistazo el tiempo, la tierra de sus zonas y el agua, en grande y sin buscar.",
+          "changements": [
+            "El tiempo en grande sobre un paisaje, con la lluvia que viene y los 5 días.",
+            "Las zonas, su humedad y la marca del umbral; la temperatura y su curva; el aire, el depósito y el agua de la semana.",
+            "Los demás módulos en pastillas debajo; el botón de sensores con error arriba.",
+            "Al pasar el ratón por un botón, una burbuja explica lo que hace."
+          ],
+          "ou": "Ajustes › «Interfaz 3: el nuevo diseño de François»."
+        },
+        "de": {
+          "titre": "Die Startseite von Oberfläche 3 wie der Entwurf",
+          "pourquoi": "Damit Sie Wetter, Boden Ihrer Zonen und Wasser auf einen Blick sehen, groß und ohne Suchen.",
+          "changements": [
+            "Das Wetter groß auf einer Landschaft, mit dem kommenden Regen und 5 Tagen.",
+            "Die Zonen, ihre Feuchte und die Schwellenmarke; die Temperatur und ihre Kurve; die Luft, der Tank und das Wasser der Woche.",
+            "Die übrigen Module als Plaketten darunter; die Schaltfläche der Sensoren mit Fehler oben.",
+            "Fährt die Maus über eine Schaltfläche, erklärt eine Sprechblase, was sie tut."
+          ],
+          "ou": "Einstellungen › „Oberfläche 3: das neue Design von François“."
+        }
+      }
+    },
+    {
       "version": "2.2.296",
       "date": "2026-12-22",
       "cartes": [
