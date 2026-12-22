@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.287",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Des vidéos aussi longues que vous voulez, avec le son",
+          "pourquoi": "Les vidéos duraient toujours dix secondes, sans le son, et seules les dix dernières restaient.",
+          "changements": [
+            "Vous choisissez la durée : de 1 seconde à 99 heures, et vous pouvez l'arrêter avant.",
+            "La XIAO Sense filme avec le son, qu'on entend dans la page.",
+            "Les vidéos restent tant que la carte a de la place."
+          ],
+          "ou": "Zones › la zone › Vidéos, sous la photo du module. Le module de zone doit être mis à jour aussi."
+        },
+        "en": {
+          "titre": "Videos as long as you like, with sound",
+          "pourquoi": "Videos always lasted ten seconds, without sound, and only the last ten were kept.",
+          "changements": [
+            "You choose the duration: from 1 second to 99 hours, and you can stop it earlier.",
+            "The XIAO Sense films with sound, which you hear in the page.",
+            "Videos stay as long as the card has room."
+          ],
+          "ou": "Zones › the zone › Videos, under the module's photo. The zone module must be updated too."
+        },
+        "it": {
+          "titre": "Video lunghi quanto volete, con l'audio",
+          "pourquoi": "I video duravano sempre dieci secondi, senza audio, e restavano solo gli ultimi dieci.",
+          "changements": [
+            "Scegliete la durata: da 1 secondo a 99 ore, e potete fermarlo prima.",
+            "La XIAO Sense filma con l'audio, che si sente nella pagina.",
+            "I video restano finché la scheda ha spazio."
+          ],
+          "ou": "Zone › la zona › Video, sotto la foto del modulo. Anche il modulo di zona va aggiornato."
+        },
+        "es": {
+          "titre": "Vídeos tan largos como quiera, con sonido",
+          "pourquoi": "Los vídeos duraban siempre diez segundos, sin sonido, y solo quedaban los diez últimos.",
+          "changements": [
+            "Usted elige la duración: de 1 segundo a 99 horas, y puede pararlo antes.",
+            "La XIAO Sense graba con sonido, que se oye en la página.",
+            "Los vídeos se quedan mientras la tarjeta tenga espacio."
+          ],
+          "ou": "Zonas › la zona › Vídeos, debajo de la foto del módulo. El módulo de zona también debe actualizarse."
+        },
+        "de": {
+          "titre": "Videos so lang Sie wollen, mit Ton",
+          "pourquoi": "Videos dauerten immer zehn Sekunden, ohne Ton, und nur die letzten zehn blieben.",
+          "changements": [
+            "Sie wählen die Dauer: 1 Sekunde bis 99 Stunden, und Sie können es vorher anhalten.",
+            "Die XIAO Sense filmt mit Ton, den man in der Seite hört.",
+            "Die Videos bleiben, solange die Karte Platz hat."
+          ],
+          "ou": "Zonen › die Zone › Videos, unter dem Foto des Moduls. Das Zonenmodul muss auch aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.286",
       "date": "2026-12-22",
       "cartes": [
