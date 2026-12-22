@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.296",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le module de zone se met à jour sans mot de passe, si vous le voulez",
+          "pourquoi": "Pour qu'un programme du PC tienne aussi le module de zone à jour, sans vous demander d'appuyer.",
+          "changements": [
+            "La case « Installer les mises à jour sans mot de passe » couvre aussi les modules de zone.",
+            "Seulement la dernière version publiée et signée pour le module : aucun réglage, aucune commande.",
+            "Case décochée, la mise à jour du module demande toujours le mot de passe."
+          ],
+          "ou": "Réglages › Sécurité et entretien › « Installer les mises à jour sans mot de passe »."
+        },
+        "en": {
+          "titre": "The zone module updates without a password, if you want",
+          "pourquoi": "So that a PC program also keeps the zone module up to date, without asking you to press.",
+          "changements": [
+            "The “Install updates without a password” box also covers zone modules.",
+            "Only the latest version published and signed for the module: no settings, no commands.",
+            "With the box unticked, the module update still asks for the password."
+          ],
+          "ou": "Settings › Security and maintenance › “Install updates without a password”."
+        },
+        "it": {
+          "titre": "Il modulo di zona si aggiorna senza password, se lo volete",
+          "pourquoi": "Perché un programma del PC tenga aggiornato anche il modulo di zona, senza chiedervi di premere.",
+          "changements": [
+            "La casella «Installare gli aggiornamenti senza password» vale anche per i moduli di zona.",
+            "Solo l'ultima versione pubblicata e firmata per il modulo: nessuna impostazione, nessun comando.",
+            "Con la casella senza spunta, l'aggiornamento del modulo chiede sempre la password."
+          ],
+          "ou": "Impostazioni › Sicurezza e manutenzione › «Installare gli aggiornamenti senza password»."
+        },
+        "es": {
+          "titre": "El módulo de zona se actualiza sin contraseña, si lo desea",
+          "pourquoi": "Para que un programa del PC mantenga también actualizado el módulo de zona, sin pedirle que pulse.",
+          "changements": [
+            "La casilla «Instalar las actualizaciones sin contraseña» cubre también los módulos de zona.",
+            "Solo la última versión publicada y firmada para el módulo: ningún ajuste, ninguna orden.",
+            "Con la casilla sin marcar, la actualización del módulo sigue pidiendo la contraseña."
+          ],
+          "ou": "Ajustes › Seguridad y mantenimiento › «Instalar las actualizaciones sin contraseña»."
+        },
+        "de": {
+          "titre": "Das Zonenmodul aktualisiert sich ohne Passwort, wenn Sie möchten",
+          "pourquoi": "Damit ein PC-Programm auch das Zonenmodul aktuell hält, ohne dass Sie drücken müssen.",
+          "changements": [
+            "Das Kästchen „Updates ohne Passwort installieren“ gilt auch für die Zonenmodule.",
+            "Nur die neueste für das Modul veröffentlichte und signierte Version: keine Einstellung, kein Befehl.",
+            "Ohne Haken verlangt das Update des Moduls weiterhin das Passwort."
+          ],
+          "ou": "Einstellungen › Sicherheit und Wartung › „Updates ohne Passwort installieren“."
+        }
+      }
+    },
+    {
       "version": "2.2.295",
       "date": "2026-12-22",
       "cartes": [
