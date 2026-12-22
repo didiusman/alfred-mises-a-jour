@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.285",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une sonde de terre pour plusieurs zones",
+          "pourquoi": "C'est la même terre pour tout le jardin, mais une sonde ne pouvait servir qu'une seule zone.",
+          "changements": [
+            "La même sonde peut servir la terre et plusieurs zones.",
+            "La donner à une zone ne l'enlève plus des autres, et la température de la terre reste sur l'accueil."
+          ],
+          "ou": "Zones › la zone › Sonde de température. La centrale doit être mise à jour aussi."
+        },
+        "en": {
+          "titre": "One soil probe for several zones",
+          "pourquoi": "The soil is the same for the whole garden, but a probe could only serve one zone.",
+          "changements": [
+            "The same probe can serve the soil and several zones.",
+            "Giving it to a zone no longer takes it from the others, and the soil temperature stays on the home page."
+          ],
+          "ou": "Zones › the zone › Temperature probe. The control unit must be updated too."
+        },
+        "it": {
+          "titre": "Una sonda del terreno per più zone",
+          "pourquoi": "Il terreno è lo stesso per tutto il giardino, ma una sonda poteva servire una sola zona.",
+          "changements": [
+            "La stessa sonda può servire il terreno e più zone.",
+            "Darla a una zona non la toglie più alle altre, e la temperatura del terreno resta nella pagina iniziale."
+          ],
+          "ou": "Zone › la zona › Sonda di temperatura. Anche la centralina va aggiornata."
+        },
+        "es": {
+          "titre": "Una sonda de tierra para varias zonas",
+          "pourquoi": "La tierra es la misma en todo el jardín, pero una sonda solo podía servir a una zona.",
+          "changements": [
+            "La misma sonda puede servir a la tierra y a varias zonas.",
+            "Darla a una zona ya no la quita de las demás, y la temperatura de la tierra se queda en el inicio."
+          ],
+          "ou": "Zonas › la zona › Sonda de temperatura. La central también debe actualizarse."
+        },
+        "de": {
+          "titre": "Ein Bodenfühler für mehrere Zonen",
+          "pourquoi": "Der Boden ist im ganzen Garten derselbe, aber ein Fühler konnte nur einer Zone dienen.",
+          "changements": [
+            "Derselbe Fühler kann dem Boden und mehreren Zonen dienen.",
+            "Wenn Sie ihn einer Zone geben, verlieren ihn die anderen nicht mehr, und die Bodentemperatur bleibt auf der Startseite."
+          ],
+          "ou": "Zonen › die Zone › Temperaturfühler. Die Zentrale muss ebenfalls aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.284",
       "date": "2026-12-20",
       "cartes": [
