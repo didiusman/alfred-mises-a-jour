@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.289",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'interface 3 : le nouveau design de François, en test",
+          "pourquoi": "François a dessiné une interface plus simple : 7 informations au plus par écran, un seul menu, des modules qu'on choisit.",
+          "changements": [
+            "Un tableau de bord : le bouton des capteurs en erreur et vos 6 modules, avec un + pour en ajouter.",
+            "Un seul menu, avec sa recherche, le bouton des applications et l'aide de chaque page.",
+            "L'Intégration : vous cochez les modules que vous utilisez, ils apparaissent partout. Le site habituel ne change pas."
+          ],
+          "ou": "Réglages › « Interface 3 : le nouveau design de François », ou l'adresse /interface3 d'Alfred."
+        },
+        "en": {
+          "titre": "Interface 3: François's new design, on trial",
+          "pourquoi": "François drew a simpler interface: 7 pieces of information at most per screen, one menu, modules you choose.",
+          "changements": [
+            "A dashboard: the button of the sensors in error and your 6 modules, with a + to add one.",
+            "One menu, with its search, the apps button and the help of each page.",
+            "Integration: you tick the modules you use, they appear everywhere. The usual site does not change."
+          ],
+          "ou": "Settings › “Interface 3: François's new design”, or Alfred's /interface3 address."
+        },
+        "it": {
+          "titre": "L'interfaccia 3: il nuovo design di François, in prova",
+          "pourquoi": "François ha disegnato un'interfaccia più semplice: 7 informazioni al massimo per schermo, un solo menu, moduli che si scelgono.",
+          "changements": [
+            "Un cruscotto: il pulsante dei sensori in errore e i vostri 6 moduli, con un + per aggiungerne.",
+            "Un solo menu, con la sua ricerca, il pulsante delle applicazioni e l'aiuto di ogni pagina.",
+            "L'Integrazione: spuntate i moduli che usate, compaiono ovunque. Il sito abituale non cambia."
+          ],
+          "ou": "Impostazioni › «Interfaccia 3: il nuovo design di François», o l'indirizzo /interface3 di Alfred."
+        },
+        "es": {
+          "titre": "La interfaz 3: el nuevo diseño de François, en prueba",
+          "pourquoi": "François dibujó una interfaz más sencilla: 7 informaciones como máximo por pantalla, un solo menú, módulos que se eligen.",
+          "changements": [
+            "Un panel: el botón de los sensores con error y sus 6 módulos, con un + para añadir uno.",
+            "Un solo menú, con su búsqueda, el botón de aplicaciones y la ayuda de cada página.",
+            "La Integración: marca los módulos que usa, aparecen en todas partes. El sitio de siempre no cambia."
+          ],
+          "ou": "Ajustes › «Interfaz 3: el nuevo diseño de François», o la dirección /interface3 de Alfred."
+        },
+        "de": {
+          "titre": "Oberfläche 3: das neue Design von François, im Test",
+          "pourquoi": "François hat eine einfachere Oberfläche gezeichnet: höchstens 7 Angaben pro Bildschirm, ein Menü, Module nach Wahl.",
+          "changements": [
+            "Eine Übersicht: die Taste der Sensoren mit Fehler und Ihre 6 Module, mit einem + zum Hinzufügen.",
+            "Ein Menü, mit seiner Suche, der Taste der Anwendungen und der Hilfe jeder Seite.",
+            "Die Integration: Sie kreuzen die Module an, die Sie nutzen, sie erscheinen überall. Die gewohnte Seite ändert sich nicht."
+          ],
+          "ou": "Einstellungen › „Oberfläche 3: das neue Design von François“, oder die Adresse /interface3 von Alfred."
+        }
+      }
+    },
+    {
       "version": "2.2.288",
       "date": "2026-12-22",
       "cartes": [
