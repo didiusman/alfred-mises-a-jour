@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.293",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La couleur du feuillage de chaque plante",
+          "pourquoi": "Une laitue rouge ou un thuya doré ne sont pas verts : la caméra ne les voyait pas, ou les croyait malades.",
+          "changements": [
+            "Dans la fiche de chaque plante de la caméra, « Couleur de son feuillage » : verte, rouge ou pourpre, jaune ou dorée, bleutée ou grise.",
+            "Le module reconnaît alors la plante, et ne prend pas sa couleur pour une maladie.",
+            "Il remesure les photos des jours passés avec cette couleur."
+          ],
+          "ou": "Zones › une zone › Module de zone › la fiche de la plante, sous la photo (il faut le module de zone 2.2.293)."
+        },
+        "en": {
+          "titre": "The colour of each plant's leaves",
+          "pourquoi": "A red lettuce or a golden thuja is not green: the camera did not see it, or thought it was sick.",
+          "changements": [
+            "In each camera plant's card, “Colour of its leaves”: green, red or purple, yellow or golden, bluish or grey.",
+            "The module then recognises the plant, and does not take its colour for a disease.",
+            "It measures the past days' photos again with that colour."
+          ],
+          "ou": "Zones › a zone › Zone module › the plant's card, under the photo (needs zone module 2.2.293)."
+        },
+        "it": {
+          "titre": "Il colore del fogliame di ogni pianta",
+          "pourquoi": "Una lattuga rossa o una tuia dorata non sono verdi: la telecamera non le vedeva, o le credeva malate.",
+          "changements": [
+            "Nella scheda di ogni pianta della telecamera, «Colore del fogliame»: verde, rosso o viola, giallo o dorato, bluastro o grigio.",
+            "Il modulo allora riconosce la pianta, e non prende il suo colore per una malattia.",
+            "Rimisura le foto dei giorni passati con questo colore."
+          ],
+          "ou": "Zone › una zona › Modulo di zona › la scheda della pianta, sotto la foto (serve il modulo di zona 2.2.293)."
+        },
+        "es": {
+          "titre": "El color de las hojas de cada planta",
+          "pourquoi": "Una lechuga roja o una tuya dorada no son verdes: la cámara no las veía, o las creía enfermas.",
+          "changements": [
+            "En la ficha de cada planta de la cámara, «Color de sus hojas»: verde, rojo o morado, amarillo o dorado, azulado o gris.",
+            "El módulo reconoce entonces la planta, y no toma su color por una enfermedad.",
+            "Vuelve a medir las fotos de los días pasados con ese color."
+          ],
+          "ou": "Zonas › una zona › Módulo de zona › la ficha de la planta, bajo la foto (hace falta el módulo de zona 2.2.293)."
+        },
+        "de": {
+          "titre": "Die Farbe der Blätter jeder Pflanze",
+          "pourquoi": "Ein roter Salat oder eine goldene Thuja ist nicht grün: die Kamera sah sie nicht oder hielt sie für krank.",
+          "changements": [
+            "In der Karte jeder Pflanze der Kamera, „Farbe der Blätter“: grün, rot oder violett, gelb oder golden, bläulich oder grau.",
+            "Das Modul erkennt die Pflanze dann und hält ihre Farbe nicht für eine Krankheit.",
+            "Es misst die Fotos der vergangenen Tage mit dieser Farbe neu."
+          ],
+          "ou": "Zonen › eine Zone › Zonenmodul › die Karte der Pflanze, unter dem Foto (Zonenmodul 2.2.293 nötig)."
+        }
+      }
+    },
+    {
       "version": "2.2.292",
       "date": "2026-12-22",
       "cartes": [
