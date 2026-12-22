@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.286",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Toutes vos photos restent",
+          "pourquoi": "Chaque photo prise remplaçait la précédente : on ne gardait que la dernière et celle du jour.",
+          "changements": [
+            "Chaque photo prise avec « Prendre une photo » reste sur la carte du module, sans limite.",
+            "On les regarde, on les garde sur le téléphone ou on les efface."
+          ],
+          "ou": "Zones › la zone › Mes photos, sous la photo du module. Le module de zone doit être mis à jour aussi."
+        },
+        "en": {
+          "titre": "All your photos are kept",
+          "pourquoi": "Each photo taken replaced the previous one: only the last one and the photo of the day were kept.",
+          "changements": [
+            "Every photo taken with “Take a photo” stays on the module's card, with no limit.",
+            "You view them, save them on the phone or delete them."
+          ],
+          "ou": "Zones › the zone › My photos, under the module's photo. The zone module must be updated too."
+        },
+        "it": {
+          "titre": "Tutte le vostre foto restano",
+          "pourquoi": "Ogni foto scattata sostituiva la precedente: restavano solo l'ultima e quella del giorno.",
+          "changements": [
+            "Ogni foto scattata con «Scatta una foto» resta sulla scheda del modulo, senza limite.",
+            "Si guardano, si salvano sul telefono o si cancellano."
+          ],
+          "ou": "Zone › la zona › Le mie foto, sotto la foto del modulo. Anche il modulo di zona va aggiornato."
+        },
+        "es": {
+          "titre": "Todas sus fotos se quedan",
+          "pourquoi": "Cada foto tomada sustituía a la anterior: solo se guardaban la última y la del día.",
+          "changements": [
+            "Cada foto tomada con «Hacer una foto» se queda en la tarjeta del módulo, sin límite.",
+            "Se ven, se guardan en el teléfono o se borran."
+          ],
+          "ou": "Zonas › la zona › Mis fotos, debajo de la foto del módulo. El módulo de zona también debe actualizarse."
+        },
+        "de": {
+          "titre": "Alle Ihre Fotos bleiben",
+          "pourquoi": "Jedes Foto ersetzte das vorherige: Nur das letzte und das Foto des Tages blieben.",
+          "changements": [
+            "Jedes mit „Foto aufnehmen“ gemachte Foto bleibt ohne Grenze auf der Karte des Moduls.",
+            "Man sieht sie an, speichert sie auf dem Telefon oder löscht sie."
+          ],
+          "ou": "Zonen › die Zone › Meine Fotos, unter dem Foto des Moduls. Das Zonenmodul muss auch aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.285",
       "date": "2026-12-22",
       "cartes": [
