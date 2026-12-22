@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.288",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une ligne de pousse dans chaque cadre",
+          "pourquoi": "Vous vouliez voir, plante par plante, si elle pousse et de combien.",
+          "changements": [
+            "Vous placez une ligne au haut de la plante, dans son cadre.",
+            "Chaque jour, la ligne monte avec la plante sur la photo du jour ; celles des jours d'avant restent en pointillés.",
+            "Alfred mesure la pousse depuis votre ligne, et dit si elle a poussé depuis la veille."
+          ],
+          "ou": "Zones › la zone › Module de zone › les plantes dans l'image › « Placer la ligne de pousse ». Le module de zone doit être mis à jour aussi."
+        },
+        "en": {
+          "titre": "A growth line in each frame",
+          "pourquoi": "You wanted to see, plant by plant, whether it grows and by how much.",
+          "changements": [
+            "You place a line at the top of the plant, in its frame.",
+            "Every day, the line rises with the plant on the photo of the day; those of the days before stay as dotted lines.",
+            "Alfred measures the growth since your line, and tells whether it has grown since the day before."
+          ],
+          "ou": "Zones › the zone › Zone module › the plants in the picture › “Place the growth line”. The zone module must be updated too."
+        },
+        "it": {
+          "titre": "Una linea di crescita in ogni riquadro",
+          "pourquoi": "Volevate vedere, pianta per pianta, se cresce e di quanto.",
+          "changements": [
+            "Mettete una linea in cima alla pianta, nel suo riquadro.",
+            "Ogni giorno la linea sale con la pianta nella foto del giorno; quelle dei giorni prima restano tratteggiate.",
+            "Alfred misura la crescita dalla vostra linea, e dice se è cresciuta dal giorno prima."
+          ],
+          "ou": "Zone › la zona › Modulo di zona › le piante nell'immagine › «Mettere la linea di crescita». Anche il modulo di zona va aggiornato."
+        },
+        "es": {
+          "titre": "Una línea de crecimiento en cada recuadro",
+          "pourquoi": "Quería ver, planta por planta, si crece y cuánto.",
+          "changements": [
+            "Usted pone una línea en lo alto de la planta, en su recuadro.",
+            "Cada día, la línea sube con la planta en la foto del día; las de los días anteriores quedan de puntos.",
+            "Alfred mide el crecimiento desde su línea, y dice si ha crecido desde el día anterior."
+          ],
+          "ou": "Zonas › la zona › Módulo de zona › las plantas en la imagen › «Poner la línea de crecimiento». El módulo de zona también debe actualizarse."
+        },
+        "de": {
+          "titre": "Eine Wachstumslinie in jedem Rahmen",
+          "pourquoi": "Sie wollten Pflanze für Pflanze sehen, ob sie wächst und wie viel.",
+          "changements": [
+            "Sie setzen eine Linie an die Spitze der Pflanze, in ihrem Rahmen.",
+            "Jeden Tag steigt die Linie mit der Pflanze auf dem Tagesfoto; die der Tage davor bleiben gepunktet.",
+            "Alfred misst das Wachstum seit Ihrer Linie und sagt, ob sie seit dem Vortag gewachsen ist."
+          ],
+          "ou": "Zonen › die Zone › Zonenmodul › die Pflanzen im Bild › „Wachstumslinie setzen“. Das Zonenmodul muss auch aktualisiert werden."
+        }
+      }
+    },
+    {
       "version": "2.2.287",
       "date": "2026-12-22",
       "cartes": [
