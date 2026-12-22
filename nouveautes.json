@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.292",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les plantes d'une zone sur la caméra d'une autre",
+          "pourquoi": "Une caméra filme souvent plusieurs zones : il fallait ouvrir sa page pour voir les plantes des autres.",
+          "changements": [
+            "La page d'une zone montre ses plantes suivies par la caméra d'une autre zone.",
+            "Chacune est découpée dans la dernière photo, avec son verdict : ça pousse, elle jaunit.",
+            "Un lien mène à la caméra."
+          ],
+          "ou": "Zones › une zone › « Sur la caméra de « … » » (le cadre de la plante dit quelle zone l'arrose)."
+        },
+        "en": {
+          "titre": "A zone's plants on another zone's camera",
+          "pourquoi": "One camera often films several zones: you had to open its page to see the other zones' plants.",
+          "changements": [
+            "A zone's page shows its plants followed by another zone's camera.",
+            "Each one is cut out of the latest photo, with its verdict: growing, turning yellow.",
+            "A link leads to the camera."
+          ],
+          "ou": "Zones › a zone › “On the camera of “…”” (the plant's frame says which zone waters it)."
+        },
+        "it": {
+          "titre": "Le piante di una zona sulla telecamera di un'altra",
+          "pourquoi": "Una telecamera riprende spesso più zone: bisognava aprire la sua pagina per vedere le piante delle altre.",
+          "changements": [
+            "La pagina di una zona mostra le sue piante seguite dalla telecamera di un'altra zona.",
+            "Ognuna è ritagliata dall'ultima foto, con il suo giudizio: cresce, ingiallisce.",
+            "Un link porta alla telecamera."
+          ],
+          "ou": "Zone › una zona › «Sulla telecamera di «…»» (il riquadro della pianta indica la zona che la irriga)."
+        },
+        "es": {
+          "titre": "Las plantas de una zona en la cámara de otra",
+          "pourquoi": "Una cámara graba a menudo varias zonas: había que abrir su página para ver las plantas de las otras.",
+          "changements": [
+            "La página de una zona muestra sus plantas seguidas por la cámara de otra zona.",
+            "Cada una está recortada de la última foto, con su veredicto: crece, amarillea.",
+            "Un enlace lleva a la cámara."
+          ],
+          "ou": "Zonas › una zona › «En la cámara de «…»» (el recuadro de la planta dice qué zona la riega)."
+        },
+        "de": {
+          "titre": "Die Pflanzen einer Zone auf der Kamera einer anderen",
+          "pourquoi": "Eine Kamera filmt oft mehrere Zonen: Sie mussten ihre Seite öffnen, um die Pflanzen der anderen zu sehen.",
+          "changements": [
+            "Die Seite einer Zone zeigt ihre Pflanzen, die die Kamera einer anderen Zone verfolgt.",
+            "Jede ist aus dem letzten Foto ausgeschnitten, mit ihrer Bewertung: wächst, wird gelb.",
+            "Ein Link führt zur Kamera."
+          ],
+          "ou": "Zonen › eine Zone › „Auf der Kamera von „…““ (der Rahmen der Pflanze nennt die Zone, die sie bewässert)."
+        }
+      }
+    },
+    {
       "version": "2.2.291",
       "date": "2026-12-22",
       "cartes": [
