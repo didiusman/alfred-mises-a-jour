@@ -1,6 +1,125 @@
 {
   "versions": [
     {
+      "version": "2.2.299",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'Interface 3 devient un site complet",
+          "pourquoi": "Pour avoir tout Alfred dans la nouvelle présentation, plus simple, avec le chapeau d'Alfred et l'aide partout.",
+          "changements": [
+            "Toutes les pages s'ouvrent dans l'Interface 3, avec son menu, son aide et ses réglages.",
+            "Les modules que vous cochez sont gardés dans Alfred : les mêmes sur tous vos téléphones.",
+            "Une page Réglages commune : vos modules à gauche, leurs réglages à droite.",
+            "Une case pour qu'Alfred s'ouvre directement sur l'Interface 3."
+          ],
+          "ou": "Réglages › « Interface 3 », puis l'engrenage en haut à droite."
+        },
+        "en": {
+          "titre": "Interface 3 becomes a complete site",
+          "pourquoi": "To have all of Alfred in the new, simpler layout, with Alfred's hat and help everywhere.",
+          "changements": [
+            "Every page opens in Interface 3, with its menu, its help and its settings.",
+            "The modules you tick are kept in Alfred: the same on all your phones.",
+            "One Settings page: your modules on the left, their settings on the right.",
+            "A box so that Alfred opens straight on Interface 3."
+          ],
+          "ou": "Settings › “Interface 3”, then the gear at the top right."
+        },
+        "it": {
+          "titre": "L'Interfaccia 3 diventa un sito completo",
+          "pourquoi": "Per avere tutto Alfred nella nuova presentazione, più semplice, con il cappello di Alfred e l'aiuto ovunque.",
+          "changements": [
+            "Tutte le pagine si aprono nell'Interfaccia 3, con il suo menu, il suo aiuto e le sue impostazioni.",
+            "I moduli che spuntate restano in Alfred: gli stessi su tutti i vostri telefoni.",
+            "Una pagina Impostazioni comune: i vostri moduli a sinistra, le loro impostazioni a destra.",
+            "Una casella perché Alfred si apra direttamente sull'Interfaccia 3."
+          ],
+          "ou": "Impostazioni › «Interfaccia 3», poi l'ingranaggio in alto a destra."
+        },
+        "es": {
+          "titre": "La Interfaz 3 se convierte en un sitio completo",
+          "pourquoi": "Para tener todo Alfred en la nueva presentación, más sencilla, con el sombrero de Alfred y la ayuda en todas partes.",
+          "changements": [
+            "Todas las páginas se abren en la Interfaz 3, con su menú, su ayuda y sus ajustes.",
+            "Los módulos que marca se guardan en Alfred: los mismos en todos sus teléfonos.",
+            "Una página de Ajustes común: sus módulos a la izquierda, sus ajustes a la derecha.",
+            "Una casilla para que Alfred se abra directamente en la Interfaz 3."
+          ],
+          "ou": "Ajustes › «Interfaz 3», y luego el engranaje arriba a la derecha."
+        },
+        "de": {
+          "titre": "Oberfläche 3 wird eine vollständige Seite",
+          "pourquoi": "Damit Sie ganz Alfred in der neuen, einfacheren Darstellung haben, mit dem Hut von Alfred und überall Hilfe.",
+          "changements": [
+            "Alle Seiten öffnen sich in Oberfläche 3, mit ihrem Menü, ihrer Hilfe und ihren Einstellungen.",
+            "Die Module, die Sie ankreuzen, bleiben in Alfred gespeichert: dieselben auf allen Ihren Telefonen.",
+            "Eine gemeinsame Einstellungsseite: Ihre Module links, ihre Einstellungen rechts.",
+            "Ein Kästchen, damit Alfred sich direkt mit Oberfläche 3 öffnet."
+          ],
+          "ou": "Einstellungen › „Oberfläche 3“, dann das Zahnrad oben rechts."
+        }
+      }
+    },
+    {
+      "version": "2.2.298",
+      "date": "2026-12-22",
+      "cartes": [
+        "central",
+        "centrale"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le programme écrit plus clairement",
+          "pourquoi": "Les contrôles automatiques qui relisent le programme à chaque changement voyaient quatre fausses alertes, qu'il fallait faire taire une par une.",
+          "changements": [
+            "Quatre passages du programme d'Alfred et de la centrale sont écrits plus clairement, sans rien changer à ce qu'ils font.",
+            "Les contrôles automatiques n'y voient plus rien à redire."
+          ],
+          "ou": "Rien à voir ni à régler : Alfred et la centrale marchent comme avant."
+        },
+        "en": {
+          "titre": "The program written more clearly",
+          "pourquoi": "The automatic checks that read the program at every change saw four false alarms, which had to be silenced one by one.",
+          "changements": [
+            "Four parts of the Alfred and control unit programs are written more clearly, without changing what they do.",
+            "The automatic checks no longer find anything to report there."
+          ],
+          "ou": "Nothing to see or set: Alfred and the control unit work as before."
+        },
+        "it": {
+          "titre": "Il programma scritto in modo più chiaro",
+          "pourquoi": "I controlli automatici che rileggono il programma a ogni modifica vedevano quattro falsi allarmi, da far tacere uno per uno.",
+          "changements": [
+            "Quattro parti del programma di Alfred e della centralina sono scritte in modo più chiaro, senza cambiare ciò che fanno.",
+            "I controlli automatici non vi trovano più nulla da segnalare."
+          ],
+          "ou": "Niente da vedere né da regolare: Alfred e la centralina funzionano come prima."
+        },
+        "es": {
+          "titre": "El programa escrito con más claridad",
+          "pourquoi": "Las comprobaciones automáticas que releen el programa en cada cambio veían cuatro falsas alarmas, que había que silenciar una por una.",
+          "changements": [
+            "Cuatro partes del programa de Alfred y de la central están escritas con más claridad, sin cambiar lo que hacen.",
+            "Las comprobaciones automáticas ya no encuentran nada que señalar."
+          ],
+          "ou": "Nada que ver ni que ajustar: Alfred y la central funcionan como antes."
+        },
+        "de": {
+          "titre": "Das Programm klarer geschrieben",
+          "pourquoi": "Die automatischen Prüfungen, die das Programm bei jeder Änderung lesen, sahen vier Fehlalarme, die einzeln zum Schweigen gebracht werden mussten.",
+          "changements": [
+            "Vier Stellen im Programm von Alfred und der Zentrale sind klarer geschrieben, ohne etwas an ihrer Arbeit zu ändern.",
+            "Die automatischen Prüfungen haben dort nichts mehr zu beanstanden."
+          ],
+          "ou": "Nichts zu sehen oder einzustellen: Alfred und die Zentrale arbeiten wie bisher."
+        }
+      }
+    },
+    {
       "version": "2.2.297",
       "date": "2026-12-22",
       "cartes": [
