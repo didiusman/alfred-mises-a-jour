@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.295",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le trait de la mesure de la pousse reste où vous le mettez",
+          "pourquoi": "Sur un téléphone lent, le trait déplacé juste après l'ouverture revenait parfois tout seul à sa place.",
+          "changements": [
+            "Le trait du sommet ou du pied de la plante reste où vous l'avez mis.",
+            "Les traits repartent de ce que le module a vu seulement quand vous choisissez un autre jour.",
+            "Un module de zone en 2.2.294 peut prendre cette version par le Wi-Fi."
+          ],
+          "ou": "Zones › une zone › Module de zone › Voir la pousse › Régler la mesure ; pour le module : Réglages › Sécurité et entretien › Mise à jour, carte « Modules de zone »."
+        },
+        "en": {
+          "titre": "The growth measurement line stays where you put it",
+          "pourquoi": "On a slow phone, a line moved just after opening sometimes went back to its place by itself.",
+          "changements": [
+            "The line at the top or the foot of the plant stays where you put it.",
+            "The lines start again from what the module saw only when you choose another day.",
+            "A zone module on 2.2.294 can take this version over Wi-Fi."
+          ],
+          "ou": "Zones › a zone › Zone module › See the growth › Set the measurement; for the module: Settings › Security and maintenance › Update, “Zone modules” card."
+        },
+        "it": {
+          "titre": "La linea della misura della crescita resta dove la metti",
+          "pourquoi": "Su un telefono lento, la linea spostata subito dopo l'apertura a volte tornava da sola al suo posto.",
+          "changements": [
+            "La linea della cima o della base della pianta resta dove l'hai messa.",
+            "Le linee ripartono da ciò che ha visto il modulo solo quando scegli un altro giorno.",
+            "Un modulo di zona in 2.2.294 può ricevere questa versione tramite Wi-Fi."
+          ],
+          "ou": "Zone › una zona › Modulo di zona › Vedi la crescita › Regola la misura; per il modulo: Impostazioni › Sicurezza e manutenzione › Aggiornamento, scheda «Moduli di zona»."
+        },
+        "es": {
+          "titre": "La línea de la medida del crecimiento se queda donde la pone",
+          "pourquoi": "En un móvil lento, la línea movida justo después de abrir a veces volvía sola a su sitio.",
+          "changements": [
+            "La línea de la cima o del pie de la planta se queda donde la puso.",
+            "Las líneas vuelven a partir de lo que vio el módulo solo cuando elige otro día.",
+            "Un módulo de zona en 2.2.294 puede recibir esta versión por Wi-Fi."
+          ],
+          "ou": "Zonas › una zona › Módulo de zona › Ver el crecimiento › Ajustar la medida; para el módulo: Ajustes › Seguridad y mantenimiento › Actualización, tarjeta «Módulos de zona»."
+        },
+        "de": {
+          "titre": "Die Messlinie des Wachstums bleibt, wo Sie sie hinsetzen",
+          "pourquoi": "Auf einem langsamen Telefon sprang eine gleich nach dem Öffnen verschobene Linie manchmal von selbst zurück.",
+          "changements": [
+            "Die Linie an der Spitze oder am Fuß der Pflanze bleibt, wo Sie sie hingesetzt haben.",
+            "Die Linien gehen nur dann von dem aus, was das Modul gesehen hat, wenn Sie einen anderen Tag wählen.",
+            "Ein Zonenmodul mit 2.2.294 kann diese Version über WLAN erhalten."
+          ],
+          "ou": "Zonen › eine Zone › Zonenmodul › Wachstum ansehen › Messung einstellen; für das Modul: Einstellungen › Sicherheit und Wartung › Update, Karte „Zonenmodule“."
+        }
+      }
+    },
+    {
       "version": "2.2.294",
       "date": "2026-12-22",
       "cartes": [
