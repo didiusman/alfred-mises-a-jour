@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.291",
+      "date": "2026-12-22",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le journal du matériel",
+          "pourquoi": "Vous vouliez savoir ce qui marche et ce qui ne marche pas, sur tout le matériel, et depuis quand.",
+          "changements": [
+            "Alfred regarde chacun de ses appareils toutes les 30 secondes : le Wi-Fi, la météo, la centrale, ses sondes, les modules de zone et leur caméra, les boîtiers, les prises.",
+            "Ce qui ne répond pas vient en premier, avec la date de la panne.",
+            "Chaque changement est daté, et chaque démarrage d'Alfred dit sa cause (coupure de courant, mise à jour…)."
+          ],
+          "ou": "Réglages › Sécurité et entretien › « Journal du matériel »."
+        },
+        "en": {
+          "titre": "The hardware log",
+          "pourquoi": "You wanted to know what works and what does not, across all the hardware, and since when.",
+          "changements": [
+            "Alfred looks at each of its devices every 30 seconds: the Wi-Fi, the weather, the control unit, its sensors, the zone modules and their camera, the boxes, the plugs.",
+            "What is not answering comes first, with the date it stopped.",
+            "Every change is dated, and every start of Alfred gives its cause (power cut, update…)."
+          ],
+          "ou": "Settings › Security and maintenance › “Hardware log”."
+        },
+        "it": {
+          "titre": "Il registro dell'hardware",
+          "pourquoi": "Volevate sapere cosa funziona e cosa no, su tutto l'hardware, e da quando.",
+          "changements": [
+            "Alfred guarda ciascuno dei suoi apparecchi ogni 30 secondi: il Wi-Fi, il meteo, la centralina, le sue sonde, i moduli di zona e la loro telecamera, le centraline collegate, le prese.",
+            "Ciò che non risponde viene per primo, con la data del guasto.",
+            "Ogni cambiamento è datato, e ogni avvio di Alfred dice la sua causa (mancanza di corrente, aggiornamento…)."
+          ],
+          "ou": "Impostazioni › Sicurezza e manutenzione › «Registro dell'hardware»."
+        },
+        "es": {
+          "titre": "El registro del material",
+          "pourquoi": "Querían saber qué funciona y qué no, en todo el material, y desde cuándo.",
+          "changements": [
+            "Alfred mira cada uno de sus aparatos cada 30 segundos: el Wi-Fi, el tiempo, la central, sus sondas, los módulos de zona y su cámara, las cajas, los enchufes.",
+            "Lo que no responde aparece primero, con la fecha de la avería.",
+            "Cada cambio tiene su fecha, y cada arranque de Alfred dice su causa (corte de luz, actualización…)."
+          ],
+          "ou": "Ajustes › Seguridad y mantenimiento › «Registro del material»."
+        },
+        "de": {
+          "titre": "Das Gerätejournal",
+          "pourquoi": "Sie wollten wissen, was funktioniert und was nicht, bei der ganzen Hardware, und seit wann.",
+          "changements": [
+            "Alfred schaut alle 30 Sekunden nach jedem seiner Geräte: das WLAN, das Wetter, die Zentrale, ihre Sensoren, die Zonenmodule und ihre Kamera, die Geräte, die Steckdosen.",
+            "Was nicht antwortet, steht zuerst, mit dem Datum der Störung.",
+            "Jede Änderung ist datiert, und jeder Start von Alfred nennt seine Ursache (Stromausfall, Aktualisierung…)."
+          ],
+          "ou": "Einstellungen › Sicherheit und Wartung › „Gerätejournal“."
+        }
+      }
+    },
+    {
       "version": "2.2.290",
       "date": "2026-12-22",
       "cartes": [
