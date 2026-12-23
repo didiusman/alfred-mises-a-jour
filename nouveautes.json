@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.313",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une flèche de retour, et tout l'écran sur l'ordinateur",
+          "pourquoi": "Revenir en arrière d'un geste, et profiter de tout l'écran de l'ordinateur.",
+          "changements": [
+            "Chaque page de l'Interface 3 a une flèche de retour au-dessus de son titre.",
+            "Elle ramène au module de la page, ou au tableau de bord.",
+            "Sur l'ordinateur, les pages de l'Interface 3 prennent toute la largeur de l'écran."
+          ],
+          "ou": "Interface 3, en haut de chaque page"
+        },
+        "en": {
+          "titre": "A back arrow, and the whole screen on the computer",
+          "pourquoi": "Go back in one tap, and use the whole computer screen.",
+          "changements": [
+            "Every Interface 3 page has a back arrow above its title.",
+            "It takes you back to the page's module, or to the dashboard.",
+            "On the computer, Interface 3 pages use the full width of the screen."
+          ],
+          "ou": "Interface 3, at the top of each page"
+        },
+        "it": {
+          "titre": "Una freccia per tornare indietro, e tutto lo schermo sul computer",
+          "pourquoi": "Tornare indietro con un gesto, e usare tutto lo schermo del computer.",
+          "changements": [
+            "Ogni pagina dell'Interfaccia 3 ha una freccia per tornare indietro sopra il titolo.",
+            "Riporta al modulo della pagina, o al cruscotto.",
+            "Sul computer, le pagine dell'Interfaccia 3 occupano tutta la larghezza dello schermo."
+          ],
+          "ou": "Interfaccia 3, in cima a ogni pagina"
+        },
+        "es": {
+          "titre": "Una flecha para volver, y toda la pantalla en el ordenador",
+          "pourquoi": "Volver atrás con un gesto, y aprovechar toda la pantalla del ordenador.",
+          "changements": [
+            "Cada página de la Interfaz 3 tiene una flecha para volver encima de su título.",
+            "Lleva de vuelta al módulo de la página, o al panel.",
+            "En el ordenador, las páginas de la Interfaz 3 ocupan todo el ancho de la pantalla."
+          ],
+          "ou": "Interfaz 3, arriba de cada página"
+        },
+        "de": {
+          "titre": "Ein Zurück-Pfeil, und der ganze Bildschirm am Computer",
+          "pourquoi": "Mit einem Griff zurückgehen und den ganzen Computerbildschirm nutzen.",
+          "changements": [
+            "Jede Seite der Oberfläche 3 hat über ihrem Titel einen Zurück-Pfeil.",
+            "Er führt zum Modul der Seite zurück, oder zur Übersicht.",
+            "Am Computer nutzen die Seiten der Oberfläche 3 die ganze Bildschirmbreite."
+          ],
+          "ou": "Oberfläche 3, oben auf jeder Seite"
+        }
+      }
+    },
+    {
       "version": "2.2.312",
       "date": "2026-12-23",
       "cartes": [
