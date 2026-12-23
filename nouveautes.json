@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.310",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Qui prévenir, d'un coup d'œil",
+          "pourquoi": "Savoir qui Alfred prévient, et voir tout de suite s'il manque quelque chose pour qu'un message parte.",
+          "changements": [
+            "Les personnes prévenues : par quoi et pour quoi, et en orange ce qu'il reste à régler.",
+            "« Ne pas déranger » : les heures de calme de la nuit, et un bouton pour couper toutes les alertes puis les remettre.",
+            "Le bilan du matin : son heure, combien de personnes le reçoivent, et le voir."
+          ],
+          "ou": "Interface 3 › Alertes › Qui prévenir"
+        },
+        "en": {
+          "titre": "Who to alert, at a glance",
+          "pourquoi": "Know who Alfred notifies, and see straight away if something is missing for a message to go out.",
+          "changements": [
+            "The people notified: how and what for, and in orange what is still to set up.",
+            "\"Do not disturb\": the quiet hours at night, and a button to turn off all alerts and back on.",
+            "The morning report: its time, how many people get it, and see it."
+          ],
+          "ou": "Interface 3 › Alerts › Who to alert"
+        },
+        "it": {
+          "titre": "Chi avvisare, a colpo d'occhio",
+          "pourquoi": "Sapere chi Alfred avvisa, e vedere subito se manca qualcosa perché un messaggio parta.",
+          "changements": [
+            "Le persone avvisate: con cosa e per cosa, e in arancione cosa resta da impostare.",
+            "«Non disturbare»: le ore di quiete della notte, e un pulsante per disattivare tutti gli avvisi e riattivarli.",
+            "Il resoconto del mattino: la sua ora, quante persone lo ricevono, e vederlo."
+          ],
+          "ou": "Interfaccia 3 › Avvisi › Chi avvisare"
+        },
+        "es": {
+          "titre": "A quién avisar, de un vistazo",
+          "pourquoi": "Saber a quién avisa Alfred, y ver enseguida si falta algo para que un mensaje salga.",
+          "changements": [
+            "Las personas avisadas: por qué medio y para qué, y en naranja lo que queda por ajustar.",
+            "«No molestar»: las horas de calma de la noche, y un botón para desactivar todas las alertas y volver a activarlas.",
+            "El resumen de la mañana: su hora, cuántas personas lo reciben, y verlo."
+          ],
+          "ou": "Interfaz 3 › Alertas › A quién avisar"
+        },
+        "de": {
+          "titre": "Wer benachrichtigt wird, auf einen Blick",
+          "pourquoi": "Wissen, wen Alfred benachrichtigt, und sofort sehen, ob etwas fehlt, damit eine Nachricht rausgeht.",
+          "changements": [
+            "Die benachrichtigten Personen: womit und wofür, und in Orange, was noch einzurichten ist.",
+            "„Nicht stören“: die Ruhezeiten in der Nacht und ein Knopf, um alle Alarme aus- und wieder einzuschalten.",
+            "Der Morgenbericht: seine Uhrzeit, wie viele Personen ihn bekommen, und ihn ansehen."
+          ],
+          "ou": "Oberfläche 3 › Meldungen › Wer benachrichtigt wird"
+        }
+      }
+    },
+    {
       "version": "2.2.309",
       "date": "2026-12-23",
       "cartes": [
