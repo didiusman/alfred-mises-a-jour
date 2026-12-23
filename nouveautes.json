@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.309",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred ne plante plus en écrivant ses textes",
+          "pourquoi": "Le 23/12 à 8 h 05, Alfred a redémarré tout seul : sa mémoire de travail était trop petite.",
+          "changements": [
+            "La mémoire de travail de la boucle principale d'Alfred passe de 8 à 16 Ko.",
+            "La page de santé dit combien il en reste au plus juste.",
+            "Après un plantage, elle donne aussi toute la chaîne de ce qui y a mené."
+          ],
+          "ou": "Rien à faire : Alfred s'en occupe tout seul."
+        },
+        "en": {
+          "titre": "Alfred no longer crashes while writing its texts",
+          "pourquoi": "On 23/12 at 8:05, Alfred restarted by itself: its working memory was too small.",
+          "changements": [
+            "The working memory of Alfred's main loop goes from 8 to 16 KB.",
+            "The health page says how much is left at the tightest moment.",
+            "After a crash, it also gives the whole chain of what led to it."
+          ],
+          "ou": "Nothing to do: Alfred takes care of it."
+        },
+        "it": {
+          "titre": "Alfred non si blocca più scrivendo i suoi testi",
+          "pourquoi": "Il 23/12 alle 8:05 Alfred si è riavviato da solo: la sua memoria di lavoro era troppo piccola.",
+          "changements": [
+            "La memoria di lavoro del ciclo principale di Alfred passa da 8 a 16 KB.",
+            "La pagina di salute dice quanta ne resta nel momento più stretto.",
+            "Dopo un arresto anomalo, dà anche tutta la catena di ciò che l'ha causato."
+          ],
+          "ou": "Niente da fare: Alfred se ne occupa da solo."
+        },
+        "es": {
+          "titre": "Alfred ya no falla al escribir sus textos",
+          "pourquoi": "El 23/12 a las 8:05, Alfred se reinició solo: su memoria de trabajo era demasiado pequeña.",
+          "changements": [
+            "La memoria de trabajo del bucle principal de Alfred pasa de 8 a 16 KB.",
+            "La página de salud dice cuánta queda en el momento más justo.",
+            "Tras un fallo, da también toda la cadena de lo que lo provocó."
+          ],
+          "ou": "Nada que hacer: Alfred se encarga solo."
+        },
+        "de": {
+          "titre": "Alfred stürzt beim Schreiben seiner Texte nicht mehr ab",
+          "pourquoi": "Am 23.12. um 8:05 Uhr ist Alfred von selbst neu gestartet: Sein Arbeitsspeicher war zu klein.",
+          "changements": [
+            "Der Arbeitsspeicher der Hauptschleife von Alfred wächst von 8 auf 16 KB.",
+            "Die Gesundheitsseite sagt, wie viel im knappsten Moment übrig bleibt.",
+            "Nach einem Absturz gibt sie auch die ganze Kette dessen an, was dazu geführt hat."
+          ],
+          "ou": "Nichts zu tun: Alfred kümmert sich selbst darum."
+        }
+      }
+    },
+    {
       "version": "2.2.308",
       "date": "2026-12-23",
       "cartes": [
