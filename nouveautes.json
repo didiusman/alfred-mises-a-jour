@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.315",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plus de couleurs, et des tuiles qui s'ouvrent d'un clic",
+          "pourquoi": "Reconnaître chaque module d'un coup d'œil, et ouvrir une tuile sans viser son titre.",
+          "changements": [
+            "Chaque module a sa couleur : en haut de ses tuiles, sur sa pastille, son icône et le titre de ses pages.",
+            "Un clic n'importe où sur une tuile ouvre son module.",
+            "Les boutons et les couleurs d'alerte ne changent pas."
+          ],
+          "ou": "Interface 3 › Tableau de bord"
+        },
+        "en": {
+          "titre": "More colours, and tiles that open with one click",
+          "pourquoi": "Recognise each module at a glance, and open a tile without aiming at its title.",
+          "changements": [
+            "Each module has its own colour: at the top of its tiles, on its badge, its icon and the title of its pages.",
+            "A click anywhere on a tile opens its module.",
+            "Buttons and alert colours do not change."
+          ],
+          "ou": "Interface 3 › Dashboard"
+        },
+        "it": {
+          "titre": "Più colori, e riquadri che si aprono con un clic",
+          "pourquoi": "Riconoscere ogni modulo a colpo d'occhio, e aprire un riquadro senza mirare al titolo.",
+          "changements": [
+            "Ogni modulo ha il suo colore: in cima ai suoi riquadri, sul suo bollino, la sua icona e il titolo delle sue pagine.",
+            "Un clic in qualsiasi punto di un riquadro apre il suo modulo.",
+            "I pulsanti e i colori degli avvisi non cambiano."
+          ],
+          "ou": "Interfaccia 3 › Cruscotto"
+        },
+        "es": {
+          "titre": "Más colores, y recuadros que se abren con un clic",
+          "pourquoi": "Reconocer cada módulo de un vistazo, y abrir un recuadro sin apuntar a su título.",
+          "changements": [
+            "Cada módulo tiene su color: arriba de sus recuadros, en su pastilla, su icono y el título de sus páginas.",
+            "Un clic en cualquier parte de un recuadro abre su módulo.",
+            "Los botones y los colores de alerta no cambian."
+          ],
+          "ou": "Interfaz 3 › Panel"
+        },
+        "de": {
+          "titre": "Mehr Farben, und Kacheln, die sich mit einem Klick öffnen",
+          "pourquoi": "Jedes Modul auf einen Blick erkennen, und eine Kachel öffnen, ohne auf ihren Titel zu zielen.",
+          "changements": [
+            "Jedes Modul hat seine Farbe: oben auf seinen Kacheln, auf seinem Abzeichen, seinem Symbol und dem Titel seiner Seiten.",
+            "Ein Klick irgendwo auf eine Kachel öffnet ihr Modul.",
+            "Die Schaltflächen und die Farben der Meldungen ändern sich nicht."
+          ],
+          "ou": "Oberfläche 3 › Übersicht"
+        }
+      }
+    },
+    {
       "version": "2.2.314",
       "date": "2026-12-23",
       "cartes": [
