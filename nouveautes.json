@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.308",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred garde la trace d'un plantage",
+          "pourquoi": "Pour savoir pourquoi Alfred a redémarré tout seul, et le corriger.",
+          "changements": [
+            "Après un plantage, Alfred garde sa trace jusqu'au plantage suivant, même après une mise à jour.",
+            "La page de santé d'Alfred en donne le résumé : ce qui a planté et pourquoi.",
+            "Rien ne change dans vos réglages ni dans l'arrosage."
+          ],
+          "ou": "La page de santé d'Alfred (/sante)"
+        },
+        "en": {
+          "titre": "Alfred keeps a trace of a crash",
+          "pourquoi": "To know why Alfred restarted by itself, and fix it.",
+          "changements": [
+            "After a crash, Alfred keeps its trace until the next crash, even after an update.",
+            "Alfred's health page gives a summary: what crashed and why.",
+            "Nothing changes in your settings or in the watering."
+          ],
+          "ou": "Alfred's health page (/sante)"
+        },
+        "it": {
+          "titre": "Alfred conserva la traccia di un arresto anomalo",
+          "pourquoi": "Per sapere perché Alfred si è riavviato da solo, e correggerlo.",
+          "changements": [
+            "Dopo un arresto anomalo, Alfred ne conserva la traccia fino al successivo, anche dopo un aggiornamento.",
+            "La pagina di salute di Alfred ne dà il riassunto: cosa si è bloccato e perché.",
+            "Nulla cambia nelle vostre impostazioni né nell'irrigazione."
+          ],
+          "ou": "La pagina di salute di Alfred (/sante)"
+        },
+        "es": {
+          "titre": "Alfred guarda el rastro de un fallo",
+          "pourquoi": "Para saber por qué Alfred se reinició solo, y corregirlo.",
+          "changements": [
+            "Tras un fallo, Alfred guarda su rastro hasta el siguiente, incluso después de una actualización.",
+            "La página de salud de Alfred da el resumen: qué falló y por qué.",
+            "Nada cambia en sus ajustes ni en el riego."
+          ],
+          "ou": "La página de salud de Alfred (/sante)"
+        },
+        "de": {
+          "titre": "Alfred bewahrt die Spur eines Absturzes",
+          "pourquoi": "Um zu wissen, warum Alfred von selbst neu gestartet ist, und es zu beheben.",
+          "changements": [
+            "Nach einem Absturz bewahrt Alfred dessen Spur bis zum nächsten, auch nach einem Update.",
+            "Die Gesundheitsseite von Alfred gibt eine Zusammenfassung: was abgestürzt ist und warum.",
+            "An Ihren Einstellungen und an der Bewässerung ändert sich nichts."
+          ],
+          "ou": "Die Gesundheitsseite von Alfred (/sante)"
+        }
+      }
+    },
+    {
       "version": "2.2.307",
       "date": "2026-12-23",
       "cartes": [
