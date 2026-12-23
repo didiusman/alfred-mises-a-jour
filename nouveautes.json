@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.304",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Allumer et éteindre les prises Wi-Fi",
+          "pourquoi": "Pour voir d'un coup d'œil chaque prise et la commander, sans entrer dans ses réglages.",
+          "changements": [
+            "Une carte par prise : son état, « Allumer », « Éteindre » et sa règle en une phrase.",
+            "« Régler » ouvre les réglages de la prise ; une prise à qui il manque son adresse le dit.",
+            "Une bulle d'aide sur chaque bouton."
+          ],
+          "ou": "Interface 3 › Prises Wi-Fi › Allumer et éteindre."
+        },
+        "en": {
+          "titre": "Switch the Wi-Fi plugs on and off",
+          "pourquoi": "To see each plug at a glance and control it, without opening its settings.",
+          "changements": [
+            "One card per plug: its state, “Turn on”, “Turn off” and its rule in one sentence.",
+            "“Set up” opens the plug's settings; a plug missing its address says so.",
+            "A help bubble on each button."
+          ],
+          "ou": "Interface 3 › Wi-Fi plugs › Switch on and off."
+        },
+        "it": {
+          "titre": "Accendere e spegnere le prese Wi-Fi",
+          "pourquoi": "Per vedere a colpo d'occhio ogni presa e comandarla, senza aprire le sue impostazioni.",
+          "changements": [
+            "Una scheda per ogni presa: il suo stato, «Accendi», «Spegni» e la sua regola in una frase.",
+            "«Imposta» apre le impostazioni della presa; una presa senza indirizzo lo dice.",
+            "Una bolla di aiuto su ogni pulsante."
+          ],
+          "ou": "Interfaccia 3 › Prese Wi-Fi › Accendere e spegnere."
+        },
+        "es": {
+          "titre": "Encender y apagar los enchufes Wi-Fi",
+          "pourquoi": "Para ver de un vistazo cada enchufe y manejarlo, sin abrir sus ajustes.",
+          "changements": [
+            "Una tarjeta por enchufe: su estado, «Encender», «Apagar» y su regla en una frase.",
+            "«Ajustar» abre los ajustes del enchufe; un enchufe sin dirección lo dice.",
+            "Una burbuja de ayuda en cada botón."
+          ],
+          "ou": "Interfaz 3 › Enchufes Wi-Fi › Encender y apagar."
+        },
+        "de": {
+          "titre": "WLAN-Steckdosen ein- und ausschalten",
+          "pourquoi": "Damit Sie jede Steckdose auf einen Blick sehen und steuern, ohne ihre Einstellungen zu öffnen.",
+          "changements": [
+            "Eine Karte pro Steckdose: ihr Zustand, „Einschalten“, „Ausschalten“ und ihre Regel in einem Satz.",
+            "„Einrichten“ öffnet die Einstellungen der Steckdose; fehlt ihr die Adresse, steht es da.",
+            "Eine Hilfeblase auf jeder Taste."
+          ],
+          "ou": "Oberfläche 3 › WLAN-Steckdosen › Ein- und ausschalten."
+        }
+      }
+    },
+    {
       "version": "2.2.303",
       "date": "2026-12-23",
       "cartes": [
