@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.302",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les sondes et les courbes du climat, redessinées",
+          "pourquoi": "Pour voir d'un coup d'œil la température et l'humidité de chaque sonde, et si le gel arrête l'arrosage.",
+          "changements": [
+            "« Les sondes » : chaque sonde dans sa carte, sa température en grand et ce que l'air veut dire pour les plantes.",
+            "« Les sondes » : le gel, s'il arrête l'arrosage, et quand Alfred reprend.",
+            "« Les courbes » : la température, l'humidité, la terre, la lumière et l'eau sur 30 jours."
+          ],
+          "ou": "Interface 3 › Climat."
+        },
+        "en": {
+          "titre": "The climate sensors and curves, redesigned",
+          "pourquoi": "To see at a glance each sensor's temperature and humidity, and whether frost is stopping watering.",
+          "changements": [
+            "“The sensors”: each sensor in its card, its temperature shown large and what the air means for plants.",
+            "“The sensors”: frost, whether it stops watering, and when Alfred resumes.",
+            "“The curves”: temperature, humidity, soil, light and water over 30 days."
+          ],
+          "ou": "Interface 3 › Climate."
+        },
+        "it": {
+          "titre": "I sensori e le curve del clima, ridisegnati",
+          "pourquoi": "Per vedere a colpo d'occhio la temperatura e l'umidità di ogni sensore, e se il gelo ferma l'irrigazione.",
+          "changements": [
+            "«I sensori»: ogni sensore nella sua scheda, la temperatura in grande e cosa significa l'aria per le piante.",
+            "«I sensori»: il gelo, se ferma l'irrigazione, e quando Alfred riprende.",
+            "«Le curve»: temperatura, umidità, terreno, luce e acqua su 30 giorni."
+          ],
+          "ou": "Interfaccia 3 › Clima."
+        },
+        "es": {
+          "titre": "Los sensores y las curvas del clima, rediseñados",
+          "pourquoi": "Para ver de un vistazo la temperatura y la humedad de cada sensor, y si la helada detiene el riego.",
+          "changements": [
+            "«Los sensores»: cada sensor en su tarjeta, su temperatura en grande y lo que el aire significa para las plantas.",
+            "«Los sensores»: la helada, si detiene el riego, y cuándo Alfred vuelve a empezar.",
+            "«Las curvas»: temperatura, humedad, tierra, luz y agua en 30 días."
+          ],
+          "ou": "Interfaz 3 › Clima."
+        },
+        "de": {
+          "titre": "Die Klimasensoren und -kurven, neu gestaltet",
+          "pourquoi": "Damit Sie auf einen Blick Temperatur und Feuchtigkeit jedes Sensors sehen und ob der Frost das Bewässern stoppt.",
+          "changements": [
+            "„Die Sensoren“: jeder Sensor in seiner Karte, seine Temperatur groß und was die Luft für die Pflanzen bedeutet.",
+            "„Die Sensoren“: der Frost, ob er das Bewässern stoppt und wann Alfred weitermacht.",
+            "„Die Kurven“: Temperatur, Feuchtigkeit, Boden, Licht und Wasser über 30 Tage."
+          ],
+          "ou": "Oberfläche 3 › Klima."
+        }
+      }
+    },
+    {
       "version": "2.2.301",
       "date": "2026-12-23",
       "cartes": [
