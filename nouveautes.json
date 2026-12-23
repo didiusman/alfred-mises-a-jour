@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.306",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La boîte aux lettres en grand",
+          "pourquoi": "Pour voir d'un coup d'œil s'il y a du courrier, et l'effacer une fois pris.",
+          "changements": [
+            "« Du courrier ! » ou « Vide », en grand.",
+            "« Relevé » éteint la LED du courrier une fois la lettre prise.",
+            "Des bulles d'aide sur tous les boutons des boîtiers reliés."
+          ],
+          "ou": "Interface 3 › Boîte aux lettres."
+        },
+        "en": {
+          "titre": "The mailbox in large",
+          "pourquoi": "To see at a glance whether there is mail, and clear it once taken.",
+          "changements": [
+            "“You've got mail!” or “Empty”, in large.",
+            "“Collected” turns the mail LED off once the letter is taken.",
+            "Help bubbles on all the buttons of the linked boxes."
+          ],
+          "ou": "Interface 3 › Letterbox."
+        },
+        "it": {
+          "titre": "La cassetta postale in grande",
+          "pourquoi": "Per vedere a colpo d'occhio se c'è posta, e cancellarla una volta presa.",
+          "changements": [
+            "«C'è posta!» o «Vuota», in grande.",
+            "«Ritirata» spegne il LED della posta una volta presa la lettera.",
+            "Bolle di aiuto su tutti i pulsanti dei dispositivi collegati."
+          ],
+          "ou": "Interfaccia 3 › Cassetta delle lettere."
+        },
+        "es": {
+          "titre": "El buzón en grande",
+          "pourquoi": "Para ver de un vistazo si hay correo, y borrarlo una vez recogido.",
+          "changements": [
+            "«¡Hay correo!» o «Vacío», en grande.",
+            "«Recogido» apaga el LED del correo una vez recogida la carta.",
+            "Burbujas de ayuda en todos los botones de los equipos conectados."
+          ],
+          "ou": "Interfaz 3 › Buzón."
+        },
+        "de": {
+          "titre": "Der Briefkasten groß",
+          "pourquoi": "Damit Sie auf einen Blick sehen, ob Post da ist, und sie nach dem Holen löschen.",
+          "changements": [
+            "„Sie haben Post!“ oder „Leer“, groß.",
+            "„Abgeholt“ schaltet die Post-LED aus, wenn der Brief geholt ist.",
+            "Hilfeblasen auf allen Tasten der verbundenen Geräte."
+          ],
+          "ou": "Oberfläche 3 › Briefkasten."
+        }
+      }
+    },
+    {
       "version": "2.2.305",
       "date": "2026-12-23",
       "cartes": [
