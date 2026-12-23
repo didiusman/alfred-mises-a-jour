@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.317",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les boutons disent pourquoi ils ne marchent pas",
+          "pourquoi": "Savoir tout de suite pourquoi Alfred ne peut pas arroser, par exemple quand il gèle.",
+          "changements": [
+            "Un bouton grisé dit sa raison dans sa bulle : le gel, la cuve vide, la centrale qui ne répond pas…",
+            "Au téléphone, touchez-le : la raison s'affiche en bas de l'écran, sans rien lancer.",
+            "En haut de « Arroser maintenant », une ligne prévient quand le gel arrête des zones."
+          ],
+          "ou": "Interface 3 › Arrosage › Arroser maintenant, et tous les boutons grisés"
+        },
+        "en": {
+          "titre": "Buttons say why they don't work",
+          "pourquoi": "Know straight away why Alfred cannot water, for example when it freezes.",
+          "changements": [
+            "A greyed-out button gives its reason in its bubble: frost, empty tank, control unit not answering…",
+            "On a phone, tap it: the reason appears at the bottom of the screen, without starting anything.",
+            "At the top of \"Water now\", a line warns when frost stops zones."
+          ],
+          "ou": "Interface 3 › Watering › Water now, and every greyed-out button"
+        },
+        "it": {
+          "titre": "I pulsanti dicono perché non funzionano",
+          "pourquoi": "Sapere subito perché Alfred non può irrigare, per esempio quando gela.",
+          "changements": [
+            "Un pulsante grigio dice il motivo nella sua nuvoletta: il gelo, la cisterna vuota, la centralina che non risponde…",
+            "Sul telefono, toccatelo: il motivo compare in fondo allo schermo, senza avviare nulla.",
+            "In cima a «Annaffia ora», una riga avvisa quando il gelo ferma delle zone."
+          ],
+          "ou": "Interfaccia 3 › Irrigazione › Annaffia ora, e tutti i pulsanti grigi"
+        },
+        "es": {
+          "titre": "Los botones dicen por qué no funcionan",
+          "pourquoi": "Saber enseguida por qué Alfred no puede regar, por ejemplo cuando hiela.",
+          "changements": [
+            "Un botón gris dice el motivo en su burbuja: la helada, el depósito vacío, la central que no responde…",
+            "En el teléfono, tóquelo: el motivo aparece abajo de la pantalla, sin poner nada en marcha.",
+            "Arriba de «Regar ahora», una línea avisa cuando la helada detiene zonas."
+          ],
+          "ou": "Interfaz 3 › Riego › Regar ahora, y todos los botones grises"
+        },
+        "de": {
+          "titre": "Schaltflächen sagen, warum sie nicht gehen",
+          "pourquoi": "Sofort wissen, warum Alfred nicht bewässern kann, zum Beispiel bei Frost.",
+          "changements": [
+            "Eine graue Schaltfläche nennt den Grund in ihrer Sprechblase: Frost, leerer Tank, Zentrale antwortet nicht…",
+            "Am Telefon tippen Sie darauf: Der Grund erscheint unten auf dem Bildschirm, ohne etwas zu starten.",
+            "Oben in „Jetzt gießen“ warnt eine Zeile, wenn der Frost Zonen anhält."
+          ],
+          "ou": "Oberfläche 3 › Bewässerung › Jetzt gießen, und jede graue Schaltfläche"
+        }
+      }
+    },
+    {
       "version": "2.2.316",
       "date": "2026-12-23",
       "cartes": [
