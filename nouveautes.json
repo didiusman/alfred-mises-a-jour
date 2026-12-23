@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.303",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les photos, les vidéos et les conseils de l'IA de chaque caméra",
+          "pourquoi": "Pour retrouver au même endroit tout ce que voit chaque caméra, sans passer par la page de chaque zone.",
+          "changements": [
+            "« Photos et vidéos » : la dernière photo de chaque caméra, en prendre une, ses photos et ses vidéos gardées.",
+            "« Les conseils de l'IA » : l'avis de l'IA sur chaque zone filmée, et ses réglages à appliquer d'un toucher.",
+            "Des bulles d'aide de plus : l'avis de l'IA et l'étoile des favoris."
+          ],
+          "ou": "Interface 3 › Caméra des zones."
+        },
+        "en": {
+          "titre": "Each camera's photos, videos and AI advice",
+          "pourquoi": "To find everything each camera sees in one place, without going through each zone's page.",
+          "changements": [
+            "“Photos and videos”: each camera's latest photo, taking one, and its photos and videos kept.",
+            "“AI advice”: the AI's opinion on each filmed zone, and its settings to apply with one tap.",
+            "More help bubbles: the AI's opinion and the favourites star."
+          ],
+          "ou": "Interface 3 › Zone cameras."
+        },
+        "it": {
+          "titre": "Le foto, i video e i consigli dell'IA di ogni telecamera",
+          "pourquoi": "Per ritrovare in un solo posto tutto ciò che vede ogni telecamera, senza passare dalla pagina di ogni zona.",
+          "changements": [
+            "«Foto e video»: l'ultima foto di ogni telecamera, scattarne una, le sue foto e i suoi video conservati.",
+            "«I consigli dell'IA»: il parere dell'IA su ogni zona ripresa, e le sue impostazioni da applicare con un tocco.",
+            "Più bolle di aiuto: il parere dell'IA e la stella dei preferiti."
+          ],
+          "ou": "Interfaccia 3 › Telecamere delle zone."
+        },
+        "es": {
+          "titre": "Las fotos, los vídeos y los consejos de la IA de cada cámara",
+          "pourquoi": "Para encontrar en un solo sitio todo lo que ve cada cámara, sin pasar por la página de cada zona.",
+          "changements": [
+            "«Fotos y vídeos»: la última foto de cada cámara, hacer una, sus fotos y sus vídeos guardados.",
+            "«Los consejos de la IA»: la opinión de la IA sobre cada zona filmada, y sus ajustes para aplicar con un toque.",
+            "Más burbujas de ayuda: la opinión de la IA y la estrella de favoritos."
+          ],
+          "ou": "Interfaz 3 › Cámaras de las zonas."
+        },
+        "de": {
+          "titre": "Fotos, Videos und KI-Ratschläge jeder Kamera",
+          "pourquoi": "Damit Sie alles, was jede Kamera sieht, an einem Ort finden, ohne über die Seite jeder Zone zu gehen.",
+          "changements": [
+            "„Fotos und Videos“: das letzte Foto jeder Kamera, eines aufnehmen, ihre gespeicherten Fotos und Videos.",
+            "„Die Ratschläge der KI“: die Meinung der KI zu jeder gefilmten Zone und ihre Einstellungen zum Übernehmen mit einem Tippen.",
+            "Mehr Hilfeblasen: die Meinung der KI und der Favoritenstern."
+          ],
+          "ou": "Oberfläche 3 › Kameras der Zonen."
+        }
+      }
+    },
+    {
       "version": "2.2.302",
       "date": "2026-12-23",
       "cartes": [
