@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.314",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'alimentation de la centrale, en grand",
+          "pourquoi": "Voir d'un coup d'œil si la centrale est bien alimentée, et quoi faire sinon.",
+          "changements": [
+            "Le diagnostic en une phrase, avec ce qu'il faut faire.",
+            "Les trois tensions de la centrale en grand : maintenant, au plus bas et ce qu'elles doivent valoir.",
+            "Vert, orange ou rouge selon qu'elles vont bien, sont à surveiller ou trop basses."
+          ],
+          "ou": "Interface 3 › Électricité › L'alimentation"
+        },
+        "en": {
+          "titre": "The control unit's power supply, in large",
+          "pourquoi": "See at a glance whether the control unit is well powered, and what to do if not.",
+          "changements": [
+            "The diagnosis in one sentence, with what to do.",
+            "The control unit's three voltages in large: now, the lowest and what they should be.",
+            "Green, orange or red depending on whether they are fine, to watch or too low."
+          ],
+          "ou": "Interface 3 › Electricity › The power supply"
+        },
+        "it": {
+          "titre": "L'alimentazione della centralina, in grande",
+          "pourquoi": "Vedere a colpo d'occhio se la centralina è ben alimentata, e cosa fare altrimenti.",
+          "changements": [
+            "La diagnosi in una frase, con cosa fare.",
+            "Le tre tensioni della centralina in grande: adesso, la più bassa e quanto devono valere.",
+            "Verde, arancione o rosso secondo che vadano bene, siano da tenere d'occhio o troppo basse."
+          ],
+          "ou": "Interfaccia 3 › Elettricità › L'alimentazione"
+        },
+        "es": {
+          "titre": "La alimentación de la central, en grande",
+          "pourquoi": "Ver de un vistazo si la central está bien alimentada, y qué hacer si no.",
+          "changements": [
+            "El diagnóstico en una frase, con lo que hay que hacer.",
+            "Las tres tensiones de la central en grande: ahora, la más baja y lo que deben valer.",
+            "Verde, naranja o rojo según vayan bien, haya que vigilarlas o sean demasiado bajas."
+          ],
+          "ou": "Interfaz 3 › Electricidad › La alimentación"
+        },
+        "de": {
+          "titre": "Die Stromversorgung der Zentrale, groß",
+          "pourquoi": "Auf einen Blick sehen, ob die Zentrale gut versorgt ist, und was sonst zu tun ist.",
+          "changements": [
+            "Die Diagnose in einem Satz, mit dem, was zu tun ist.",
+            "Die drei Spannungen der Zentrale groß: jetzt, die niedrigste und was sie haben sollen.",
+            "Grün, Orange oder Rot, je nachdem ob sie gut sind, im Auge zu behalten oder zu niedrig."
+          ],
+          "ou": "Oberfläche 3 › Strom › Die Stromversorgung"
+        }
+      }
+    },
+    {
       "version": "2.2.313",
       "date": "2026-12-23",
       "cartes": [
