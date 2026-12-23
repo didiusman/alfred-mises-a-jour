@@ -1,61 +1,61 @@
 {
   "versions": [
     {
-      "version": "2.2.311",
+      "version": "2.2.312",
       "date": "2026-12-23",
       "cartes": [
         "central"
       ],
       "textes": {
         "fr": {
-          "titre": "Ce qui pousse dans chaque zone",
-          "pourquoi": "Voir d'un coup d'œil les plantes de chaque zone, et comment Alfred les arrose.",
+          "titre": "Retour à la version 2.2.310",
+          "pourquoi": "La page « Mes plantes » ajoutée dans la version 2.2.311 est retirée.",
           "changements": [
-            "Une carte par zone avec ses plantes ; chacune ouvre sa fiche.",
-            "Le réglage qu'Alfred en tire : sous quel pourcentage il arrose, combien de temps, combien de fois.",
-            "« Choisir les plantes » et « Régler la zone » au bout de chaque carte."
+            "L'Interface 3 redevient comme en version 2.2.310.",
+            "La liste des plantes reprend son nom « Mes plantes ».",
+            "Rien d'autre ne change."
           ],
-          "ou": "Interface 3 › Plantes › Mes plantes"
+          "ou": "Interface 3 › Plantes"
         },
         "en": {
-          "titre": "What grows in each zone",
-          "pourquoi": "See at a glance the plants of each zone, and how Alfred waters them.",
+          "titre": "Back to version 2.2.310",
+          "pourquoi": "The \"My plants\" page added in version 2.2.311 is removed.",
           "changements": [
-            "One card per zone with its plants; each one opens its sheet.",
-            "The setting Alfred takes from them: below what percentage it waters, for how long, how many times.",
-            "\"Choose the plants\" and \"Set up the zone\" at the bottom of each card."
+            "Interface 3 is again as in version 2.2.310.",
+            "The plant list gets its name \"My plants\" back.",
+            "Nothing else changes."
           ],
-          "ou": "Interface 3 › Plants › My plants"
+          "ou": "Interface 3 › Plants"
         },
         "it": {
-          "titre": "Cosa cresce in ogni zona",
-          "pourquoi": "Vedere a colpo d'occhio le piante di ogni zona, e come Alfred le annaffia.",
+          "titre": "Ritorno alla versione 2.2.310",
+          "pourquoi": "La pagina «Le mie piante» aggiunta nella versione 2.2.311 è stata tolta.",
           "changements": [
-            "Una scheda per zona con le sue piante; ognuna apre la sua scheda.",
-            "L'impostazione che Alfred ne ricava: sotto quale percentuale annaffia, per quanto tempo, quante volte.",
-            "«Scegli le piante» e «Imposta la zona» in fondo a ogni scheda."
+            "L'Interfaccia 3 torna come nella versione 2.2.310.",
+            "L'elenco delle piante riprende il nome «Le mie piante».",
+            "Nient'altro cambia."
           ],
-          "ou": "Interfaccia 3 › Piante › Le mie piante"
+          "ou": "Interfaccia 3 › Piante"
         },
         "es": {
-          "titre": "Qué crece en cada zona",
-          "pourquoi": "Ver de un vistazo las plantas de cada zona, y cómo las riega Alfred.",
+          "titre": "Vuelta a la versión 2.2.310",
+          "pourquoi": "Se quita la página «Mis plantas» añadida en la versión 2.2.311.",
           "changements": [
-            "Una tarjeta por zona con sus plantas; cada una abre su ficha.",
-            "El ajuste que Alfred saca de ellas: por debajo de qué porcentaje riega, cuánto tiempo, cuántas veces.",
-            "«Elegir las plantas» y «Ajustar la zona» al final de cada tarjeta."
+            "La Interfaz 3 vuelve a ser como en la versión 2.2.310.",
+            "La lista de plantas recupera su nombre «Mis plantas».",
+            "Nada más cambia."
           ],
-          "ou": "Interfaz 3 › Plantas › Mis plantas"
+          "ou": "Interfaz 3 › Plantas"
         },
         "de": {
-          "titre": "Was in jeder Zone wächst",
-          "pourquoi": "Auf einen Blick die Pflanzen jeder Zone sehen, und wie Alfred sie gießt.",
+          "titre": "Zurück zur Version 2.2.310",
+          "pourquoi": "Die in Version 2.2.311 hinzugefügte Seite „Meine Pflanzen“ wird entfernt.",
           "changements": [
-            "Eine Karte pro Zone mit ihren Pflanzen; jede öffnet ihr Blatt.",
-            "Die Einstellung, die Alfred daraus ableitet: unter welchem Prozentsatz er gießt, wie lange, wie oft.",
-            "„Pflanzen wählen“ und „Zone einstellen“ unten auf jeder Karte."
+            "Die Oberfläche 3 ist wieder wie in Version 2.2.310.",
+            "Die Pflanzenliste heißt wieder „Meine Pflanzen“.",
+            "Sonst ändert sich nichts."
           ],
-          "ou": "Oberfläche 3 › Pflanzen › Meine Pflanzen"
+          "ou": "Oberfläche 3 › Pflanzen"
         }
       }
     },
