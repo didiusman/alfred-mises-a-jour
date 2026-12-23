@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.301",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La cuve et l'eau donnée, redessinées",
+          "pourquoi": "Pour voir d'un coup d'œil où en est la cuve et ce que chaque zone a reçu, comme sur la maquette.",
+          "changements": [
+            "« La cuve » : la cuve dessinée avec ses trois flotteurs, chacun dans l'eau ou non.",
+            "« La cuve » : d'où vient l'eau, le débit maintenant, et la fuite s'il y en a une.",
+            "« L'eau donnée » : ce que chaque zone a reçu aujourd'hui, en 7 jours et en 30 jours.",
+            "« L'eau donnée » : les arrosages des 7 derniers jours de chaque zone, en barres."
+          ],
+          "ou": "Interface 3 › Eau."
+        },
+        "en": {
+          "titre": "The tank and the water given, redesigned",
+          "pourquoi": "To see at a glance where the tank stands and what each zone received, like the mock-up.",
+          "changements": [
+            "“The tank”: the tank drawn with its three floats, each in the water or not.",
+            "“The tank”: where the water comes from, the flow right now, and the leak if there is one.",
+            "“Water given”: what each zone received today, over 7 days and over 30 days.",
+            "“Water given”: each zone's waterings of the last 7 days, as bars."
+          ],
+          "ou": "Interface 3 › Water."
+        },
+        "it": {
+          "titre": "Il serbatoio e l'acqua data, ridisegnati",
+          "pourquoi": "Per vedere a colpo d'occhio a che punto è il serbatoio e cosa ha ricevuto ogni zona, come nel modello.",
+          "changements": [
+            "«Il serbatoio»: il serbatoio disegnato con i suoi tre galleggianti, ognuno in acqua o no.",
+            "«Il serbatoio»: da dove viene l'acqua, la portata adesso, e la perdita se c'è.",
+            "«Acqua data»: ciò che ogni zona ha ricevuto oggi, in 7 giorni e in 30 giorni.",
+            "«Acqua data»: le irrigazioni degli ultimi 7 giorni di ogni zona, a barre."
+          ],
+          "ou": "Interfaccia 3 › Acqua."
+        },
+        "es": {
+          "titre": "El depósito y el agua dada, rediseñados",
+          "pourquoi": "Para ver de un vistazo cómo está el depósito y lo que recibió cada zona, como en la maqueta.",
+          "changements": [
+            "«El depósito»: el depósito dibujado con sus tres flotadores, cada uno en el agua o no.",
+            "«El depósito»: de dónde viene el agua, el caudal ahora y la fuga si la hay.",
+            "«Agua dada»: lo que cada zona recibió hoy, en 7 días y en 30 días.",
+            "«Agua dada»: los riegos de los últimos 7 días de cada zona, en barras."
+          ],
+          "ou": "Interfaz 3 › Agua."
+        },
+        "de": {
+          "titre": "Der Tank und das gegebene Wasser, neu gestaltet",
+          "pourquoi": "Damit Sie auf einen Blick sehen, wie es um den Tank steht und was jede Zone bekommen hat, wie im Entwurf.",
+          "changements": [
+            "„Der Tank“: der gezeichnete Tank mit seinen drei Schwimmern, jeder im Wasser oder nicht.",
+            "„Der Tank“: woher das Wasser kommt, der Durchfluss jetzt und das Leck, falls es eines gibt.",
+            "„Gegebenes Wasser“: was jede Zone heute, in 7 Tagen und in 30 Tagen bekommen hat.",
+            "„Gegebenes Wasser“: die Bewässerungen der letzten 7 Tage jeder Zone als Balken."
+          ],
+          "ou": "Oberfläche 3 › Wasser."
+        }
+      }
+    },
+    {
       "version": "2.2.300",
       "date": "2026-12-23",
       "cartes": [
