@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.307",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Rien n'arrose ? Alfred dit pourquoi",
+          "pourquoi": "Quand une zone reste sèche, pour savoir tout de suite ce qui la bloque et où le régler.",
+          "changements": [
+            "Une carte par zone avec la première raison : gel, cuve vide, pluie annoncée, défaut, heures, terre assez humide…",
+            "Rouge : bloquée ; orange : en attente ; vert : va bien.",
+            "Un bouton vers la page où régler ce qui bloque."
+          ],
+          "ou": "Interface 3 › Arrosage › Rien n'arrose ?"
+        },
+        "en": {
+          "titre": "Nothing is watering? Alfred says why",
+          "pourquoi": "When a zone stays dry, to know right away what blocks it and where to set it.",
+          "changements": [
+            "One card per zone with the first reason: frost, empty tank, rain forecast, fault, hours, soil moist enough…",
+            "Red: blocked; orange: waiting; green: all good.",
+            "A button to the page where to set what blocks it."
+          ],
+          "ou": "Interface 3 › Watering › Nothing is watering?"
+        },
+        "it": {
+          "titre": "Niente annaffia? Alfred dice perché",
+          "pourquoi": "Quando una zona resta secca, per sapere subito cosa la blocca e dove impostarlo.",
+          "changements": [
+            "Una scheda per zona con il primo motivo: gelo, serbatoio vuoto, pioggia prevista, difetto, orari, terreno abbastanza umido…",
+            "Rosso: bloccata; arancione: in attesa; verde: tutto bene.",
+            "Un pulsante verso la pagina dove impostare ciò che la blocca."
+          ],
+          "ou": "Interfaccia 3 › Irrigazione › Niente annaffia?"
+        },
+        "es": {
+          "titre": "¿Nada riega? Alfred dice por qué",
+          "pourquoi": "Cuando una zona sigue seca, para saber enseguida qué la bloquea y dónde ajustarlo.",
+          "changements": [
+            "Una tarjeta por zona con el primer motivo: helada, depósito vacío, lluvia prevista, fallo, horas, tierra bastante húmeda…",
+            "Rojo: bloqueada; naranja: en espera; verde: todo bien.",
+            "Un botón hacia la página donde ajustar lo que la bloquea."
+          ],
+          "ou": "Interfaz 3 › Riego › ¿Nada riega?"
+        },
+        "de": {
+          "titre": "Nichts wird gegossen? Alfred sagt, warum",
+          "pourquoi": "Wenn eine Zone trocken bleibt, damit Sie sofort wissen, was sie blockiert und wo Sie es einstellen.",
+          "changements": [
+            "Eine Karte pro Zone mit dem ersten Grund: Frost, leerer Tank, angesagter Regen, Fehler, Zeiten, Boden feucht genug…",
+            "Rot: blockiert; Orange: wartet; Grün: in Ordnung.",
+            "Eine Taste zur Seite, auf der Sie einstellen, was sie blockiert."
+          ],
+          "ou": "Oberfläche 3 › Bewässerung › Nichts wird gegossen?"
+        }
+      }
+    },
+    {
       "version": "2.2.306",
       "date": "2026-12-23",
       "cartes": [
