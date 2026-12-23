@@ -1,6 +1,80 @@
 {
   "versions": [
     {
+      "version": "2.2.300",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'Arrosage redessiné, et la pousse des plantes",
+          "pourquoi": "Pour arroser et régler vos zones en quelques gestes, comme sur la maquette, et retrouver la ligne de pousse de vos plantes.",
+          "changements": [
+            "« Arroser maintenant » : chaque zone et son bouton, et les sécurités.",
+            "« Quand arroser » : la nuit, le jour, à toute heure ou à heures fixes, sur une bande de 24 heures.",
+            "« Seuil et cycles » : ce qu'Alfred fera avec la terre d'aujourd'hui, et ses cycles en couleurs.",
+            "Caméra › « La pousse des plantes » : la photo, les cadres et la ligne de pousse de chaque plante.",
+            "Caméra › « La pousse des plantes » : le compte rendu de chaque caméra (ses cadres, ce qui pousse ou non, la couleur, la lumière, ce qui ne va pas), à lire ou à envoyer.",
+            "Le journal du matériel se garde enfin quand Alfred redémarre (l'Aide ne dit plus « Réglage : jm »)."
+          ],
+          "ou": "Interface 3 › Arrosage, et Interface 3 › Caméra des zones."
+        },
+        "en": {
+          "titre": "Watering redesigned, and plant growth",
+          "pourquoi": "To water and set your zones in a few taps, like the mock-up, and find your plants' growth line again.",
+          "changements": [
+            "“Water now”: each zone and its button, and the safety checks.",
+            "“When to water”: at night, by day, at any time or at set times, on a 24-hour band.",
+            "“Threshold and cycles”: what Alfred will do with today's soil, and its cycles in colour.",
+            "Camera › “Plant growth”: the photo, the frames and the growth line of each plant.",
+            "Camera › “Plant growth”: each camera's report (its frames, what is growing or not, the colour, the light, what is wrong), to read or to send.",
+            "The equipment log is finally kept when Alfred restarts (Help no longer says “Setting: jm”)."
+          ],
+          "ou": "Interface 3 › Watering, and Interface 3 › Zone cameras."
+        },
+        "it": {
+          "titre": "L'Irrigazione ridisegnata, e la crescita delle piante",
+          "pourquoi": "Per annaffiare e regolare le vostre zone in pochi gesti, come nel modello, e ritrovare la linea di crescita delle piante.",
+          "changements": [
+            "«Annaffia ora»: ogni zona e il suo pulsante, e le sicurezze.",
+            "«Quando annaffiare»: di notte, di giorno, a ogni ora o a orari fissi, su una banda di 24 ore.",
+            "«Soglia e cicli»: cosa farà Alfred con il terreno di oggi, e i suoi cicli a colori.",
+            "Telecamera › «La crescita delle piante»: la foto, i riquadri e la linea di crescita di ogni pianta.",
+            "Telecamera › «La crescita delle piante»: il resoconto di ogni telecamera (i suoi riquadri, ciò che cresce o no, il colore, la luce, ciò che non va), da leggere o da inviare.",
+            "Il registro del materiale ora resta quando Alfred si riavvia (l'Aiuto non dice più «Impostazione: jm»)."
+          ],
+          "ou": "Interfaccia 3 › Irrigazione, e Interfaccia 3 › Telecamere delle zone."
+        },
+        "es": {
+          "titre": "El Riego rediseñado, y el crecimiento de las plantas",
+          "pourquoi": "Para regar y ajustar sus zonas en pocos gestos, como en la maqueta, y volver a encontrar la línea de crecimiento de sus plantas.",
+          "changements": [
+            "«Regar ahora»: cada zona y su botón, y las seguridades.",
+            "«Cuándo regar»: de noche, de día, a cualquier hora o a horas fijas, en una banda de 24 horas.",
+            "«Umbral y ciclos»: lo que hará Alfred con la tierra de hoy, y sus ciclos en colores.",
+            "Cámara › «El crecimiento de las plantas»: la foto, los marcos y la línea de crecimiento de cada planta.",
+            "Cámara › «El crecimiento de las plantas»: el informe de cada cámara (sus marcos, lo que crece o no, el color, la luz, lo que va mal), para leer o enviar.",
+            "El registro del material por fin se conserva cuando Alfred se reinicia (la Ayuda ya no dice «Ajuste: jm»)."
+          ],
+          "ou": "Interfaz 3 › Riego, e Interfaz 3 › Cámaras de las zonas."
+        },
+        "de": {
+          "titre": "Die Bewässerung neu gestaltet, und das Wachstum der Pflanzen",
+          "pourquoi": "Um Ihre Zonen mit wenigen Handgriffen zu gießen und einzustellen, wie im Entwurf, und die Wachstumslinie Ihrer Pflanzen wiederzufinden.",
+          "changements": [
+            "„Jetzt gießen“: jede Zone und ihre Schaltfläche, und die Sicherungen.",
+            "„Wann gießen“: nachts, tagsüber, jederzeit oder zu festen Zeiten, auf einem 24-Stunden-Band.",
+            "„Schwelle und Zyklen“: was Alfred mit der Erde von heute tun wird, und seine Zyklen in Farbe.",
+            "Kamera › „Das Wachstum der Pflanzen“: das Foto, die Rahmen und die Wachstumslinie jeder Pflanze.",
+            "Kamera › „Das Wachstum der Pflanzen“: der Bericht jeder Kamera (ihre Rahmen, was wächst und was nicht, die Farbe, das Licht, was nicht stimmt), zum Lesen oder Senden.",
+            "Das Gerätejournal bleibt jetzt erhalten, wenn Alfred neu startet (die Hilfe meldet nicht mehr „Einstellung: jm“)."
+          ],
+          "ou": "Oberfläche 3 › Bewässerung, und Oberfläche 3 › Kameras der Zonen."
+        }
+      }
+    },
+    {
       "version": "2.2.299",
       "date": "2026-12-22",
       "cartes": [
