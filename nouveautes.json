@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.305",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La météo d'aujourd'hui et de la semaine",
+          "pourquoi": "Pour voir le temps du moment et celui de la semaine chacun sur sa page, plus lisible.",
+          "changements": [
+            "« Aujourd'hui » : le ciel en grand, huit mesures et les courbes des 24 prochaines heures.",
+            "« La semaine » : les 7 jours, la pluie attendue et quand Alfred n'arrose pas.",
+            "Des bulles d'aide sur les boutons − et + de tous les réglages."
+          ],
+          "ou": "Interface 3 › Météo."
+        },
+        "en": {
+          "titre": "Today's weather and the week's",
+          "pourquoi": "To see the weather right now and the week's each on its own page, easier to read.",
+          "changements": [
+            "“Today”: the sky in large, eight measurements and the curves of the next 24 hours.",
+            "“The week”: the 7 days, the rain expected and when Alfred does not water.",
+            "Help bubbles on the − and + buttons of every setting."
+          ],
+          "ou": "Interface 3 › Weather."
+        },
+        "it": {
+          "titre": "Il meteo di oggi e della settimana",
+          "pourquoi": "Per vedere il tempo di adesso e quello della settimana ciascuno nella sua pagina, più leggibile.",
+          "changements": [
+            "«Oggi»: il cielo in grande, otto misure e le curve delle prossime 24 ore.",
+            "«La settimana»: i 7 giorni, la pioggia prevista e quando Alfred non irriga.",
+            "Bolle di aiuto sui pulsanti − e + di tutte le impostazioni."
+          ],
+          "ou": "Interfaccia 3 › Meteo."
+        },
+        "es": {
+          "titre": "El tiempo de hoy y de la semana",
+          "pourquoi": "Para ver el tiempo de ahora y el de la semana cada uno en su página, más legible.",
+          "changements": [
+            "«Hoy»: el cielo en grande, ocho medidas y las curvas de las próximas 24 horas.",
+            "«La semana»: los 7 días, la lluvia prevista y cuándo Alfred no riega.",
+            "Burbujas de ayuda en los botones − y + de todos los ajustes."
+          ],
+          "ou": "Interfaz 3 › Tiempo."
+        },
+        "de": {
+          "titre": "Das Wetter von heute und der Woche",
+          "pourquoi": "Damit Sie das Wetter von jetzt und das der Woche jeweils auf einer eigenen, besser lesbaren Seite sehen.",
+          "changements": [
+            "„Heute“: der Himmel groß, acht Messwerte und die Kurven der nächsten 24 Stunden.",
+            "„Die Woche“: die 7 Tage, der erwartete Regen und wann Alfred nicht gießt.",
+            "Hilfeblasen auf den Tasten − und + aller Einstellungen."
+          ],
+          "ou": "Oberfläche 3 › Wetter."
+        }
+      }
+    },
+    {
       "version": "2.2.304",
       "date": "2026-12-23",
       "cartes": [
