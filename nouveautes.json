@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.316",
+      "date": "2026-12-23",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Choisissez la couleur de chaque module",
+          "pourquoi": "Mettre à chaque module la couleur qui vous plaît.",
+          "changements": [
+            "La page « Les couleurs » montre chaque module avec ses 10 couleurs.",
+            "Touchez une pastille : le module prend cette couleur partout.",
+            "Alfred garde votre choix, le même sur tous les téléphones ; un bouton remet les couleurs d'origine."
+          ],
+          "ou": "Interface 3 › Menu › Général › Les couleurs"
+        },
+        "en": {
+          "titre": "Choose each module's colour",
+          "pourquoi": "Give each module the colour you like.",
+          "changements": [
+            "The \"Colours\" page shows each module with its 10 colours.",
+            "Tap a dot: the module takes that colour everywhere.",
+            "Alfred keeps your choice, the same on every phone; a button restores the original colours."
+          ],
+          "ou": "Interface 3 › Menu › General › Colours"
+        },
+        "it": {
+          "titre": "Scegliete il colore di ogni modulo",
+          "pourquoi": "Dare a ogni modulo il colore che vi piace.",
+          "changements": [
+            "La pagina «I colori» mostra ogni modulo con i suoi 10 colori.",
+            "Toccate un bollino: il modulo prende quel colore ovunque.",
+            "Alfred conserva la vostra scelta, uguale su tutti i telefoni; un pulsante rimette i colori d'origine."
+          ],
+          "ou": "Interfaccia 3 › Menu › Generale › I colori"
+        },
+        "es": {
+          "titre": "Elija el color de cada módulo",
+          "pourquoi": "Dar a cada módulo el color que le guste.",
+          "changements": [
+            "La página «Los colores» muestra cada módulo con sus 10 colores.",
+            "Toque una pastilla: el módulo toma ese color en todas partes.",
+            "Alfred guarda su elección, igual en todos los teléfonos; un botón vuelve a los colores de origen."
+          ],
+          "ou": "Interfaz 3 › Menú › General › Los colores"
+        },
+        "de": {
+          "titre": "Wählen Sie die Farbe jedes Moduls",
+          "pourquoi": "Jedem Modul die Farbe geben, die Ihnen gefällt.",
+          "changements": [
+            "Die Seite „Die Farben“ zeigt jedes Modul mit seinen 10 Farben.",
+            "Tippen Sie auf einen Farbpunkt: Das Modul nimmt diese Farbe überall an.",
+            "Alfred behält Ihre Wahl, auf allen Telefonen gleich; eine Schaltfläche stellt die ursprünglichen Farben wieder her."
+          ],
+          "ou": "Oberfläche 3 › Menü › Allgemein › Die Farben"
+        }
+      }
+    },
+    {
       "version": "2.2.315",
       "date": "2026-12-23",
       "cartes": [
