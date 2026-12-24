@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.328",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les boîtiers se commandent dans l'Interface 3",
+          "pourquoi": "Tout se fait sans quitter l'Interface 3.",
+          "changements": [
+            "Chaque boîtier a ses boutons sur sa carte : tout arroser, tout arrêter, activer.",
+            "Les boîtiers trouvés sur le Wi-Fi se relient en bas de la page, avec leur clé.",
+            "« Relier un boîtier » ouvre ses réglages."
+          ],
+          "ou": "Boîtiers reliés › Mes boîtiers"
+        },
+        "en": {
+          "titre": "Boxes are controlled in Interface 3",
+          "pourquoi": "Everything is done without leaving Interface 3.",
+          "changements": [
+            "Each box has its buttons on its card: water all, stop all, turn on.",
+            "Boxes found on the Wi-Fi are linked at the bottom of the page, with their key.",
+            "“Link a box” opens its settings."
+          ],
+          "ou": "Linked boxes › My boxes"
+        },
+        "de": {
+          "titre": "Boxen werden in Oberfläche 3 gesteuert",
+          "pourquoi": "Alles geht, ohne Oberfläche 3 zu verlassen.",
+          "changements": [
+            "Jede Box hat ihre Tasten auf ihrer Karte: alles bewässern, alles stoppen, aktivieren.",
+            "Im WLAN gefundene Boxen werden unten auf der Seite mit ihrem Schlüssel verbunden.",
+            "„Box verbinden“ öffnet ihre Einstellungen."
+          ],
+          "ou": "Verbundene Boxen › Meine Boxen"
+        },
+        "es": {
+          "titre": "Las cajas se mandan desde la Interfaz 3",
+          "pourquoi": "Todo se hace sin salir de la Interfaz 3.",
+          "changements": [
+            "Cada caja tiene sus botones en su tarjeta: regar todo, parar todo, activar.",
+            "Las cajas encontradas en el Wi-Fi se enlazan abajo de la página, con su clave.",
+            "«Enlazar una caja» abre sus ajustes."
+          ],
+          "ou": "Cajas enlazadas › Mis cajas"
+        },
+        "it": {
+          "titre": "Le scatole si comandano dall'Interfaccia 3",
+          "pourquoi": "Tutto si fa senza lasciare l'Interfaccia 3.",
+          "changements": [
+            "Ogni scatola ha i suoi pulsanti sulla sua scheda: irriga tutto, ferma tutto, attiva.",
+            "Le scatole trovate sul Wi-Fi si collegano in fondo alla pagina, con la loro chiave.",
+            "«Collega una scatola» apre le sue impostazioni."
+          ],
+          "ou": "Scatole collegate › Le mie scatole"
+        }
+      }
+    },
+    {
       "version": "2.2.327",
       "date": "2026-12-24",
       "cartes": [
