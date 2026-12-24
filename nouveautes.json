@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.326",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plus de pages en double",
+          "pourquoi": "Une information ne doit se trouver qu'à un seul endroit.",
+          "changements": [
+            "Le menu et les modules ne mènent plus aux anciennes pages Zones, Eau, Climat, Météo et Appareils : tout est déjà dans l'Interface 3.",
+            "« Voir mes zones » ouvre les Réglages de l'Arrosage, une ligne par zone.",
+            "Le module d'une caméra de zone s'ouvre sur la page de sa zone."
+          ],
+          "ou": "Menu ☰ et chaque module"
+        },
+        "en": {
+          "titre": "No more duplicate pages",
+          "pourquoi": "Each piece of information should live in one place only.",
+          "changements": [
+            "The menu and modules no longer lead to the old Zones, Water, Climate, Weather and Devices pages: everything is already in Interface 3.",
+            "“See my zones” opens the Watering settings, one line per zone.",
+            "A zone camera's module opens on its zone page."
+          ],
+          "ou": "Menu ☰ and each module"
+        },
+        "de": {
+          "titre": "Keine doppelten Seiten mehr",
+          "pourquoi": "Jede Information gehört an genau einen Ort.",
+          "changements": [
+            "Menü und Module führen nicht mehr zu den alten Seiten Zonen, Wasser, Klima, Wetter und Geräte: alles ist schon in Oberfläche 3.",
+            "„Meine Zonen ansehen“ öffnet die Bewässerungs-Einstellungen, eine Zeile pro Zone.",
+            "Das Modul einer Zonenkamera öffnet sich auf der Seite seiner Zone."
+          ],
+          "ou": "Menü ☰ und jedes Modul"
+        },
+        "es": {
+          "titre": "Se acabaron las páginas repetidas",
+          "pourquoi": "Cada dato debe estar en un solo sitio.",
+          "changements": [
+            "El menú y los módulos ya no llevan a las antiguas páginas Zonas, Agua, Clima, Tiempo y Aparatos: todo está ya en la Interfaz 3.",
+            "«Ver mis zonas» abre los Ajustes del Riego, una línea por zona.",
+            "El módulo de una cámara de zona se abre en la página de su zona."
+          ],
+          "ou": "Menú ☰ y cada módulo"
+        },
+        "it": {
+          "titre": "Niente più pagine doppie",
+          "pourquoi": "Ogni informazione deve stare in un solo posto.",
+          "changements": [
+            "Il menu e i moduli non portano più alle vecchie pagine Zone, Acqua, Clima, Meteo e Apparecchi: è già tutto nell'Interfaccia 3.",
+            "«Vedi le mie zone» apre le Impostazioni dell'Irrigazione, una riga per zona.",
+            "Il modulo di una telecamera di zona si apre sulla pagina della sua zona."
+          ],
+          "ou": "Menu ☰ e ogni modulo"
+        }
+      }
+    },
+    {
       "version": "2.2.325",
       "date": "2026-12-24",
       "cartes": [
