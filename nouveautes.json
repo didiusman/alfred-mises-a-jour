@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.319",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Tous les réglages dans l'Interface 3, rangés en volets, avec trois modes",
+          "pourquoi": "Retrouver chaque réglage de l'Interface 2 sans le chercher, et éviter les fausses manipulations.",
+          "changements": [
+            "Chaque module a ses réglages en volets repliés, au plus 7 par page, chacun avec une phrase d'aide.",
+            "Trois modes : utilisateur, utilisateur avancé (code 1234) et administrateur (code 4321).",
+            "Un volet ne s'ouvre que quand on le touche : la page reste légère."
+          ],
+          "ou": "Interface 3 › Réglages › un module › Tous les réglages"
+        },
+        "en": {
+          "titre": "Every setting in Interface 3, in folding panels, with three modes",
+          "pourquoi": "Find each Interface 2 setting without searching, and avoid mistakes.",
+          "changements": [
+            "Each module has its settings in folded panels, at most 7 per page, each with a line of help.",
+            "Three modes: user, advanced user (code 1234) and administrator (code 4321).",
+            "A panel only opens when you touch it: the page stays light."
+          ],
+          "ou": "Interface 3 › Settings › a module › All settings"
+        },
+        "de": {
+          "titre": "Alle Einstellungen in Oberfläche 3, in Klappfeldern, mit drei Modi",
+          "pourquoi": "Jede Einstellung der Oberfläche 2 ohne Suchen finden und Fehlbedienungen vermeiden.",
+          "changements": [
+            "Jedes Modul hat seine Einstellungen in eingeklappten Feldern, höchstens 7 pro Seite, jedes mit einem Hilfesatz.",
+            "Drei Modi: Benutzer, fortgeschrittener Benutzer (Code 1234) und Administrator (Code 4321).",
+            "Ein Feld öffnet sich erst, wenn man es antippt: die Seite bleibt leicht."
+          ],
+          "ou": "Oberfläche 3 › Einstellungen › ein Modul › Alle Einstellungen"
+        },
+        "es": {
+          "titre": "Todos los ajustes en la Interfaz 3, en paneles plegables, con tres modos",
+          "pourquoi": "Encontrar cada ajuste de la Interfaz 2 sin buscarlo y evitar errores.",
+          "changements": [
+            "Cada módulo tiene sus ajustes en paneles plegados, como máximo 7 por página, cada uno con una frase de ayuda.",
+            "Tres modos: usuario, usuario avanzado (código 1234) y administrador (código 4321).",
+            "Un panel solo se abre cuando se toca: la página sigue ligera."
+          ],
+          "ou": "Interfaz 3 › Ajustes › un módulo › Todos los ajustes"
+        },
+        "it": {
+          "titre": "Tutte le impostazioni nell'Interfaccia 3, in pannelli richiudibili, con tre modalità",
+          "pourquoi": "Ritrovare ogni impostazione dell'Interfaccia 2 senza cercarla ed evitare errori.",
+          "changements": [
+            "Ogni modulo ha le sue impostazioni in pannelli chiusi, al massimo 7 per pagina, ognuno con una frase di aiuto.",
+            "Tre modalità: utente, utente avanzato (codice 1234) e amministratore (codice 4321).",
+            "Un pannello si apre solo quando lo si tocca: la pagina resta leggera."
+          ],
+          "ou": "Interfaccia 3 › Impostazioni › un modulo › Tutte le impostazioni"
+        }
+      }
+    },
+    {
       "version": "2.2.318",
       "date": "2026-12-24",
       "cartes": [
