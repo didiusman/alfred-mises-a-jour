@@ -1,6 +1,75 @@
 {
   "versions": [
     {
+      "version": "2.2.318",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'Interface 3 par défaut, les trois interfaces au choix, et le gel ne bloque plus une plante de la maison",
+          "pourquoi": "Un site plus gai, où l'on voit tout de suite ce qui ne va pas, et le droit de revenir à l'interface d'avant.",
+          "changements": [
+            "Alfred s'ouvre sur l'Interface 3. Les Interfaces 1 et 2 restent là : Réglages › « Les trois interfaces » pour choisir.",
+            "En haut de l'Interface 3, « Alfred » en grand, et le paysage de l'Interface 2 : le salut, le gel et sa mesure, la météo, ce qui ne va pas.",
+            "Une plante « À l'intérieur de la maison » n'est plus arrêtée quand il gèle dehors : seulement si le boîtier gèle.",
+            "Le bouton « Arroser » grisé dit qu'il gèle, ce qui gèle et sa température, et quand l'arrosage reprendra.",
+            "Les températures s'écrivent avec une virgule (3,6 °C), et la fumée du chapeau bouge aussi sur l'ordinateur."
+          ],
+          "ou": "Interface 3 › Tableau de bord ; Réglages › Général › Les trois interfaces"
+        },
+        "en": {
+          "titre": "Interface 3 by default, the three interfaces to choose from, and frost no longer blocks a plant in the house",
+          "pourquoi": "A brighter site, where you see straight away what is wrong, and the right to go back to the previous interface.",
+          "changements": [
+            "Alfred opens on Interface 3. Interfaces 1 and 2 stay there: Settings › \"The three interfaces\" to choose.",
+            "At the top of Interface 3, \"Alfred\" in big letters, and the landscape of Interface 2: the greeting, frost and its reading, the weather, what is wrong.",
+            "A plant set \"Inside the house\" is no longer stopped when it freezes outside: only if the box freezes.",
+            "The greyed-out \"Water\" button says it is freezing, what is freezing and its temperature, and when watering will resume.",
+            "Numbers are written the English way (3.6 °C), and the smoke from the hat also moves on a computer."
+          ],
+          "ou": "Interface 3 › Dashboard; Settings › General › The three interfaces"
+        },
+        "it": {
+          "titre": "L'Interfaccia 3 predefinita, le tre interfacce a scelta, e il gelo non blocca più una pianta di casa",
+          "pourquoi": "Un sito più allegro, dove si vede subito cosa non va, e il diritto di tornare all'interfaccia di prima.",
+          "changements": [
+            "Alfred si apre sull'Interfaccia 3. Le Interfacce 1 e 2 restano: Impostazioni › «Le tre interfacce» per scegliere.",
+            "In alto nell'Interfaccia 3, «Alfred» in grande, e il paesaggio dell'Interfaccia 2: il saluto, il gelo e la sua misura, il meteo, ciò che non va.",
+            "Una pianta «Dentro casa» non si ferma più quando gela fuori: solo se gela il box.",
+            "Il pulsante «Annaffia» grigio dice che gela, cosa gela e la sua temperatura, e quando l'irrigazione riprenderà.",
+            "Le temperature si scrivono con la virgola (3,6 °C), e il fumo del cappello si muove anche sul computer."
+          ],
+          "ou": "Interfaccia 3 › Cruscotto; Impostazioni › Generale › Le tre interfacce"
+        },
+        "es": {
+          "titre": "La Interfaz 3 por defecto, las tres interfaces a elegir, y la helada ya no bloquea una planta de casa",
+          "pourquoi": "Un sitio más alegre, donde se ve enseguida lo que no va bien, y el derecho a volver a la interfaz de antes.",
+          "changements": [
+            "Alfred se abre en la Interfaz 3. Las Interfaces 1 y 2 se quedan: Ajustes › «Las tres interfaces» para elegir.",
+            "Arriba en la Interfaz 3, «Alfred» en grande, y el paisaje de la Interfaz 2: el saludo, la helada y su medida, el tiempo, lo que no va bien.",
+            "Una planta «Dentro de casa» ya no se detiene cuando hiela fuera: solo si se hiela la caja.",
+            "El botón «Regar» gris dice que hiela, qué hiela y su temperatura, y cuándo volverá el riego.",
+            "Las temperaturas se escriben con coma (3,6 °C), y el humo del sombrero también se mueve en el ordenador."
+          ],
+          "ou": "Interfaz 3 › Panel; Ajustes › General › Las tres interfaces"
+        },
+        "de": {
+          "titre": "Oberfläche 3 als Standard, die drei Oberflächen zur Wahl, und Frost blockiert keine Pflanze im Haus mehr",
+          "pourquoi": "Eine fröhlichere Seite, auf der man sofort sieht, was nicht stimmt, und das Recht, zur vorigen Oberfläche zurückzukehren.",
+          "changements": [
+            "Alfred öffnet sich mit Oberfläche 3. Die Oberflächen 1 und 2 bleiben: Einstellungen › „Die drei Oberflächen“ zum Wählen.",
+            "Oben in Oberfläche 3 steht „Alfred“ groß, mit der Landschaft von Oberfläche 2: der Gruß, der Frost und sein Messwert, das Wetter, was nicht stimmt.",
+            "Eine Pflanze „Im Haus“ stoppt nicht mehr, wenn es draußen friert: nur, wenn das Gehäuse friert.",
+            "Die graue Schaltfläche „Gießen“ sagt, dass es friert, was friert und seine Temperatur, und wann das Gießen weitergeht.",
+            "Temperaturen stehen mit Komma (3,6 °C), und der Rauch des Huts bewegt sich auch am Computer."
+          ],
+          "ou": "Oberfläche 3 › Übersicht; Einstellungen › Allgemein › Die drei Oberflächen"
+        }
+      }
+    },
+    {
       "version": "2.2.317",
       "date": "2026-12-24",
       "cartes": [
