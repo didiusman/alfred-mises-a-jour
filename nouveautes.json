@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.327",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les prises et le journal dans l'Interface 3",
+          "pourquoi": "Tout se règle sans quitter l'Interface 3.",
+          "changements": [
+            "Chaque prise se règle sur place, sous sa carte ; « Ajouter une prise » aussi.",
+            "Nouvelle page « Le journal » : les erreurs des 6 derniers jours.",
+            "« Qui prévenir » ouvre directement le réglage des alertes."
+          ],
+          "ou": "Prises Wi-Fi › Allumer et éteindre ; Alertes › Le journal"
+        },
+        "en": {
+          "titre": "Plugs and the log in Interface 3",
+          "pourquoi": "Everything is set without leaving Interface 3.",
+          "changements": [
+            "Each plug is set up right under its card; “Add a plug” too.",
+            "New “The log” page: errors from the last 6 days.",
+            "“Who to notify” opens the alert settings directly."
+          ],
+          "ou": "Wi-Fi plugs › Switch on and off; Alerts › The log"
+        },
+        "de": {
+          "titre": "Steckdosen und Protokoll in Oberfläche 3",
+          "pourquoi": "Alles wird eingestellt, ohne Oberfläche 3 zu verlassen.",
+          "changements": [
+            "Jede Steckdose wird direkt unter ihrer Karte eingestellt; „Steckdose hinzufügen“ ebenso.",
+            "Neue Seite „Das Protokoll“: die Fehler der letzten 6 Tage.",
+            "„Wen benachrichtigen“ öffnet direkt die Alarm-Einstellungen."
+          ],
+          "ou": "WLAN-Steckdosen › Ein- und ausschalten; Alarme › Das Protokoll"
+        },
+        "es": {
+          "titre": "Los enchufes y el registro en la Interfaz 3",
+          "pourquoi": "Todo se ajusta sin salir de la Interfaz 3.",
+          "changements": [
+            "Cada enchufe se ajusta ahí mismo, bajo su tarjeta; «Añadir un enchufe» también.",
+            "Nueva página «El registro»: los errores de los últimos 6 días.",
+            "«A quién avisar» abre directamente el ajuste de las alertas."
+          ],
+          "ou": "Enchufes Wi-Fi › Encender y apagar; Alertas › El registro"
+        },
+        "it": {
+          "titre": "Le prese e il registro nell'Interfaccia 3",
+          "pourquoi": "Tutto si regola senza lasciare l'Interfaccia 3.",
+          "changements": [
+            "Ogni presa si regola sul posto, sotto la sua scheda; anche «Aggiungi una presa».",
+            "Nuova pagina «Il registro»: gli errori degli ultimi 6 giorni.",
+            "«Chi avvisare» apre direttamente le impostazioni degli avvisi."
+          ],
+          "ou": "Prese Wi-Fi › Accendere e spegnere; Avvisi › Il registro"
+        }
+      }
+    },
+    {
       "version": "2.2.326",
       "date": "2026-12-24",
       "cartes": [
