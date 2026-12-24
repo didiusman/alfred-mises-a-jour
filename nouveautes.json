@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.323",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un boîtier relié garde son nom quand Alfred redémarre",
+          "pourquoi": "Reconnaître tout de suite le boîtier qui ne répond pas, au lieu d'une adresse comme « 192.168.1.13 ».",
+          "changements": [
+            "Après un redémarrage d'Alfred, un boîtier qui n'a pas encore répondu garde son nom dans les pages.",
+            "Les alertes « … ne répond plus » disent aussi son nom."
+          ],
+          "ou": "Interface 3 › Boîtiers reliés › Mes boîtiers"
+        },
+        "en": {
+          "titre": "A linked box keeps its name when Alfred restarts",
+          "pourquoi": "Recognise right away the box that is not answering, instead of an address like \"192.168.1.13\".",
+          "changements": [
+            "After Alfred restarts, a box that has not answered yet keeps its name in the pages.",
+            "\"… is no longer answering\" alerts also give its name."
+          ],
+          "ou": "Interface 3 › Linked boxes › My boxes"
+        },
+        "de": {
+          "titre": "Ein verbundenes Gerät behält seinen Namen, wenn Alfred neu startet",
+          "pourquoi": "Das Gerät, das nicht antwortet, sofort erkennen, statt einer Adresse wie „192.168.1.13“.",
+          "changements": [
+            "Nach einem Neustart von Alfred behält ein Gerät, das noch nicht geantwortet hat, seinen Namen auf den Seiten.",
+            "Die Warnungen „… antwortet nicht mehr“ nennen ebenfalls seinen Namen."
+          ],
+          "ou": "Oberfläche 3 › Verbundene Geräte › Meine Geräte"
+        },
+        "es": {
+          "titre": "Una caja conectada conserva su nombre cuando Alfred se reinicia",
+          "pourquoi": "Reconocer enseguida la caja que no responde, en lugar de una dirección como «192.168.1.13».",
+          "changements": [
+            "Tras un reinicio de Alfred, una caja que aún no ha respondido conserva su nombre en las páginas.",
+            "Las alertas «… ya no responde» también dicen su nombre."
+          ],
+          "ou": "Interfaz 3 › Cajas conectadas › Mis cajas"
+        },
+        "it": {
+          "titre": "Una centralina collegata mantiene il suo nome quando Alfred si riavvia",
+          "pourquoi": "Riconoscere subito la centralina che non risponde, invece di un indirizzo come «192.168.1.13».",
+          "changements": [
+            "Dopo un riavvio di Alfred, una centralina che non ha ancora risposto mantiene il suo nome nelle pagine.",
+            "Anche gli avvisi «… non risponde più» dicono il suo nome."
+          ],
+          "ou": "Interfaccia 3 › Centraline collegate › Le mie centraline"
+        }
+      }
+    },
+    {
       "version": "2.2.322",
       "date": "2026-12-24",
       "cartes": [
