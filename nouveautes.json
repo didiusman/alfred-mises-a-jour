@@ -8,49 +8,59 @@
       ],
       "textes": {
         "fr": {
-          "titre": "Un boîtier relié garde son nom quand Alfred redémarre",
-          "pourquoi": "Reconnaître tout de suite le boîtier qui ne répond pas, au lieu d'une adresse comme « 192.168.1.13 ».",
+          "titre": "Chaque zone a sa page, l'humidité au même endroit, et les codes des modes au choix",
+          "pourquoi": "Régler une zone et son eau sans chercher, et voir toute l'humidité d'un coup.",
           "changements": [
-            "Après un redémarrage d'Alfred, un boîtier qui n'a pas encore répondu garde son nom dans les pages.",
-            "Les alertes « … ne répond plus » disent aussi son nom."
+            "Chaque zone a sa page dans l'Interface 3 : 7 volets (l'eau, l'arrosage, les plantes, le nom, l'engrais, le capteur, le module).",
+            "Une page « L'humidité » : la terre de chaque zone, l'air, et où se règle chaque chose.",
+            "Les voyants et « Mes sorties » sont dans l'Interface 3 ; des flèches rangent les volets dans votre ordre.",
+            "En mode administrateur, vous choisissez les codes des modes : Alfred les garde pour tous les téléphones."
           ],
-          "ou": "Interface 3 › Boîtiers reliés › Mes boîtiers"
+          "ou": "Interface 3 › Arrosage › une zone ; Climat › L'humidité ; Réglages › Changer de mode"
         },
         "en": {
-          "titre": "A linked box keeps its name when Alfred restarts",
-          "pourquoi": "Recognise right away the box that is not answering, instead of an address like \"192.168.1.13\".",
+          "titre": "Each zone has its page, all humidity in one place, and mode codes of your choice",
+          "pourquoi": "Set a zone and its water without searching, and see all the humidity at once.",
           "changements": [
-            "After Alfred restarts, a box that has not answered yet keeps its name in the pages.",
-            "\"… is no longer answering\" alerts also give its name."
+            "Each zone has its page in Interface 3: 7 panels (water, watering, plants, name, fertiliser, sensor, module).",
+            "A \"Humidity\" page: the soil of each zone, the air, and where each thing is set.",
+            "The lights and \"My outputs\" are in Interface 3; arrows put the panels in your order.",
+            "In administrator mode you choose the mode codes: Alfred keeps them for every phone."
           ],
-          "ou": "Interface 3 › Linked boxes › My boxes"
+          "ou": "Interface 3 › Watering › a zone; Climate › Humidity; Settings › Change mode"
         },
         "de": {
-          "titre": "Ein verbundenes Gerät behält seinen Namen, wenn Alfred neu startet",
-          "pourquoi": "Das Gerät, das nicht antwortet, sofort erkennen, statt einer Adresse wie „192.168.1.13“.",
+          "titre": "Jede Zone hat ihre Seite, die ganze Feuchte an einem Ort, und Moduscodes nach Wahl",
+          "pourquoi": "Eine Zone und ihr Wasser ohne Suchen einstellen und die ganze Feuchte auf einen Blick sehen.",
           "changements": [
-            "Nach einem Neustart von Alfred behält ein Gerät, das noch nicht geantwortet hat, seinen Namen auf den Seiten.",
-            "Die Warnungen „… antwortet nicht mehr“ nennen ebenfalls seinen Namen."
+            "Jede Zone hat ihre Seite in Oberfläche 3: 7 Felder (Wasser, Bewässerung, Pflanzen, Name, Dünger, Sensor, Modul).",
+            "Eine Seite „Die Feuchte“: der Boden jeder Zone, die Luft und wo was eingestellt wird.",
+            "Die Lampen und „Meine Ausgänge“ sind in Oberfläche 3; Pfeile ordnen die Felder nach Ihrem Wunsch.",
+            "Im Administratormodus wählen Sie die Moduscodes: Alfred speichert sie für alle Telefone."
           ],
-          "ou": "Oberfläche 3 › Verbundene Geräte › Meine Geräte"
+          "ou": "Oberfläche 3 › Bewässerung › eine Zone; Klima › Die Feuchte; Einstellungen › Modus wechseln"
         },
         "es": {
-          "titre": "Una caja conectada conserva su nombre cuando Alfred se reinicia",
-          "pourquoi": "Reconocer enseguida la caja que no responde, en lugar de una dirección como «192.168.1.13».",
+          "titre": "Cada zona tiene su página, toda la humedad en un sitio y códigos de modo a elegir",
+          "pourquoi": "Ajustar una zona y su agua sin buscar, y ver toda la humedad de un vistazo.",
           "changements": [
-            "Tras un reinicio de Alfred, una caja que aún no ha respondido conserva su nombre en las páginas.",
-            "Las alertas «… ya no responde» también dicen su nombre."
+            "Cada zona tiene su página en la Interfaz 3: 7 paneles (agua, riego, plantas, nombre, abono, sensor, módulo).",
+            "Una página «La humedad»: la tierra de cada zona, el aire y dónde se ajusta cada cosa.",
+            "Los pilotos y «Mis salidas» están en la Interfaz 3; unas flechas ordenan los paneles a su gusto.",
+            "En modo administrador elige los códigos de los modos: Alfred los guarda para todos los teléfonos."
           ],
-          "ou": "Interfaz 3 › Cajas conectadas › Mis cajas"
+          "ou": "Interfaz 3 › Riego › una zona; Clima › La humedad; Ajustes › Cambiar de modo"
         },
         "it": {
-          "titre": "Una centralina collegata mantiene il suo nome quando Alfred si riavvia",
-          "pourquoi": "Riconoscere subito la centralina che non risponde, invece di un indirizzo come «192.168.1.13».",
+          "titre": "Ogni zona ha la sua pagina, tutta l'umidità in un posto e codici delle modalità a scelta",
+          "pourquoi": "Regolare una zona e la sua acqua senza cercare, e vedere tutta l'umidità in un colpo.",
           "changements": [
-            "Dopo un riavvio di Alfred, una centralina che non ha ancora risposto mantiene il suo nome nelle pagine.",
-            "Anche gli avvisi «… non risponde più» dicono il suo nome."
+            "Ogni zona ha la sua pagina nell'Interfaccia 3: 7 pannelli (acqua, irrigazione, piante, nome, concime, sensore, modulo).",
+            "Una pagina «L'umidità»: la terra di ogni zona, l'aria e dove si regola ogni cosa.",
+            "Le spie e «Le mie uscite» sono nell'Interfaccia 3; delle frecce mettono i pannelli nel vostro ordine.",
+            "In modalità amministratore scegliete i codici delle modalità: Alfred li conserva per tutti i telefoni."
           ],
-          "ou": "Interfaccia 3 › Centraline collegate › Le mie centraline"
+          "ou": "Interfaccia 3 › Irrigazione › una zona; Clima › L'umidità; Impostazioni › Cambia modalità"
         }
       }
     },
