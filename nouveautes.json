@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.325",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une seule interface : la 3",
+          "pourquoi": "Plus simple : tout le monde voit le même site, sans se demander lequel choisir.",
+          "changements": [
+            "Alfred s'ouvre toujours sur l'Interface 3, même après un redémarrage.",
+            "Le choix « Les trois interfaces » et « Changer d'interface » disparaissent.",
+            "Les anciens sites restent cachés, en secours, si l'Interface 3 ne s'affichait pas."
+          ],
+          "ou": "Partout : l'Interface 3"
+        },
+        "en": {
+          "titre": "One interface only: number 3",
+          "pourquoi": "Simpler: everyone sees the same site, without wondering which to choose.",
+          "changements": [
+            "Alfred always opens on Interface 3, even after a restart.",
+            "\"The three interfaces\" and \"Change interface\" are gone.",
+            "The old sites stay hidden, as a backup, in case Interface 3 does not display."
+          ],
+          "ou": "Everywhere: Interface 3"
+        },
+        "de": {
+          "titre": "Nur noch eine Oberfläche: die 3",
+          "pourquoi": "Einfacher: alle sehen dieselbe Seite, ohne sich fragen zu müssen, welche.",
+          "changements": [
+            "Alfred öffnet immer Oberfläche 3, auch nach einem Neustart.",
+            "„Die drei Oberflächen“ und „Oberfläche wechseln“ verschwinden.",
+            "Die alten Seiten bleiben versteckt als Reserve, falls Oberfläche 3 nicht angezeigt wird."
+          ],
+          "ou": "Überall: Oberfläche 3"
+        },
+        "es": {
+          "titre": "Una sola interfaz: la 3",
+          "pourquoi": "Más sencillo: todos ven el mismo sitio, sin preguntarse cuál elegir.",
+          "changements": [
+            "Alfred siempre se abre en la Interfaz 3, incluso tras un reinicio.",
+            "Desaparecen «Las tres interfaces» y «Cambiar de interfaz».",
+            "Los sitios antiguos quedan ocultos, de reserva, por si la Interfaz 3 no se muestra."
+          ],
+          "ou": "En todas partes: la Interfaz 3"
+        },
+        "it": {
+          "titre": "Una sola interfaccia: la 3",
+          "pourquoi": "Più semplice: tutti vedono lo stesso sito, senza chiedersi quale scegliere.",
+          "changements": [
+            "Alfred si apre sempre sull'Interfaccia 3, anche dopo un riavvio.",
+            "Spariscono «Le tre interfacce» e «Cambia interfaccia».",
+            "I vecchi siti restano nascosti, di riserva, se l'Interfaccia 3 non si visualizzasse."
+          ],
+          "ou": "Ovunque: l'Interfaccia 3"
+        }
+      }
+    },
+    {
       "version": "2.2.324",
       "date": "2026-12-24",
       "cartes": [
