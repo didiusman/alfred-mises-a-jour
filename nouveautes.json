@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.329",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le banc d'essai dans l'Interface 3",
+          "pourquoi": "Essayer chaque appareil sans quitter l'Interface 3.",
+          "changements": [
+            "Nouvelle page « Le banc d'essai » : tester chaque appareil de la centrale et voir sa courbe.",
+            "L'historique des tensions depuis le démarrage de la centrale, sur la même page.",
+            "Chaque bouton du banc a sa bulle d'aide."
+          ],
+          "ou": "Électricité › Le banc d'essai"
+        },
+        "en": {
+          "titre": "The test bench in Interface 3",
+          "pourquoi": "Test each device without leaving Interface 3.",
+          "changements": [
+            "New “The test bench” page: test each device of the control unit and see its curve.",
+            "The voltage history since the control unit started, on the same page.",
+            "Each bench button has its help bubble."
+          ],
+          "ou": "Electricity › The test bench"
+        },
+        "de": {
+          "titre": "Der Prüfstand in Oberfläche 3",
+          "pourquoi": "Jedes Gerät testen, ohne Oberfläche 3 zu verlassen.",
+          "changements": [
+            "Neue Seite „Der Prüfstand“: jedes Gerät der Zentrale testen und seine Kurve sehen.",
+            "Der Spannungsverlauf seit dem Start der Zentrale, auf derselben Seite.",
+            "Jede Taste des Prüfstands hat ihre Hilfeblase."
+          ],
+          "ou": "Strom › Der Prüfstand"
+        },
+        "es": {
+          "titre": "El banco de pruebas en la Interfaz 3",
+          "pourquoi": "Probar cada aparato sin salir de la Interfaz 3.",
+          "changements": [
+            "Nueva página «El banco de pruebas»: probar cada aparato de la central y ver su curva.",
+            "El historial de tensiones desde el arranque de la central, en la misma página.",
+            "Cada botón del banco tiene su burbuja de ayuda."
+          ],
+          "ou": "Electricidad › El banco de pruebas"
+        },
+        "it": {
+          "titre": "Il banco di prova nell'Interfaccia 3",
+          "pourquoi": "Provare ogni apparecchio senza lasciare l'Interfaccia 3.",
+          "changements": [
+            "Nuova pagina «Il banco di prova»: provare ogni apparecchio della centralina e vederne la curva.",
+            "Lo storico delle tensioni dall'avvio della centralina, nella stessa pagina.",
+            "Ogni pulsante del banco ha la sua bolla d'aiuto."
+          ],
+          "ou": "Elettricità › Il banco di prova"
+        }
+      }
+    },
+    {
       "version": "2.2.328",
       "date": "2026-12-24",
       "cartes": [
