@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.320",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "« Mes boîtiers » dans l'Interface 3 : chaque boîtier d'un coup d'œil",
+          "pourquoi": "Voir tout de suite si vos boîtiers répondent, et lequel ne répond plus.",
+          "changements": [
+            "Une phrase en grand dit si vos boîtiers répondent, en vert, ou combien ne répondent plus, en rouge.",
+            "Une carte par boîtier, dans sa couleur : son état, ses zones avec leur humidité, et « Ouvrir sa page ».",
+            "Ceux qui ne répondent pas sont en premier ; ceux trouvés sur le Wi-Fi d'Alfred se relient d'un appui."
+          ],
+          "ou": "Interface 3 › Boîtiers reliés › Mes boîtiers"
+        },
+        "en": {
+          "titre": "\"My boxes\" in Interface 3: each box at a glance",
+          "pourquoi": "See right away whether your boxes answer, and which one no longer does.",
+          "changements": [
+            "A large sentence says whether your boxes answer, in green, or how many no longer answer, in red.",
+            "One card per box, in its colour: its state, its zones with their moisture, and \"Open its page\".",
+            "Those not answering come first; boxes found on Alfred's Wi-Fi are linked with one tap."
+          ],
+          "ou": "Interface 3 › Linked boxes › My boxes"
+        },
+        "de": {
+          "titre": "„Meine Geräte“ in Oberfläche 3: jedes Gerät auf einen Blick",
+          "pourquoi": "Sofort sehen, ob Ihre Geräte antworten und welches nicht mehr antwortet.",
+          "changements": [
+            "Ein großer Satz sagt, ob Ihre Geräte antworten, in Grün, oder wie viele nicht mehr antworten, in Rot.",
+            "Eine Karte pro Gerät, in seiner Farbe: sein Zustand, seine Zonen mit ihrer Feuchte und „Seine Seite öffnen“.",
+            "Geräte, die nicht antworten, stehen zuerst; im WLAN von Alfred gefundene Geräte verbinden Sie mit einem Tippen."
+          ],
+          "ou": "Oberfläche 3 › Verbundene Geräte › Meine Geräte"
+        },
+        "es": {
+          "titre": "«Mis cajas» en la Interfaz 3: cada caja de un vistazo",
+          "pourquoi": "Ver enseguida si sus cajas responden, y cuál ya no responde.",
+          "changements": [
+            "Una frase grande dice si sus cajas responden, en verde, o cuántas ya no responden, en rojo.",
+            "Una tarjeta por caja, en su color: su estado, sus zonas con su humedad, y «Abrir su página».",
+            "Las que no responden van primero; las encontradas en el Wi-Fi de Alfred se conectan con un toque."
+          ],
+          "ou": "Interfaz 3 › Cajas conectadas › Mis cajas"
+        },
+        "it": {
+          "titre": "«Le mie centraline» nell'Interfaccia 3: ogni centralina a colpo d'occhio",
+          "pourquoi": "Vedere subito se le vostre centraline rispondono, e quale non risponde più.",
+          "changements": [
+            "Una frase grande dice se le vostre centraline rispondono, in verde, o quante non rispondono più, in rosso.",
+            "Una scheda per centralina, nel suo colore: il suo stato, le sue zone con la loro umidità, e «Apri la sua pagina».",
+            "Quelle che non rispondono vengono per prime; quelle trovate sul Wi-Fi di Alfred si collegano con un tocco."
+          ],
+          "ou": "Interfaccia 3 › Centraline collegate › Le mie centraline"
+        }
+      }
+    },
+    {
       "version": "2.2.319",
       "date": "2026-12-24",
       "cartes": [
