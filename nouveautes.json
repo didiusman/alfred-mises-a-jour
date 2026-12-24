@@ -1,6 +1,120 @@
 {
   "versions": [
     {
+      "version": "2.2.322",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "« Les mises à jour » dans l'Interface 3 : à jour ou pas, d'un coup d'œil",
+          "pourquoi": "Savoir tout de suite si Alfred et vos appareils sont à jour, et ce que change une nouvelle version avant de l'installer.",
+          "changements": [
+            "Une phrase en grand dit si tout est à jour, si une nouvelle version est prête, ou où en est l'installation.",
+            "« Ce qui change » explique la nouvelle version en mots simples ; « Installer » demande de confirmer.",
+            "La version d'Alfred, de la centrale, de vos boîtiers et de vos modules de zone, sur une seule liste."
+          ],
+          "ou": "Interface 3 › menu › Général › Les mises à jour"
+        },
+        "en": {
+          "titre": "\"Updates\" in Interface 3: up to date or not, at a glance",
+          "pourquoi": "Know right away whether Alfred and your devices are up to date, and what a new version changes before installing it.",
+          "changements": [
+            "A large sentence says whether everything is up to date, whether a new version is ready, or how the installation is going.",
+            "\"What changes\" explains the new version in plain words; \"Install\" asks you to confirm.",
+            "The version of Alfred, the control unit, your boxes and your zone modules, in a single list."
+          ],
+          "ou": "Interface 3 › menu › General › Updates"
+        },
+        "de": {
+          "titre": "„Die Updates“ in Oberfläche 3: aktuell oder nicht, auf einen Blick",
+          "pourquoi": "Sofort wissen, ob Alfred und Ihre Geräte aktuell sind, und was eine neue Version ändert, bevor Sie sie installieren.",
+          "changements": [
+            "Ein großer Satz sagt, ob alles aktuell ist, ob eine neue Version bereitsteht oder wie weit die Installation ist.",
+            "„Was sich ändert“ erklärt die neue Version in einfachen Worten; „Installieren“ fragt nach einer Bestätigung.",
+            "Die Version von Alfred, der Zentrale, Ihrer Geräte und Ihrer Zonenmodule in einer einzigen Liste."
+          ],
+          "ou": "Oberfläche 3 › Menü › Allgemein › Die Updates"
+        },
+        "es": {
+          "titre": "«Las actualizaciones» en la Interfaz 3: al día o no, de un vistazo",
+          "pourquoi": "Saber enseguida si Alfred y sus aparatos están al día, y qué cambia una nueva versión antes de instalarla.",
+          "changements": [
+            "Una frase grande dice si todo está al día, si hay una nueva versión lista, o cómo va la instalación.",
+            "«Qué cambia» explica la nueva versión con palabras sencillas; «Instalar» pide confirmar.",
+            "La versión de Alfred, de la central, de sus cajas y de sus módulos de zona, en una sola lista."
+          ],
+          "ou": "Interfaz 3 › menú › General › Las actualizaciones"
+        },
+        "it": {
+          "titre": "«Gli aggiornamenti» nell'Interfaccia 3: aggiornato o no, a colpo d'occhio",
+          "pourquoi": "Sapere subito se Alfred e i vostri apparecchi sono aggiornati, e cosa cambia una nuova versione prima di installarla.",
+          "changements": [
+            "Una frase grande dice se tutto è aggiornato, se una nuova versione è pronta, o a che punto è l'installazione.",
+            "«Cosa cambia» spiega la nuova versione in parole semplici; «Installa» chiede di confermare.",
+            "La versione di Alfred, della centralina, delle vostre centraline collegate e dei vostri moduli di zona, in un solo elenco."
+          ],
+          "ou": "Interfaccia 3 › menu › Generale › Gli aggiornamenti"
+        }
+      }
+    },
+    {
+      "version": "2.2.321",
+      "date": "2026-12-24",
+      "cartes": [
+        "jardinc5",
+        "jardins3"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'Interface 3 arrive sur Alfred Jardin",
+          "pourquoi": "Avoir le même tableau de bord en couleurs que sur Alfred Central.",
+          "changements": [
+            "L'Interface 3 se choisit maintenant sur Alfred Jardin, et s'ouvre toute seule sur un boîtier neuf.",
+            "Si vous aviez déjà choisi une autre interface, elle reste : changez quand vous voulez."
+          ],
+          "ou": "Réglages › Les trois interfaces"
+        },
+        "en": {
+          "titre": "Interface 3 comes to Alfred Garden",
+          "pourquoi": "Have the same colourful dashboard as on Alfred Central.",
+          "changements": [
+            "Interface 3 can now be chosen on Alfred Garden, and opens by itself on a new box.",
+            "If you had already chosen another interface, it stays: change whenever you like."
+          ],
+          "ou": "Settings › The three interfaces"
+        },
+        "de": {
+          "titre": "Oberfläche 3 kommt zu Alfred Jardin",
+          "pourquoi": "Das gleiche farbige Dashboard wie bei Alfred Central.",
+          "changements": [
+            "Oberfläche 3 lässt sich jetzt auf Alfred Jardin wählen und öffnet sich auf einem neuen Gerät von selbst.",
+            "Haben Sie schon eine andere Oberfläche gewählt, bleibt sie: Wechseln Sie, wann Sie möchten."
+          ],
+          "ou": "Einstellungen › Die drei Oberflächen"
+        },
+        "es": {
+          "titre": "La Interfaz 3 llega a Alfred Jardín",
+          "pourquoi": "Tener el mismo panel en colores que en Alfred Central.",
+          "changements": [
+            "La Interfaz 3 ya se puede elegir en Alfred Jardín, y se abre sola en una caja nueva.",
+            "Si ya había elegido otra interfaz, se queda: cambie cuando quiera."
+          ],
+          "ou": "Ajustes › Las tres interfaces"
+        },
+        "it": {
+          "titre": "L'Interfaccia 3 arriva su Alfred Giardino",
+          "pourquoi": "Avere lo stesso cruscotto a colori di Alfred Centrale.",
+          "changements": [
+            "L'Interfaccia 3 ora si può scegliere su Alfred Giardino e si apre da sola su un box nuovo.",
+            "Se avevate già scelto un'altra interfaccia, resta: cambiate quando volete."
+          ],
+          "ou": "Impostazioni › Le tre interfacce"
+        }
+      }
+    },
+    {
       "version": "2.2.320",
       "date": "2026-12-24",
       "cartes": [
