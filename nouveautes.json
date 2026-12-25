@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.337",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'Interface 3 est complète",
+          "pourquoi": "Une seule interface, claire, où toutes les pages se ressemblent.",
+          "changements": [
+            "Personnaliser et l'Aide ont leur page dans l'Interface 3.",
+            "Les réglages d'Alfred sont dans Réglages › Général.",
+            "Les boutons « régler » ouvrent directement le bon volet."
+          ],
+          "ou": "Menu › Personnaliser ; Menu › Aide et guides ; Réglages"
+        },
+        "en": {
+          "titre": "Interface 3 is complete",
+          "pourquoi": "A single clear interface where all pages look alike.",
+          "changements": [
+            "Customise and Help have their page in Interface 3.",
+            "Alfred's settings are in Settings › General.",
+            "“Set” buttons open the right panel directly."
+          ],
+          "ou": "Menu › Customise; Menu › Help and guides; Settings"
+        },
+        "de": {
+          "titre": "Oberfläche 3 ist vollständig",
+          "pourquoi": "Eine einzige klare Oberfläche, deren Seiten sich ähneln.",
+          "changements": [
+            "Anpassen und Hilfe haben ihre Seite in Oberfläche 3.",
+            "Alfreds Einstellungen sind unter Einstellungen › Allgemein.",
+            "Die Tasten „Einstellen“ öffnen direkt den richtigen Bereich."
+          ],
+          "ou": "Menü › Anpassen; Menü › Hilfe und Anleitungen; Einstellungen"
+        },
+        "es": {
+          "titre": "La Interfaz 3 está completa",
+          "pourquoi": "Una sola interfaz clara, donde todas las páginas se parecen.",
+          "changements": [
+            "Personalizar y Ayuda tienen su página en la Interfaz 3.",
+            "Los ajustes de Alfred están en Ajustes › General.",
+            "Los botones «ajustar» abren directamente el panel correcto."
+          ],
+          "ou": "Menú › Personalizar; Menú › Ayuda y guías; Ajustes"
+        },
+        "it": {
+          "titre": "L'Interfaccia 3 è completa",
+          "pourquoi": "Un'unica interfaccia chiara, con tutte le pagine simili.",
+          "changements": [
+            "Personalizza e Aiuto hanno la loro pagina nell'Interfaccia 3.",
+            "Le impostazioni di Alfred sono in Impostazioni › Generale.",
+            "I pulsanti «regola» aprono direttamente il pannello giusto."
+          ],
+          "ou": "Menu › Personalizza; Menu › Aiuto e guide; Impostazioni"
+        }
+      }
+    },
+    {
       "version": "2.2.336",
       "date": "2026-12-24",
       "cartes": [
