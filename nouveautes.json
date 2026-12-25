@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.350",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Réinitialiser, et fausse alerte corrigée",
+          "pourquoi": "Alfred disait à tort que ses réglages n'étaient pas enregistrés.",
+          "changements": [
+            "Le message « mémoire des réglages pleine » ne s'affiche plus sans raison. Vos réglages étaient bien enregistrés.",
+            "Le bouton « Réinitialiser (RESET) » est de retour sur le tableau de bord : il efface l'erreur en cours, pas vos réglages."
+          ],
+          "ou": "Réglages, dans tous les modules"
+        },
+        "en": {
+          "titre": "Reset button, and false warning fixed",
+          "pourquoi": "Alfred wrongly said that its settings were not saved.",
+          "changements": [
+            "The “settings memory full” message no longer appears without reason. Your settings had been saved.",
+            "The “Reset” button is back on the dashboard: it clears the current error, not your settings."
+          ],
+          "ou": "Settings, in every module"
+        },
+        "de": {
+          "titre": "Zurücksetzen, und falsche Meldung behoben",
+          "pourquoi": "Alfred meldete zu Unrecht, dass seine Einstellungen nicht gespeichert wurden.",
+          "changements": [
+            "Die Meldung „Einstellungsspeicher voll“ erscheint nicht mehr ohne Grund. Ihre Einstellungen waren gespeichert.",
+            "Die Taste „Zurücksetzen (RESET)“ ist wieder in der Übersicht: Sie löscht den aktuellen Fehler, nicht Ihre Einstellungen."
+          ],
+          "ou": "Einstellungen, in allen Modulen"
+        },
+        "es": {
+          "titre": "Reiniciar, y falso aviso corregido",
+          "pourquoi": "Alfred decía por error que sus ajustes no se guardaban.",
+          "changements": [
+            "El mensaje «memoria de ajustes llena» ya no aparece sin motivo. Sus ajustes sí se habían guardado.",
+            "El botón «Reiniciar (RESET)» vuelve al panel: borra el error actual, no sus ajustes."
+          ],
+          "ou": "Ajustes, en todos los módulos"
+        },
+        "it": {
+          "titre": "Reimpostare, e falso avviso corretto",
+          "pourquoi": "Alfred diceva per errore che le impostazioni non erano salvate.",
+          "changements": [
+            "Il messaggio «memoria delle impostazioni piena» non appare più senza motivo. Le impostazioni erano state salvate.",
+            "Il pulsante «Reimpostare (RESET)» è di nuovo nel cruscotto: cancella l'errore in corso, non le impostazioni."
+          ],
+          "ou": "Impostazioni, in tutti i moduli"
+        }
+      }
+    },
+    {
       "version": "2.2.340",
       "date": "2026-12-24",
       "cartes": [
