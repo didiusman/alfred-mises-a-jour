@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.340",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La loupe est de retour",
+          "pourquoi": "Pour trouver un réglage ou une page en tapant un mot.",
+          "changements": [
+            "La loupe, en haut à droite de chaque page : elle ouvre la bonne page, au bon endroit.",
+            "« Choisir une autre version » a son nouveau dessin.",
+            "Les seuils de pluie, de gel et de vent sont dans les réglages de la météo (mode avancé)."
+          ],
+          "ou": "En haut à droite ; Les mises à jour ; Réglages › Météo"
+        },
+        "en": {
+          "titre": "The search is back",
+          "pourquoi": "To find a setting or a page by typing a word.",
+          "changements": [
+            "The magnifying glass, top right of every page: it opens the right page at the right place.",
+            "“Choose another version” has its new design.",
+            "The rain, frost and wind thresholds are in the weather settings (advanced mode)."
+          ],
+          "ou": "Top right; Updates; Settings › Weather"
+        },
+        "de": {
+          "titre": "Die Suche ist zurück",
+          "pourquoi": "Um eine Einstellung oder Seite mit einem Wort zu finden.",
+          "changements": [
+            "Die Lupe oben rechts auf jeder Seite: Sie öffnet die richtige Seite an der richtigen Stelle.",
+            "„Eine andere Version wählen“ hat ein neues Aussehen.",
+            "Die Schwellen für Regen, Frost und Wind sind in den Wettereinstellungen (erweiterter Modus)."
+          ],
+          "ou": "Oben rechts; Updates; Einstellungen › Wetter"
+        },
+        "es": {
+          "titre": "Vuelve la lupa",
+          "pourquoi": "Para encontrar un ajuste o una página escribiendo una palabra.",
+          "changements": [
+            "La lupa, arriba a la derecha de cada página: abre la página correcta en el lugar correcto.",
+            "«Elegir otra versión» tiene su nuevo diseño.",
+            "Los umbrales de lluvia, helada y viento están en los ajustes del tiempo (modo avanzado)."
+          ],
+          "ou": "Arriba a la derecha; Actualizaciones; Ajustes › Tiempo"
+        },
+        "it": {
+          "titre": "La lente è tornata",
+          "pourquoi": "Per trovare un'impostazione o una pagina scrivendo una parola.",
+          "changements": [
+            "La lente, in alto a destra in ogni pagina: apre la pagina giusta nel punto giusto.",
+            "«Scegliere un'altra versione» ha il suo nuovo aspetto.",
+            "Le soglie di pioggia, gelo e vento sono nelle impostazioni del meteo (modalità avanzata)."
+          ],
+          "ou": "In alto a destra; Aggiornamenti; Impostazioni › Meteo"
+        }
+      }
+    },
+    {
       "version": "2.2.339",
       "date": "2026-12-24",
       "cartes": [
