@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.333",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une caméra pour plusieurs zones",
+          "pourquoi": "Une caméra grand angle filme souvent plusieurs zones à la fois.",
+          "changements": [
+            "La page de chaque zone montre les carrés que chaque caméra lui donne, avec leurs réglages.",
+            "Un carré dessiné sur la page d'une zone lui est donné tout de suite.",
+            "L'écran clair ou foncé se règle maintenant dans Personnaliser."
+          ],
+          "ou": "Une zone › Les plantes ; Personnaliser"
+        },
+        "en": {
+          "titre": "One camera for several zones",
+          "pourquoi": "A wide-angle camera often films several zones at once.",
+          "changements": [
+            "Each zone's page shows the squares every camera gives it, with their settings.",
+            "A square drawn on a zone's page is given to it at once.",
+            "Light or dark screen is now set in Customise."
+          ],
+          "ou": "A zone › The plants; Customise"
+        },
+        "de": {
+          "titre": "Eine Kamera für mehrere Zonen",
+          "pourquoi": "Eine Weitwinkelkamera filmt oft mehrere Zonen zugleich.",
+          "changements": [
+            "Die Seite jeder Zone zeigt die Quadrate, die jede Kamera ihr zuteilt, mit ihren Einstellungen.",
+            "Ein auf der Seite einer Zone gezeichnetes Quadrat gehört sofort zu ihr.",
+            "Heller oder dunkler Bildschirm wird jetzt unter Anpassen eingestellt."
+          ],
+          "ou": "Eine Zone › Die Pflanzen; Anpassen"
+        },
+        "es": {
+          "titre": "Una cámara para varias zonas",
+          "pourquoi": "Una cámara gran angular suele filmar varias zonas a la vez.",
+          "changements": [
+            "La página de cada zona muestra los cuadros que cada cámara le asigna, con sus ajustes.",
+            "Un cuadro dibujado en la página de una zona se le asigna enseguida.",
+            "La pantalla clara u oscura se ajusta ahora en Personalizar."
+          ],
+          "ou": "Una zona › Las plantas; Personalizar"
+        },
+        "it": {
+          "titre": "Una telecamera per più zone",
+          "pourquoi": "Una telecamera grandangolare riprende spesso più zone insieme.",
+          "changements": [
+            "La pagina di ogni zona mostra i riquadri che ogni telecamera le assegna, con le impostazioni.",
+            "Un riquadro disegnato sulla pagina di una zona le è assegnato subito.",
+            "Lo schermo chiaro o scuro si regola ora in Personalizza."
+          ],
+          "ou": "Una zona › Le piante; Personalizza"
+        }
+      }
+    },
+    {
       "version": "2.2.332",
       "date": "2026-12-24",
       "cartes": [
