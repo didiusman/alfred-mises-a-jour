@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.351",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Tous les boutons de l'Interface 2 sont dans la 3",
+          "pourquoi": "Didier voulait être sûr de n'avoir perdu aucun bouton.",
+          "changements": [
+            "Vos favoris sont dans le menu : touchez l'étoile d'une zone, d'une plante ou d'un volet ouvert pour l'y mettre.",
+            "Les plantes d'une zone se cochent dans la liste d'Alfred, 4 au plus, sans quitter l'Interface 3.",
+            "« Arrêter la marche forcée » apparaît sur le tableau de bord quand toutes les zones arrosent.",
+            "Un ancien lien ouvre toujours la nouvelle page."
+          ],
+          "ou": "Menu, et page d'une zone › Les plantes"
+        },
+        "en": {
+          "titre": "Every Interface 2 button is in Interface 3",
+          "pourquoi": "Didier wanted to be sure no button had been lost.",
+          "changements": [
+            "Your favourites are in the menu: touch the star of a zone, a plant or an open section to put it there.",
+            "The plants of a zone are ticked in Alfred's list, 4 at most, without leaving Interface 3.",
+            "“Stop” appears on the dashboard when every zone is watering.",
+            "An old link always opens the new page."
+          ],
+          "ou": "Menu, and a zone's page › Plants"
+        },
+        "de": {
+          "titre": "Alle Tasten der Oberfläche 2 sind in der 3",
+          "pourquoi": "Didier wollte sicher sein, dass keine Taste verloren ging.",
+          "changements": [
+            "Ihre Favoriten sind im Menü: Berühren Sie den Stern einer Zone, einer Pflanze oder eines offenen Bereichs.",
+            "Die Pflanzen einer Zone werden in Alfreds Liste angekreuzt, höchstens 4, ohne die Oberfläche 3 zu verlassen.",
+            "Die Taste zum Stoppen erscheint in der Übersicht, wenn alle Zonen bewässert werden.",
+            "Ein alter Link öffnet immer die neue Seite."
+          ],
+          "ou": "Menü, und Seite einer Zone › Pflanzen"
+        },
+        "es": {
+          "titre": "Todos los botones de la Interfaz 2 están en la 3",
+          "pourquoi": "Didier quería estar seguro de no haber perdido ningún botón.",
+          "changements": [
+            "Sus favoritos están en el menú: toque la estrella de una zona, una planta o una sección abierta para ponerla allí.",
+            "Las plantas de una zona se marcan en la lista de Alfred, 4 como máximo, sin salir de la Interfaz 3.",
+            "El botón para parar aparece en el panel cuando riegan todas las zonas.",
+            "Un enlace antiguo siempre abre la página nueva."
+          ],
+          "ou": "Menú, y página de una zona › Las plantas"
+        },
+        "it": {
+          "titre": "Tutti i pulsanti dell'Interfaccia 2 sono nella 3",
+          "pourquoi": "Didier voleva essere sicuro di non aver perso alcun pulsante.",
+          "changements": [
+            "I suoi preferiti sono nel menu: tocchi la stella di una zona, di una pianta o di una sezione aperta per metterla lì.",
+            "Le piante di una zona si spuntano nell'elenco di Alfred, 4 al massimo, senza lasciare l'Interfaccia 3.",
+            "Il pulsante per fermare appare nel pannello quando irrigano tutte le zone.",
+            "Un vecchio collegamento apre sempre la nuova pagina."
+          ],
+          "ou": "Menu, e pagina di una zona › Le piante"
+        }
+      }
+    },
+    {
       "version": "2.2.350",
       "date": "2026-12-24",
       "cartes": [
