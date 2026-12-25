@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.330",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Mes plantes, en volets",
+          "pourquoi": "Moins de choses à la fois sur la page.",
+          "changements": [
+            "Chercher une plante en haut de la page.",
+            "Les plantes rangées en volets : le potager, le jardin, la maison, mes plantes à moi.",
+            "En mode avancé : la liste d'Alfred et les noms qu'il ne connaissait pas."
+          ],
+          "ou": "Plantes › Mes plantes"
+        },
+        "en": {
+          "titre": "My plants, in panels",
+          "pourquoi": "Fewer things at once on the page.",
+          "changements": [
+            "Search a plant at the top of the page.",
+            "Plants sorted in panels: the vegetable garden, the garden, the house, my own plants.",
+            "In advanced mode: Alfred's list and the names it did not know."
+          ],
+          "ou": "Plants › My plants"
+        },
+        "de": {
+          "titre": "Meine Pflanzen, in Bereichen",
+          "pourquoi": "Weniger Dinge auf einmal auf der Seite.",
+          "changements": [
+            "Oben auf der Seite eine Pflanze suchen.",
+            "Die Pflanzen in Bereichen: Gemüsegarten, Garten, Haus, meine eigenen Pflanzen.",
+            "Im erweiterten Modus: die Liste von Alfred und die Namen, die er nicht kannte."
+          ],
+          "ou": "Pflanzen › Meine Pflanzen"
+        },
+        "es": {
+          "titre": "Mis plantas, en paneles",
+          "pourquoi": "Menos cosas a la vez en la página.",
+          "changements": [
+            "Buscar una planta arriba de la página.",
+            "Las plantas ordenadas en paneles: el huerto, el jardín, la casa, mis propias plantas.",
+            "En modo avanzado: la lista de Alfred y los nombres que no conocía."
+          ],
+          "ou": "Plantas › Mis plantas"
+        },
+        "it": {
+          "titre": "Le mie piante, in pannelli",
+          "pourquoi": "Meno cose alla volta sulla pagina.",
+          "changements": [
+            "Cercare una pianta in cima alla pagina.",
+            "Le piante ordinate in pannelli: l'orto, il giardino, la casa, le mie piante.",
+            "In modalità avanzata: la lista di Alfred e i nomi che non conosceva."
+          ],
+          "ou": "Piante › Le mie piante"
+        }
+      }
+    },
+    {
       "version": "2.2.329",
       "date": "2026-12-24",
       "cartes": [
