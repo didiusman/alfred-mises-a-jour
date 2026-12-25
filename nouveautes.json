@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.336",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les boîtiers et les essais dans l'Interface 3",
+          "pourquoi": "Finir l'Interface 3 : toutes les pages se ressemblent.",
+          "changements": [
+            "Chaque boîtier relié a sa page : son état, ses zones, ses ordres et son adresse, en volets.",
+            "Les essais du matériel sont rangés en volets.",
+            "Chaque bouton a sa bulle d'aide."
+          ],
+          "ou": "Boîtiers › Mes boîtiers ; Essais"
+        },
+        "en": {
+          "titre": "Boxes and tests in Interface 3",
+          "pourquoi": "Finishing Interface 3: all pages look alike.",
+          "changements": [
+            "Each linked box has its page: state, zones, orders and address, in panels.",
+            "The hardware tests are arranged in panels.",
+            "Every button has its help bubble."
+          ],
+          "ou": "Boxes › My boxes; Tests"
+        },
+        "de": {
+          "titre": "Geräte und Tests in Oberfläche 3",
+          "pourquoi": "Oberfläche 3 fertigstellen: alle Seiten ähneln sich.",
+          "changements": [
+            "Jedes verbundene Gerät hat seine Seite: Zustand, Zonen, Befehle und Adresse, in Bereichen.",
+            "Die Hardware-Tests sind in Bereiche geordnet.",
+            "Jede Taste hat ihre Hilfeblase."
+          ],
+          "ou": "Geräte › Meine Geräte; Tests"
+        },
+        "es": {
+          "titre": "Las cajas y las pruebas en la Interfaz 3",
+          "pourquoi": "Terminar la Interfaz 3: todas las páginas se parecen.",
+          "changements": [
+            "Cada caja conectada tiene su página: estado, zonas, órdenes y dirección, en paneles.",
+            "Las pruebas del material están ordenadas en paneles.",
+            "Cada botón tiene su burbuja de ayuda."
+          ],
+          "ou": "Cajas › Mis cajas; Pruebas"
+        },
+        "it": {
+          "titre": "I dispositivi e le prove nell'Interfaccia 3",
+          "pourquoi": "Finire l'Interfaccia 3: tutte le pagine si somigliano.",
+          "changements": [
+            "Ogni dispositivo collegato ha la sua pagina: stato, zone, ordini e indirizzo, in pannelli.",
+            "Le prove del materiale sono ordinate in pannelli.",
+            "Ogni pulsante ha il suo fumetto di aiuto."
+          ],
+          "ou": "Dispositivi › I miei dispositivi; Prove"
+        }
+      }
+    },
+    {
       "version": "2.2.335",
       "date": "2026-12-24",
       "cartes": [
