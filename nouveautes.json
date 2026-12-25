@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.332",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La centrale : plus de mise à jour en trop",
+          "pourquoi": "Alfred proposait d'installer sur la centrale la version qu'elle avait déjà.",
+          "changements": [
+            "Le bouton « Installer » n'apparaît que pour une version plus récente.",
+            "Déjà à jour : la page le dit, et « Réinstaller quand même » reste replié."
+          ],
+          "ou": "Réglages › Mises à jour › La centrale"
+        },
+        "en": {
+          "titre": "The control unit: no more needless update",
+          "pourquoi": "Alfred offered to install on the control unit the version it already had.",
+          "changements": [
+            "The “Install” button only shows for a newer version.",
+            "Already up to date: the page says so, and “Reinstall anyway” stays folded."
+          ],
+          "ou": "Settings › Updates › The control unit"
+        },
+        "de": {
+          "titre": "Die Zentrale: kein überflüssiges Update mehr",
+          "pourquoi": "Alfred bot an, auf der Zentrale die Version zu installieren, die sie schon hatte.",
+          "changements": [
+            "Die Schaltfläche „Installieren“ erscheint nur für eine neuere Version.",
+            "Schon aktuell: die Seite sagt es, und „Trotzdem neu installieren“ bleibt eingeklappt."
+          ],
+          "ou": "Einstellungen › Updates › Die Zentrale"
+        },
+        "es": {
+          "titre": "La central: no más actualizaciones de sobra",
+          "pourquoi": "Alfred proponía instalar en la central la versión que ya tenía.",
+          "changements": [
+            "El botón «Instalar» solo aparece para una versión más reciente.",
+            "Ya al día: la página lo dice y «Reinstalar de todos modos» queda plegado."
+          ],
+          "ou": "Ajustes › Actualizaciones › La central"
+        },
+        "it": {
+          "titre": "La centralina: niente più aggiornamenti inutili",
+          "pourquoi": "Alfred proponeva di installare sulla centralina la versione che aveva già.",
+          "changements": [
+            "Il pulsante «Installa» compare solo per una versione più recente.",
+            "Già aggiornata: la pagina lo dice e «Reinstallare comunque» resta chiuso."
+          ],
+          "ou": "Impostazioni › Aggiornamenti › La centralina"
+        }
+      }
+    },
+    {
       "version": "2.2.331",
       "date": "2026-12-24",
       "cartes": [
