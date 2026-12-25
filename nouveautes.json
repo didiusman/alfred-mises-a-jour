@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.352",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La fiche d'un Alfred vendu",
+          "pourquoi": "Didier veut choisir ce que chaque Alfred vendu a le droit de faire, et ouvrir des options plus tard.",
+          "changements": [
+            "Un volet « Fiche d'Alfred » montre ce qui est ouvert : zones, sondes, pompe et modules.",
+            "On coche les options, on copie la demande, et on colle la fiche signée reçue en retour.",
+            "Sans fiche, tout reste ouvert : rien ne change sur votre Alfred.",
+            "Une fiche ne touche jamais aux sécurités ni aux boutons d'arrêt."
+          ],
+          "ou": "Réglages généraux, en mode administrateur › Fiche d'Alfred"
+        },
+        "en": {
+          "titre": "The sheet of a sold Alfred",
+          "pourquoi": "Didier wants to choose what each Alfred he sells is allowed to do, and open options later.",
+          "changements": [
+            "An “Alfred's sheet” section shows what is open: zones, probes, pump and modules.",
+            "Tick the options, copy the request, then paste the signed sheet you receive.",
+            "Without a sheet everything stays open: nothing changes on your Alfred.",
+            "A sheet never touches the safety features or the stop buttons."
+          ],
+          "ou": "General settings, administrator mode › Alfred's sheet"
+        },
+        "de": {
+          "titre": "Die Freigabe eines verkauften Alfred",
+          "pourquoi": "Didier möchte wählen, was jeder verkaufte Alfred darf, und Optionen später freischalten.",
+          "changements": [
+            "Der Bereich „Alfreds Freigabe“ zeigt, was offen ist: Zonen, Fühler, Pumpe und Module.",
+            "Optionen anhaken, Anfrage kopieren, dann die unterschriebene Freigabe einfügen.",
+            "Ohne Freigabe bleibt alles offen: Auf Ihrem Alfred ändert sich nichts.",
+            "Eine Freigabe berührt nie die Sicherungen oder die Stopptasten."
+          ],
+          "ou": "Allgemeine Einstellungen, Administratormodus › Alfreds Freigabe"
+        },
+        "es": {
+          "titre": "La ficha de un Alfred vendido",
+          "pourquoi": "Didier quiere elegir lo que puede hacer cada Alfred vendido y abrir opciones más tarde.",
+          "changements": [
+            "Una sección «Ficha de Alfred» muestra lo que está abierto: zonas, sondas, bomba y módulos.",
+            "Se marcan las opciones, se copia la solicitud y se pega la ficha firmada recibida.",
+            "Sin ficha, todo sigue abierto: nada cambia en su Alfred.",
+            "Una ficha nunca toca las protecciones ni los botones de parada."
+          ],
+          "ou": "Ajustes generales, modo administrador › Ficha de Alfred"
+        },
+        "it": {
+          "titre": "La scheda di un Alfred venduto",
+          "pourquoi": "Didier vuole scegliere che cosa può fare ogni Alfred venduto e aprire opzioni più tardi.",
+          "changements": [
+            "Una sezione «Scheda di Alfred» mostra che cosa è aperto: zone, sonde, pompa e moduli.",
+            "Si spuntano le opzioni, si copia la richiesta e si incolla la scheda firmata ricevuta.",
+            "Senza scheda tutto resta aperto: nulla cambia sul suo Alfred.",
+            "Una scheda non tocca mai le protezioni né i pulsanti di arresto."
+          ],
+          "ou": "Impostazioni generali, modalità amministratore › Scheda di Alfred"
+        }
+      }
+    },
+    {
       "version": "2.2.351",
       "date": "2026-12-24",
       "cartes": [
