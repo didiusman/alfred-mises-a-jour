@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.334",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "12 carrés par caméra, et la caméra dans la tuile Zones",
+          "pourquoi": "Une caméra grand angle filme jusqu'à 12 rangs de plantes.",
+          "changements": [
+            "Chaque caméra suit jusqu'à 12 carrés.",
+            "Dans la tuile Zones, un petit bouton caméra montre chaque plante de la zone et ce qu'elle a poussé.",
+            "Le bouton aux 9 points, qui répétait le menu, est retiré."
+          ],
+          "ou": "Tableau de bord › Zones ; Caméra › La pousse"
+        },
+        "en": {
+          "titre": "12 squares per camera, and the camera in the Zones tile",
+          "pourquoi": "A wide-angle camera films up to 12 rows of plants.",
+          "changements": [
+            "Each camera follows up to 12 squares.",
+            "In the Zones tile, a small camera button shows each plant of the zone and how much it grew.",
+            "The 9-dot button, which repeated the menu, is gone."
+          ],
+          "ou": "Dashboard › Zones; Camera › Growth"
+        },
+        "de": {
+          "titre": "12 Quadrate pro Kamera, und die Kamera in der Kachel Zonen",
+          "pourquoi": "Eine Weitwinkelkamera filmt bis zu 12 Pflanzenreihen.",
+          "changements": [
+            "Jede Kamera verfolgt bis zu 12 Quadrate.",
+            "In der Kachel Zonen zeigt eine kleine Kamerataste jede Pflanze der Zone und ihr Wachstum.",
+            "Die 9-Punkte-Taste, die das Menü wiederholte, ist entfernt."
+          ],
+          "ou": "Übersicht › Zonen; Kamera › Wachstum"
+        },
+        "es": {
+          "titre": "12 cuadros por cámara, y la cámara en el mosaico Zonas",
+          "pourquoi": "Una cámara gran angular filma hasta 12 hileras de plantas.",
+          "changements": [
+            "Cada cámara sigue hasta 12 cuadros.",
+            "En el mosaico Zonas, un botón de cámara muestra cada planta de la zona y cuánto creció.",
+            "Se quita el botón de 9 puntos, que repetía el menú."
+          ],
+          "ou": "Panel › Zonas; Cámara › Crecimiento"
+        },
+        "it": {
+          "titre": "12 riquadri per telecamera, e la telecamera nel riquadro Zone",
+          "pourquoi": "Una telecamera grandangolare riprende fino a 12 file di piante.",
+          "changements": [
+            "Ogni telecamera segue fino a 12 riquadri.",
+            "Nel riquadro Zone, un piccolo pulsante mostra ogni pianta della zona e quanto è cresciuta.",
+            "Il pulsante a 9 punti, che ripeteva il menu, è tolto."
+          ],
+          "ou": "Pannello › Zone; Telecamera › Crescita"
+        }
+      }
+    },
+    {
       "version": "2.2.333",
       "date": "2026-12-24",
       "cartes": [
