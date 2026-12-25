@@ -1,6 +1,75 @@
 {
   "versions": [
     {
+      "version": "2.2.335",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Bilan, Matériel et détail des mises à jour dans l'Interface 3",
+          "pourquoi": "Toutes les pages doivent se ressembler.",
+          "changements": [
+            "Le bilan du matin est une page des Alertes, avec son aide.",
+            "Le journal du matériel aussi ; ses changements sont dans un volet.",
+            "Chaque bouton a sa bulle d'aide.",
+            "La page Mise à jour montre le détail des dernières versions installées.",
+            "Le lien « Retour » est plus gros."
+          ],
+          "ou": "Alertes › Bilan du matin ; Alertes › Journal du matériel"
+        },
+        "en": {
+          "titre": "Report, Hardware and update details in Interface 3",
+          "pourquoi": "All pages should look alike.",
+          "changements": [
+            "The morning report is an Alerts page, with its help.",
+            "So is the hardware log; its changes are in a panel.",
+            "Every button has its help bubble.",
+            "The Update page shows the details of the latest installed versions.",
+            "The “Back” link is bigger."
+          ],
+          "ou": "Alerts › Morning report; Alerts › Hardware log"
+        },
+        "de": {
+          "titre": "Bericht, Hardware und Update-Details in Oberfläche 3",
+          "pourquoi": "Alle Seiten sollen sich ähneln.",
+          "changements": [
+            "Der Morgenbericht ist eine Seite der Warnungen, mit Hilfe.",
+            "Das Hardware-Protokoll ebenso; seine Änderungen stehen in einem Bereich.",
+            "Jede Taste hat ihre Hilfeblase.",
+            "Die Seite Aktualisierung zeigt die Einzelheiten der letzten installierten Versionen.",
+            "Der Link „Zurück“ ist größer."
+          ],
+          "ou": "Warnungen › Morgenbericht; Warnungen › Hardware-Protokoll"
+        },
+        "es": {
+          "titre": "Resumen, Material y detalle de actualizaciones en la Interfaz 3",
+          "pourquoi": "Todas las páginas deben parecerse.",
+          "changements": [
+            "El resumen de la mañana es una página de Alertas, con su ayuda.",
+            "El registro del material también; sus cambios están en un panel.",
+            "Cada botón tiene su burbuja de ayuda.",
+            "La página Actualización muestra el detalle de las últimas versiones instaladas.",
+            "El enlace «Volver» es más grande."
+          ],
+          "ou": "Alertas › Resumen de la mañana; Alertas › Registro del material"
+        },
+        "it": {
+          "titre": "Resoconto, Materiale e dettaglio aggiornamenti nell'Interfaccia 3",
+          "pourquoi": "Tutte le pagine devono somigliarsi.",
+          "changements": [
+            "Il resoconto del mattino è una pagina degli Avvisi, con il suo aiuto.",
+            "Anche il registro del materiale; le sue modifiche sono in un pannello.",
+            "Ogni pulsante ha il suo fumetto di aiuto.",
+            "La pagina Aggiornamento mostra il dettaglio delle ultime versioni installate.",
+            "Il link «Indietro» è più grande."
+          ],
+          "ou": "Avvisi › Resoconto del mattino; Avvisi › Registro del materiale"
+        }
+      }
+    },
+    {
       "version": "2.2.334",
       "date": "2026-12-24",
       "cartes": [
