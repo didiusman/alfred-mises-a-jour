@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.339",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "« Cette zone-là, j'arroserais »",
+          "pourquoi": "Alfred donne son avis zone par zone, avec la raison.",
+          "changements": [
+            "Un conseil par zone : arroser, attendre ou non.",
+            "Il regarde la terre, le gel, la cuve, la pluie et la chaleur à venir.",
+            "C'est un conseil : il n'arrose rien tout seul."
+          ],
+          "ou": "Arrosage › Arroser maintenant ; Tableau de bord"
+        },
+        "en": {
+          "titre": "“I would water this zone”",
+          "pourquoi": "Alfred gives an opinion zone by zone, with the reason.",
+          "changements": [
+            "Advice for each zone: water, wait or not.",
+            "It looks at the soil, frost, the tank, and the coming rain and heat.",
+            "It is only advice: it waters nothing by itself."
+          ],
+          "ou": "Watering › Water now; Dashboard"
+        },
+        "de": {
+          "titre": "„Diese Zone würde ich gießen“",
+          "pourquoi": "Alfred gibt für jede Zone seine Meinung mit Begründung.",
+          "changements": [
+            "Ein Rat pro Zone: gießen, warten oder nicht.",
+            "Er berücksichtigt Erde, Frost, Tank, Regen und Hitze.",
+            "Nur ein Rat: Er gießt nichts von selbst."
+          ],
+          "ou": "Bewässerung › Jetzt gießen; Übersicht"
+        },
+        "es": {
+          "titre": "«Yo regaría esta zona»",
+          "pourquoi": "Alfred da su opinión zona por zona, con el motivo.",
+          "changements": [
+            "Un consejo por zona: regar, esperar o no.",
+            "Mira la tierra, la helada, el depósito, la lluvia y el calor que vienen.",
+            "Es solo un consejo: no riega nada por sí mismo."
+          ],
+          "ou": "Riego › Regar ahora; Panel"
+        },
+        "it": {
+          "titre": "«Questa zona la annaffierei»",
+          "pourquoi": "Alfred dà il suo parere zona per zona, con il motivo.",
+          "changements": [
+            "Un consiglio per zona: annaffiare, aspettare o no.",
+            "Guarda la terra, il gelo, la cisterna, la pioggia e il caldo in arrivo.",
+            "È solo un consiglio: non annaffia nulla da solo."
+          ],
+          "ou": "Irrigazione › Annaffia ora; Pannello"
+        }
+      }
+    },
+    {
       "version": "2.2.338",
       "date": "2026-12-24",
       "cartes": [
