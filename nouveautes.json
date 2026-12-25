@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.331",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La fiche d'une plante en petits carrés",
+          "pourquoi": "L'essentiel d'un coup d'œil, le reste replié.",
+          "changements": [
+            "Chaque plante a sa fiche dans l'Interface 3 : l'arrosage, l'exposition, le froid, la récolte… en petits carrés.",
+            "« Ce qu'elle aime » garde le détail, replié.",
+            "Alfred Central, la centrale et les modules ont maintenant le même numéro de version."
+          ],
+          "ou": "Plantes › Mes plantes › une plante"
+        },
+        "en": {
+          "titre": "A plant's sheet in small squares",
+          "pourquoi": "The essentials at a glance, the rest folded.",
+          "changements": [
+            "Each plant has its sheet in Interface 3: watering, exposure, cold, harvest… in small squares.",
+            "“What it likes” keeps the details, folded.",
+            "Alfred Central, the control unit and the modules now share the same version number."
+          ],
+          "ou": "Plants › My plants › a plant"
+        },
+        "de": {
+          "titre": "Das Datenblatt einer Pflanze in kleinen Kacheln",
+          "pourquoi": "Das Wichtigste auf einen Blick, der Rest eingeklappt.",
+          "changements": [
+            "Jede Pflanze hat ihr Datenblatt in Oberfläche 3: Bewässerung, Lage, Kälte, Ernte… in kleinen Kacheln.",
+            "„Was sie mag“ hält die Einzelheiten eingeklappt.",
+            "Alfred Central, die Zentrale und die Module haben jetzt dieselbe Versionsnummer."
+          ],
+          "ou": "Pflanzen › Meine Pflanzen › eine Pflanze"
+        },
+        "es": {
+          "titre": "La ficha de una planta en cuadraditos",
+          "pourquoi": "Lo esencial de un vistazo, el resto plegado.",
+          "changements": [
+            "Cada planta tiene su ficha en la Interfaz 3: el riego, la exposición, el frío, la cosecha… en cuadraditos.",
+            "«Lo que le gusta» guarda el detalle, plegado.",
+            "Alfred Central, la central y los módulos tienen ahora el mismo número de versión."
+          ],
+          "ou": "Plantas › Mis plantas › una planta"
+        },
+        "it": {
+          "titre": "La scheda di una pianta in quadratini",
+          "pourquoi": "L'essenziale a colpo d'occhio, il resto chiuso.",
+          "changements": [
+            "Ogni pianta ha la sua scheda nell'Interfaccia 3: irrigazione, esposizione, freddo, raccolto… in quadratini.",
+            "«Cosa le piace» tiene il dettaglio, chiuso.",
+            "Alfred Central, la centralina e i moduli hanno ora lo stesso numero di versione."
+          ],
+          "ou": "Piante › Le mie piante › una pianta"
+        }
+      }
+    },
+    {
       "version": "2.2.330",
       "date": "2026-12-24",
       "cartes": [
