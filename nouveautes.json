@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.354",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Attention mène au réglage",
+          "pourquoi": "Quand Alfred disait « Attention », rien ne s'ouvrait, et trouver pourquoi le ventilateur tournait était trop long.",
+          "changements": [
+            "Touchez « Attention » ou une ligne en dessous : Alfred ouvre ce qui ne va pas, avec son réglage.",
+            "Le ventilateur dit pourquoi il tourne et quand il s'arrêtera. Sa température se règle sur la même page, sans code.",
+            "Le tableau de bord est remis en ordre : le boîtier et les derniers événements y sont, et la ville est écrite en grand.",
+            "Au bas de chaque page d'un module, « Régler » ouvre ses réglages sans changer de page."
+          ],
+          "ou": "Le tableau de bord, et Climat › Le boîtier et son ventilateur"
+        },
+        "en": {
+          "titre": "Warning leads to the setting",
+          "pourquoi": "When Alfred said “Warning”, nothing opened, and finding out why the fan was running took too long.",
+          "changements": [
+            "Touch “Warning” or a line below it: Alfred opens what is wrong, with its setting.",
+            "The fan says why it is running and when it will stop. Its temperature is set on the same page, without a code.",
+            "The dashboard is back in order: the box and the latest events are there, and the town is written large.",
+            "At the bottom of every page of a module, “Set” opens its settings without leaving the page."
+          ],
+          "ou": "The dashboard, and Climate › The box and its fan"
+        },
+        "de": {
+          "titre": "Achtung führt zur Einstellung",
+          "pourquoi": "Wenn Alfred „Achtung“ sagte, öffnete sich nichts, und es dauerte zu lange herauszufinden, warum der Lüfter lief.",
+          "changements": [
+            "Tippen Sie auf „Achtung“ oder eine Zeile darunter: Alfred öffnet, was nicht stimmt, mit der Einstellung dazu.",
+            "Der Lüfter sagt, warum er läuft und wann er stoppt. Seine Temperatur wird auf derselben Seite eingestellt, ohne Code.",
+            "Die Übersicht ist neu geordnet: Das Gehäuse und die letzten Ereignisse sind dabei, und die Stadt steht groß da.",
+            "Unten auf jeder Seite eines Moduls öffnet „Einstellen“ seine Einstellungen, ohne die Seite zu verlassen."
+          ],
+          "ou": "Die Übersicht und Klima › Das Gehäuse und sein Lüfter"
+        },
+        "es": {
+          "titre": "Atención lleva al ajuste",
+          "pourquoi": "Cuando Alfred decía «Atención», no se abría nada, y averiguar por qué funcionaba el ventilador llevaba demasiado tiempo.",
+          "changements": [
+            "Toque «Atención» o una línea de debajo: Alfred abre lo que no va bien, con su ajuste.",
+            "El ventilador dice por qué funciona y cuándo se parará. Su temperatura se ajusta en la misma página, sin código.",
+            "El panel vuelve a estar en orden: están la caja y los últimos sucesos, y la ciudad se escribe en grande.",
+            "Al final de cada página de un módulo, «Ajustar» abre sus ajustes sin cambiar de página."
+          ],
+          "ou": "El panel, y Clima › La caja y su ventilador"
+        },
+        "it": {
+          "titre": "Attenzione porta alla regolazione",
+          "pourquoi": "Quando Alfred diceva «Attenzione» non si apriva nulla, e capire perché la ventola girava richiedeva troppo tempo.",
+          "changements": [
+            "Toccate «Attenzione» o una riga sotto: Alfred apre ciò che non va, con la sua regolazione.",
+            "La ventola dice perché gira e quando si fermerà. La sua temperatura si regola nella stessa pagina, senza codice.",
+            "Il cruscotto è di nuovo in ordine: ci sono il box e gli ultimi eventi, e la città è scritta in grande.",
+            "In fondo a ogni pagina di un modulo, «Regolare» apre le sue impostazioni senza cambiare pagina."
+          ],
+          "ou": "Il cruscotto, e Clima › Il box e la sua ventola"
+        }
+      }
+    },
+    {
       "version": "2.2.353",
       "date": "2026-12-24",
       "cartes": [
