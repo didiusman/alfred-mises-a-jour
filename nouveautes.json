@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.355",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Chaque défaut dit pourquoi et montre ses réglages",
+          "pourquoi": "Toucher « sonde absente » ou « erreurs 6 jours » n'ouvrait rien : il fallait chercher le réglage soi-même.",
+          "changements": [
+            "Dans « Ce qui se passe », touchez une ligne : Alfred dit pourquoi, quoi faire, et montre ses réglages sur la même page.",
+            "Ce qui ne va pas est en tête de la liste. Dans le journal, chaque erreur s'ouvre de la même façon.",
+            "Quand vous changez de box, la caméra suit Alfred toute seule, si elle est déjà reliée et en version 2.2.355."
+          ],
+          "ou": "Le bouton « choses à voir », en haut, et Alertes › Le journal"
+        },
+        "en": {
+          "titre": "Every fault says why and shows its settings",
+          "pourquoi": "Touching “no probe” or “Errors 6 days” opened nothing: you had to look for the setting yourself.",
+          "changements": [
+            "In “What is going on”, touch a line: Alfred says why, what to do, and shows its settings on the same page.",
+            "What is wrong comes first in the list. In the log, each error opens the same way.",
+            "When you change your router, the camera follows Alfred by itself, if it is already connected and on version 2.2.355."
+          ],
+          "ou": "The “things to check” button at the top, and Alerts › The log"
+        },
+        "de": {
+          "titre": "Jeder Fehler sagt warum und zeigt seine Einstellungen",
+          "pourquoi": "Ein Tippen auf „kein Fühler“ oder „Fehler 6 Tage“ öffnete nichts: Man musste die Einstellung selbst suchen.",
+          "changements": [
+            "Tippen Sie unter „Was gerade los ist“ auf eine Zeile: Alfred sagt warum, was zu tun ist, und zeigt die Einstellungen auf derselben Seite.",
+            "Was nicht stimmt, steht oben in der Liste. Im Protokoll öffnet sich jeder Fehler genauso.",
+            "Wenn Sie den Router wechseln, folgt die Kamera Alfred von selbst, sofern sie schon verbunden ist und Version 2.2.355 hat."
+          ],
+          "ou": "Die Schaltfläche „Hinweise“ oben, und Meldungen › Das Protokoll"
+        },
+        "es": {
+          "titre": "Cada fallo dice por qué y muestra sus ajustes",
+          "pourquoi": "Tocar «sin sonda» o «Errores 6 días» no abría nada: había que buscar el ajuste uno mismo.",
+          "changements": [
+            "En «Lo que pasa», toque una línea: Alfred dice por qué, qué hacer, y muestra sus ajustes en la misma página.",
+            "Lo que va mal está al principio de la lista. En «El registro», cada error se abre igual.",
+            "Cuando cambie de router, la cámara sigue a Alfred sola, si ya está conectada y tiene la versión 2.2.355."
+          ],
+          "ou": "El botón «cosas que ver», arriba, y Alertas › El registro"
+        },
+        "it": {
+          "titre": "Ogni guasto dice perché e mostra le sue impostazioni",
+          "pourquoi": "Toccare «sonda assente» o «errori 6 giorni» non apriva nulla: bisognava cercare l'impostazione da soli.",
+          "changements": [
+            "In «Cosa succede», toccate una riga: Alfred dice perché, cosa fare, e mostra le impostazioni nella stessa pagina.",
+            "Ciò che non va è in cima alla lista. In «Il registro», ogni errore si apre allo stesso modo.",
+            "Quando cambiate router, la telecamera segue Alfred da sola, se è già collegata e in versione 2.2.355."
+          ],
+          "ou": "Il pulsante «cose da vedere», in alto, e Avvisi › Il registro"
+        }
+      }
+    },
+    {
       "version": "2.2.354",
       "date": "2026-12-24",
       "cartes": [
