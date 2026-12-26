@@ -1,6 +1,70 @@
 {
   "versions": [
     {
+      "version": "2.2.353",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Changer de box en un geste",
+          "pourquoi": "Relier Alfred à une nouvelle box était trop compliqué, surtout après un déménagement.",
+          "changements": [
+            "Tenez RESET 5 secondes sur la centrale, puis appuyez sur le bouton WPS de la box : Alfred s'y relie seul et montre son adresse.",
+            "Sans bouton WPS, une seule page sur le téléphone : votre Wi-Fi, son mot de passe, et c'est relié.",
+            "Alfred garde 4 box en mémoire. Vous pouvez ajouter la prochaine avant de déménager.",
+            "Une mise à jour qui ne retrouve pas la box s'annule toute seule au bout de 10 minutes."
+          ],
+          "ou": "Réglages › Général › Box et Wi-Fi, et le bouton RESET de la centrale"
+        },
+        "en": {
+          "titre": "Change box in one gesture",
+          "pourquoi": "Connecting Alfred to a new box was too complicated, especially after a move.",
+          "changements": [
+            "Hold RESET for 5 seconds on the control unit, then press the WPS button on the box: Alfred joins it and shows its address.",
+            "No WPS button? A single page on the phone: your Wi-Fi, its password, and it is connected.",
+            "Alfred remembers 4 boxes. You can add the next one before you move.",
+            "An update that cannot find the box undoes itself after 10 minutes."
+          ],
+          "ou": "Settings › General › Box and Wi-Fi, and the RESET button of the control unit"
+        },
+        "de": {
+          "titre": "Router wechseln mit einem Handgriff",
+          "pourquoi": "Alfred mit einem neuen Router zu verbinden war zu kompliziert, vor allem nach einem Umzug.",
+          "changements": [
+            "RESET an der Zentrale 5 Sekunden halten, dann die WPS-Taste am Router drücken: Alfred verbindet sich selbst und zeigt seine Adresse.",
+            "Ohne WPS-Taste genügt eine einzige Seite am Telefon: Ihr WLAN, sein Passwort, fertig.",
+            "Alfred merkt sich 4 Router. Den nächsten können Sie schon vor dem Umzug hinzufügen.",
+            "Ein Update, das den Router nicht findet, macht sich nach 10 Minuten selbst rückgängig."
+          ],
+          "ou": "Einstellungen › Allgemein › Router und WLAN, und die Taste RESET der Zentrale"
+        },
+        "es": {
+          "titre": "Cambiar de router con un gesto",
+          "pourquoi": "Conectar Alfred a un nuevo router era demasiado complicado, sobre todo tras una mudanza.",
+          "changements": [
+            "Mantenga RESET 5 segundos en la central y pulse el botón WPS del router: Alfred se conecta solo y muestra su dirección.",
+            "Sin botón WPS, una sola página en el teléfono: su Wi-Fi, su contraseña y listo.",
+            "Alfred recuerda 4 routers. Puede añadir el próximo antes de mudarse.",
+            "Una actualización que no encuentra el router se anula sola a los 10 minutos."
+          ],
+          "ou": "Ajustes › General › Router y Wi-Fi, y el botón RESET de la central"
+        },
+        "it": {
+          "titre": "Cambiare box con un gesto",
+          "pourquoi": "Collegare Alfred a un nuovo box era troppo complicato, soprattutto dopo un trasloco.",
+          "changements": [
+            "Tenete RESET 5 secondi sulla centrale, poi premete il tasto WPS del box: Alfred si collega da solo e mostra il suo indirizzo.",
+            "Senza tasto WPS, una sola pagina sul telefono: il vostro Wi-Fi, la sua password, ed è collegato.",
+            "Alfred ricorda 4 box. Potete aggiungere il prossimo prima del trasloco.",
+            "Un aggiornamento che non ritrova il box si annulla da solo dopo 10 minuti."
+          ],
+          "ou": "Impostazioni › Generale › Box e Wi-Fi, e il pulsante RESET della centrale"
+        }
+      }
+    },
+    {
       "version": "2.2.352",
       "date": "2026-12-24",
       "cartes": [
