@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.363",
+      "date": "2026-12-27",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La caméra sans zone d'arrosage",
+          "pourquoi": "Enlever la zone faisait aussi disparaître l'image de la caméra.",
+          "changements": [
+            "Sur la caméra autonome, « Nombre de zones » se met à 0 : plus d'arrosage, et la caméra reste avec son image, ses photos et ses vidéos.",
+            "Le tableau de bord montre alors la dernière photo à la place des zones.",
+            "Une caméra prêtée ne se voit plus proposer une mise à jour qui n'est pas la sienne : elle se met à jour depuis son propre site."
+          ],
+          "ou": "Réglages, Arrosage : Nombre de zones"
+        },
+        "en": {
+          "titre": "The camera without a watering zone",
+          "pourquoi": "Removing the zone also made the camera's picture disappear.",
+          "changements": [
+            "On the standalone camera, “Number of zones” can be set to 0: no more watering, and the camera stays with its picture, its photos and its videos.",
+            "The dashboard then shows the last photo in place of the zones.",
+            "A lent camera is no longer offered an update that is not its own: it updates from its own site."
+          ],
+          "ou": "Settings, Watering: Number of zones"
+        },
+        "de": {
+          "titre": "Die Kamera ohne Bewässerungszone",
+          "pourquoi": "Wer die Zone entfernte, verlor auch das Bild der Kamera.",
+          "changements": [
+            "Auf der eigenständigen Kamera lässt sich „Anzahl der Zonen“ auf 0 stellen: keine Bewässerung mehr, die Kamera bleibt mit Bild, Fotos und Videos.",
+            "Die Übersicht zeigt dann das letzte Foto an der Stelle der Zonen.",
+            "Einer verliehenen Kamera wird keine fremde Aktualisierung mehr angeboten: Sie aktualisiert sich über ihre eigene Website."
+          ],
+          "ou": "Einstellungen, Bewässerung: Anzahl der Zonen"
+        },
+        "es": {
+          "titre": "La cámara sin zona de riego",
+          "pourquoi": "Al quitar la zona desaparecía también la imagen de la cámara.",
+          "changements": [
+            "En la cámara autónoma, «Número de zonas» se puede poner a 0: ya no riega, y la cámara se queda con su imagen, sus fotos y sus vídeos.",
+            "El tablero muestra entonces la última foto en lugar de las zonas.",
+            "A una cámara prestada ya no se le propone una actualización que no es la suya: se actualiza desde su propio sitio."
+          ],
+          "ou": "Ajustes, Riego: Número de zonas"
+        },
+        "it": {
+          "titre": "La telecamera senza zona di irrigazione",
+          "pourquoi": "Togliendo la zona spariva anche l'immagine della telecamera.",
+          "changements": [
+            "Sulla telecamera autonoma, «Numero di zone» si può mettere a 0: niente più irrigazione, e la telecamera resta con la sua immagine, le sue foto e i suoi video.",
+            "Il cruscotto mostra allora l'ultima foto al posto delle zone.",
+            "A una telecamera prestata non viene più proposto un aggiornamento che non è il suo: si aggiorna dal proprio sito."
+          ],
+          "ou": "Impostazioni, Irrigazione: Numero di zone"
+        }
+      }
+    },
+    {
       "version": "2.2.362",
       "date": "2026-12-27",
       "cartes": [
