@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.365",
+      "date": "2026-12-27",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La caméra sans zone d'arrosage, page par page",
+          "pourquoi": "Avec 0 zone, les conseils de l'IA restaient vides et des messages parlaient encore de « Zone 1 ».",
+          "changements": [
+            "Les conseils de l'IA marchent sur la caméra seule : elle regarde la dernière photo et donne des conseils simples.",
+            "Les messages et le compte rendu de la caméra ne parlent plus d'une zone qui n'existe pas.",
+            "Sans zone, l'Interface 2 ne propose plus de tout arroser, et sa page « Zones » mène à la caméra.",
+            "Une fiche d'Alfred ne peut plus fermer la caméra de la caméra autonome."
+          ],
+          "ou": "Caméra : Les conseils de l'IA"
+        },
+        "en": {
+          "titre": "The camera without a watering zone, page by page",
+          "pourquoi": "With 0 zones, the AI's advice stayed empty and some messages still mentioned “Zone 1”.",
+          "changements": [
+            "The AI's advice works on the camera alone: it looks at the last photo and gives simple advice.",
+            "The camera's messages and report no longer mention a zone that does not exist.",
+            "Without a zone, Interface 2 no longer offers to water everything, and its “Zones” page leads to the camera.",
+            "An Alfred's sheet can no longer close the standalone camera's own camera."
+          ],
+          "ou": "Camera: The AI's advice"
+        },
+        "de": {
+          "titre": "Die Kamera ohne Bewässerungszone, Seite für Seite",
+          "pourquoi": "Mit 0 Zonen blieben die Ratschläge der KI leer, und manche Nachrichten sprachen noch von „Zone 1“.",
+          "changements": [
+            "Die Ratschläge der KI funktionieren mit der Kamera allein: Sie sieht sich das letzte Foto an und gibt einfache Ratschläge.",
+            "Die Nachrichten und der Bericht der Kamera nennen keine Zone mehr, die es nicht gibt.",
+            "Ohne Zone bietet Interface 2 nicht mehr an, alles zu bewässern, und die Seite „Zonen“ führt zur Kamera.",
+            "Eine Alfred-Freigabe kann die Kamera der eigenständigen Kamera nicht mehr sperren."
+          ],
+          "ou": "Kamera: Die Ratschläge der KI"
+        },
+        "es": {
+          "titre": "La cámara sin zona de riego, página por página",
+          "pourquoi": "Con 0 zonas, los consejos de la IA quedaban vacíos y algunos mensajes aún hablaban de «Zona 1».",
+          "changements": [
+            "Los consejos de la IA funcionan con la cámara sola: mira la última foto y da consejos sencillos.",
+            "Los mensajes y el informe de la cámara ya no hablan de una zona que no existe.",
+            "Sin zona, la Interfaz 2 ya no propone regarlo todo, y su página «Zonas» lleva a la cámara.",
+            "Una ficha de Alfred ya no puede cerrar la cámara de la cámara autónoma."
+          ],
+          "ou": "Cámara: Los consejos de la IA"
+        },
+        "it": {
+          "titre": "La telecamera senza zona di irrigazione, pagina per pagina",
+          "pourquoi": "Con 0 zone, i consigli dell'IA restavano vuoti e alcuni messaggi parlavano ancora di «Zona 1».",
+          "changements": [
+            "I consigli dell'IA funzionano con la telecamera da sola: guarda l'ultima foto e dà consigli semplici.",
+            "I messaggi e il resoconto della telecamera non parlano più di una zona che non esiste.",
+            "Senza zone, l'Interfaccia 2 non propone più di irrigare tutto, e la sua pagina «Zone» porta alla telecamera.",
+            "Una scheda di Alfred non può più chiudere la telecamera della telecamera autonoma."
+          ],
+          "ou": "Telecamera: I consigli dell'IA"
+        }
+      }
+    },
+    {
       "version": "2.2.364",
       "date": "2026-12-27",
       "cartes": [
@@ -11583,61 +11648,6 @@
             "Verbinden über: den Router, das WLAN von Alfred Central oder das bessere von beiden."
           ],
           "ou": "Einstellungen › Das Gerät, Wasser und Gesteuert von Alfred Central"
-        }
-      }
-    },
-    {
-      "version": "2.2.152",
-      "date": "2026-11-19",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Relier un boîtier à Alfred Central, simplement",
-          "pourquoi": "On ne trouvait pas où mettre l'adresse et la clé d'un boîtier pour qu'il parle à Alfred Central.",
-          "changements": [
-            "Sur le boîtier : « Piloté par Alfred Central » donne sa clé à 6 chiffres.",
-            "Sur Alfred Central : la page du boîtier a une partie « Adresse et clé »."
-          ],
-          "ou": "Réglages › Piloté par Alfred Central ; Zones › le boîtier › Régler"
-        },
-        "en": {
-          "titre": "Linking a box to Alfred Central, simply",
-          "pourquoi": "It was hard to find where to enter a box's address and key so it talks to Alfred Central.",
-          "changements": [
-            "On the box: “Controlled by Alfred Central” gives its 6-digit key.",
-            "On Alfred Central: the box page has an “Address and key” section."
-          ],
-          "ou": "Settings › Controlled by Alfred Central; Zones › the box › Settings"
-        },
-        "it": {
-          "titre": "Collegare un box ad Alfred Centrale, semplicemente",
-          "pourquoi": "Non si trovava dove inserire l'indirizzo e la chiave di un box perché parli con Alfred Centrale.",
-          "changements": [
-            "Sul box: «Comandato da Alfred Centrale» dà la sua chiave a 6 cifre.",
-            "Su Alfred Centrale: la pagina del box ha una parte «Indirizzo e chiave»."
-          ],
-          "ou": "Impostazioni › Comandato da Alfred Centrale; Zone › il box › Regola"
-        },
-        "es": {
-          "titre": "Enlazar una caja con Alfred Central, de forma sencilla",
-          "pourquoi": "No se encontraba dónde poner la dirección y la clave de una caja para que hable con Alfred Central.",
-          "changements": [
-            "En la caja: «Controlado por Alfred Central» da su clave de 6 cifras.",
-            "En Alfred Central: la página de la caja tiene una parte «Dirección y clave»."
-          ],
-          "ou": "Ajustes › Controlado por Alfred Central; Zonas › la caja › Ajustar"
-        },
-        "de": {
-          "titre": "Ein Gerät einfach mit Alfred Central verbinden",
-          "pourquoi": "Man fand nicht, wo Adresse und Schlüssel eines Geräts einzutragen sind, damit es mit Alfred Central spricht.",
-          "changements": [
-            "Auf dem Gerät: „Gesteuert von Alfred Central“ zeigt seinen 6-stelligen Schlüssel.",
-            "Auf Alfred Central: Die Seite des Geräts hat einen Teil „Adresse und Schlüssel“."
-          ],
-          "ou": "Einstellungen › Gesteuert von Alfred Central; Zonen › das Gerät › Einstellen"
         }
       }
     }
