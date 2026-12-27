@@ -1,6 +1,60 @@
 {
   "versions": [
     {
+      "version": "2.2.357",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Des essais qui obéissent vraiment",
+          "pourquoi": "Dans « Tester avant de démarrer », deux sortes de boutons s'allumaient sans que rien ne bouge.",
+          "changements": [
+            "La pompe à engrais tourne pendant les essais, même si elle n'est pas cochée dans « Mon matériel ».",
+            "Les vannes 7 à 10 vous disent de cocher la zone d'abord, au lieu d'un bouton sans effet."
+          ],
+          "ou": "Réglages › Essais › Tester avant de démarrer"
+        },
+        "en": {
+          "titre": "Tests that really respond",
+          "pourquoi": "In “Test before starting”, two kinds of switches lit up while nothing moved.",
+          "changements": [
+            "The fertiliser pump runs during the tests, even when it is not ticked in “My hardware”.",
+            "Valves 7 to 10 tell you to tick the zone first, instead of a switch that does nothing."
+          ],
+          "ou": "Settings › Tests › Test before starting"
+        },
+        "de": {
+          "titre": "Tests, die wirklich reagieren",
+          "pourquoi": "Unter „Vor dem Start testen“ gingen zwei Arten von Schaltern an, ohne dass sich etwas bewegte.",
+          "changements": [
+            "Die Düngerpumpe läuft während der Tests, auch wenn sie unter „Meine Hardware“ nicht angehakt ist.",
+            "Die Ventile 7 bis 10 sagen, dass die Zone erst anzuhaken ist, statt eines Schalters ohne Wirkung."
+          ],
+          "ou": "Einstellungen › Tests › Vor dem Start testen"
+        },
+        "es": {
+          "titre": "Pruebas que responden de verdad",
+          "pourquoi": "En «Probar antes de empezar», dos tipos de botones se encendían sin que nada se moviera.",
+          "changements": [
+            "La bomba de abono funciona durante las pruebas, aunque no esté marcada en «Mi material».",
+            "Las válvulas 7 a 10 le dicen que marque primero la zona, en lugar de un botón sin efecto."
+          ],
+          "ou": "Ajustes › Pruebas › Probar antes de empezar"
+        },
+        "it": {
+          "titre": "Prove che rispondono davvero",
+          "pourquoi": "In «Prova prima di iniziare», due tipi di interruttori si accendevano senza che nulla si muovesse.",
+          "changements": [
+            "La pompa del concime gira durante le prove, anche se non è spuntata in «Il mio hardware».",
+            "Le valvole da 7 a 10 dicono di spuntare prima la zona, invece di un interruttore senza effetto."
+          ],
+          "ou": "Impostazioni › Prove › Prova prima di iniziare"
+        }
+      }
+    },
+    {
       "version": "2.2.356",
       "date": "2026-12-24",
       "cartes": [
