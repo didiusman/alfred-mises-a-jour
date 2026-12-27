@@ -1,6 +1,56 @@
 {
   "versions": [
     {
+      "version": "2.2.362",
+      "date": "2026-12-27",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Prêter la caméra, facile à trouver",
+          "pourquoi": "Le bouton était caché tout en bas de la page d'une zone.",
+          "changements": [
+            "Sur la caméra autonome, « Prêter la caméra » a sa page, avec l'adresse, la clé et la marche à suivre."
+          ],
+          "ou": "Caméra des zones : Prêter la caméra"
+        },
+        "en": {
+          "titre": "Lending the camera, easy to find",
+          "pourquoi": "The switch was hidden at the very bottom of a zone's page.",
+          "changements": [
+            "On the standalone camera, “Lend the camera” has its own page, with the address, the key and what to do."
+          ],
+          "ou": "Zone cameras: Lend the camera"
+        },
+        "de": {
+          "titre": "Die Kamera verleihen, leicht zu finden",
+          "pourquoi": "Der Schalter war ganz unten auf der Seite einer Zone versteckt.",
+          "changements": [
+            "Auf der eigenständigen Kamera hat „Die Kamera verleihen“ eine eigene Seite, mit Adresse, Schlüssel und Anleitung."
+          ],
+          "ou": "Kameras der Zonen: Die Kamera verleihen"
+        },
+        "es": {
+          "titre": "Prestar la cámara, fácil de encontrar",
+          "pourquoi": "El interruptor estaba escondido al final de la página de una zona.",
+          "changements": [
+            "En la cámara autónoma, «Prestar la cámara» tiene su página, con la dirección, la clave y los pasos."
+          ],
+          "ou": "Cámaras de las zonas: Prestar la cámara"
+        },
+        "it": {
+          "titre": "Prestare la telecamera, facile da trovare",
+          "pourquoi": "L'interruttore era nascosto in fondo alla pagina di una zona.",
+          "changements": [
+            "Sulla telecamera autonoma, «Prestare la telecamera» ha la sua pagina, con l'indirizzo, la chiave e cosa fare."
+          ],
+          "ou": "Telecamere delle zone: Prestare la telecamera"
+        }
+      }
+    },
+    {
       "version": "2.2.361",
       "date": "2026-12-27",
       "cartes": [
