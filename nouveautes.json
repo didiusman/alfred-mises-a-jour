@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.359",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "L'Interface 2 est de retour",
+          "pourquoi": "Certains préfèrent la barre d'onglets, d'autres le tableau de bord en couleurs.",
+          "changements": [
+            "« Passer à l'Interface 2 », au bas du menu : Alfred garde votre choix, sur tous les téléphones.",
+            "La caméra se relie à la box par son bouton WPS : débranchez-la, rebranchez-la, appuyez sur le bouton.",
+            "Alfred retrouve tout seul une caméra qui a changé d'adresse."
+          ],
+          "ou": "Interface 3 : menu › Passer à l'Interface 2. Interface 2 : Réglages"
+        },
+        "en": {
+          "titre": "Interface 2 is back",
+          "pourquoi": "Some prefer the tab bar, others the colourful dashboard.",
+          "changements": [
+            "“Switch to Interface 2”, at the bottom of the menu: Alfred keeps your choice, on every phone.",
+            "The camera connects to the router with its WPS button: unplug it, plug it back in, press the button.",
+            "Alfred finds a camera whose address has changed, all by itself."
+          ],
+          "ou": "Interface 3: menu › Switch to Interface 2. Interface 2: Settings"
+        },
+        "de": {
+          "titre": "Oberfläche 2 ist zurück",
+          "pourquoi": "Manche mögen die Reiterleiste lieber, andere das farbige Dashboard.",
+          "changements": [
+            "„Zu Oberfläche 2 wechseln“, unten im Menü: Alfred behält Ihre Wahl, auf allen Telefonen.",
+            "Die Kamera verbindet sich mit der WPS-Taste des Routers: abziehen, wieder einstecken, Taste drücken.",
+            "Alfred findet eine Kamera mit neuer Adresse von selbst wieder."
+          ],
+          "ou": "Oberfläche 3: Menü › Zu Oberfläche 2 wechseln. Oberfläche 2: Einstellungen"
+        },
+        "es": {
+          "titre": "La Interfaz 2 ha vuelto",
+          "pourquoi": "Unos prefieren la barra de pestañas; otros, el panel en colores.",
+          "changements": [
+            "«Pasar a la Interfaz 2», abajo en el menú: Alfred guarda su elección, en todos los teléfonos.",
+            "La cámara se conecta al router con su botón WPS: desenchúfela, vuelva a enchufarla y pulse el botón.",
+            "Alfred encuentra solo una cámara que ha cambiado de dirección."
+          ],
+          "ou": "Interfaz 3: menú › Pasar a la Interfaz 2. Interfaz 2: Ajustes"
+        },
+        "it": {
+          "titre": "L'Interfaccia 2 è tornata",
+          "pourquoi": "C'è chi preferisce la barra di schede e chi il cruscotto a colori.",
+          "changements": [
+            "«Passare all'Interfaccia 2», in fondo al menu: Alfred conserva la scelta, su tutti i telefoni.",
+            "La telecamera si collega al router con il pulsante WPS: scollegatela, ricollegatela, premete il pulsante.",
+            "Alfred ritrova da solo una telecamera che ha cambiato indirizzo."
+          ],
+          "ou": "Interfaccia 3: menu › Passare all'Interfaccia 2. Interfaccia 2: Impostazioni"
+        }
+      }
+    },
+    {
       "version": "2.2.358",
       "date": "2026-12-24",
       "cartes": [
