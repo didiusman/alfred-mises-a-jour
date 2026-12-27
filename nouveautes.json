@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.356",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Essais débloqués, moins de fausses erreurs",
+          "pourquoi": "Chaque mise à jour comptait comme une erreur, et sans zone cochée la cuve était dite « pleine ».",
+          "changements": [
+            "Tester avant de démarrer : mot de passe oublié ? Alfred vous envoie un code, et vous en choisissez un autre.",
+            "Une mise à jour ou le bouton RESET ne sont plus notés comme une coupure de courant. Les vraies coupures le sont toujours.",
+            "Sans zone cochée, la cuve est « pas surveillée », et sa page vous donne les zones à cocher."
+          ],
+          "ou": "Le bouton « choses à voir », en haut, et Alertes › Le journal"
+        },
+        "en": {
+          "titre": "Tests unlocked, fewer false errors",
+          "pourquoi": "Every update counted as an error, and with no zone ticked the tank was said to be “full”.",
+          "changements": [
+            "Test before starting: forgot the password? Alfred sends you a code and you choose another.",
+            "An update or the RESET button is no longer logged as a power cut. Real power cuts still are.",
+            "With no zone ticked, the tank is “not watched”, and its page gives you the zones to tick."
+          ],
+          "ou": "The “things to check” button at the top, and Alerts › The log"
+        },
+        "de": {
+          "titre": "Tests entsperrt, weniger falsche Fehler",
+          "pourquoi": "Jedes Update zählte als Fehler, und ohne angehakte Zone galt der Tank als „voll“.",
+          "changements": [
+            "Vor dem Start testen: Passwort vergessen? Alfred schickt Ihnen einen Code, und Sie wählen ein anderes.",
+            "Ein Update oder die RESET-Taste wird nicht mehr als Stromausfall notiert. Echte Stromausfälle weiterhin.",
+            "Ohne angehakte Zone ist der Tank „nicht überwacht“, und seine Seite zeigt die Zonen zum Anhaken."
+          ],
+          "ou": "Die Schaltfläche „Hinweise“ oben, und Meldungen › Das Protokoll"
+        },
+        "es": {
+          "titre": "Pruebas desbloqueadas, menos errores falsos",
+          "pourquoi": "Cada actualización contaba como un error, y sin ninguna zona marcada el depósito figuraba como «lleno».",
+          "changements": [
+            "Probar antes de empezar: ¿olvidó la contraseña? Alfred le envía un código y usted elige otra.",
+            "Una actualización o el botón RESET ya no se anotan como un corte de luz. Los cortes de verdad, sí.",
+            "Sin ninguna zona marcada, el depósito está «sin vigilar», y su página le da las zonas para marcar."
+          ],
+          "ou": "El botón «cosas que ver», arriba, y Alertas › El registro"
+        },
+        "it": {
+          "titre": "Prove sbloccate, meno errori falsi",
+          "pourquoi": "Ogni aggiornamento contava come un errore, e senza zone spuntate il serbatoio risultava «pieno».",
+          "changements": [
+            "Prova prima di iniziare: password dimenticata? Alfred vi invia un codice e ne scegliete un'altra.",
+            "Un aggiornamento o il pulsante RESET non vengono più annotati come un'interruzione di corrente. Quelle vere sì.",
+            "Senza zone spuntate, il serbatoio è «non sorvegliato», e la sua pagina vi dà le zone da spuntare."
+          ],
+          "ou": "Il pulsante «cose da vedere», in alto, e Avvisi › Il registro"
+        }
+      }
+    },
+    {
       "version": "2.2.355",
       "date": "2026-12-24",
       "cartes": [
