@@ -1,8 +1,73 @@
 {
   "versions": [
     {
+      "version": "2.2.360",
+      "date": "2026-12-27",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une caméra qui se débrouille seule",
+          "pourquoi": "Pour surveiller et arroser un coin de jardin loin de la centrale.",
+          "changements": [
+            "La caméra des zones peut devenir un Alfred entier : son site, ses prises Wi-Fi, sa météo, ses alertes.",
+            "Elle peut toujours se prêter à votre Alfred Central, comme une simple caméra.",
+            "Le premier chargement se fait par le câble ; ensuite, par Wi-Fi.",
+            "Alfred garde plus de mémoire libre pour son site."
+          ],
+          "ou": "Sur la caméra autonome : Aide › Plan de câblage"
+        },
+        "en": {
+          "titre": "A camera that works on its own",
+          "pourquoi": "To watch and water a corner of the garden far from the control unit.",
+          "changements": [
+            "The zone camera can become a full Alfred: its own site, Wi-Fi plugs, weather and alerts.",
+            "It can still be lent to your Alfred Central, as a simple camera.",
+            "The first load is done by cable; after that, by Wi-Fi.",
+            "Alfred keeps more free memory for its site."
+          ],
+          "ou": "On the standalone camera: Help › Wiring plan"
+        },
+        "de": {
+          "titre": "Eine Kamera, die allein zurechtkommt",
+          "pourquoi": "Um eine Gartenecke weit weg von der Zentrale zu beobachten und zu bewässern.",
+          "changements": [
+            "Die Zonenkamera kann ein vollständiger Alfred werden: eigene Website, WLAN-Steckdosen, Wetter und Alarme.",
+            "Sie lässt sich weiterhin an Ihren Alfred Central ausleihen, als einfache Kamera.",
+            "Das erste Laden geht über das Kabel, danach über WLAN.",
+            "Alfred behält mehr freien Speicher für seine Website."
+          ],
+          "ou": "Auf der eigenständigen Kamera: Hilfe › Schaltplan"
+        },
+        "es": {
+          "titre": "Una cámara que se las arregla sola",
+          "pourquoi": "Para vigilar y regar un rincón del jardín lejos de la central.",
+          "changements": [
+            "La cámara de las zonas puede ser un Alfred completo: su sitio, sus enchufes Wi-Fi, su tiempo y sus alertas.",
+            "También puede prestarse a su Alfred Central, como una simple cámara.",
+            "La primera carga se hace por cable; después, por Wi-Fi.",
+            "Alfred guarda más memoria libre para su sitio."
+          ],
+          "ou": "En la cámara autónoma: Ayuda › Plano de cableado"
+        },
+        "it": {
+          "titre": "Una telecamera che se la cava da sola",
+          "pourquoi": "Per sorvegliare e annaffiare un angolo di giardino lontano dalla centrale.",
+          "changements": [
+            "La telecamera delle zone può diventare un Alfred completo: il suo sito, le prese Wi-Fi, il meteo, gli avvisi.",
+            "Può sempre essere prestata al vostro Alfred Central, come semplice telecamera.",
+            "Il primo caricamento si fa via cavo; poi, via Wi-Fi.",
+            "Alfred conserva più memoria libera per il suo sito."
+          ],
+          "ou": "Sulla telecamera autonoma: Aiuto › Schema di cablaggio"
+        }
+      }
+    },
+    {
       "version": "2.2.359",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "cartes": [
         "central"
       ],
@@ -61,7 +126,7 @@
     },
     {
       "version": "2.2.358",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "cartes": [
         "central"
       ],
@@ -120,7 +185,7 @@
     },
     {
       "version": "2.2.357",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "cartes": [
         "central"
       ],
@@ -174,7 +239,7 @@
     },
     {
       "version": "2.2.356",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "cartes": [
         "central"
       ],
@@ -233,7 +298,7 @@
     },
     {
       "version": "2.2.355",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "cartes": [
         "central"
       ],
@@ -292,7 +357,7 @@
     },
     {
       "version": "2.2.354",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "cartes": [
         "central"
       ],
@@ -356,7 +421,7 @@
     },
     {
       "version": "2.2.353",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "cartes": [
         "central"
       ],
@@ -420,7 +485,7 @@
     },
     {
       "version": "2.2.352",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "cartes": [
         "central"
       ],
@@ -484,7 +549,7 @@
     },
     {
       "version": "2.2.351",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -548,7 +613,7 @@
     },
     {
       "version": "2.2.350",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -602,7 +667,7 @@
     },
     {
       "version": "2.2.340",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -661,7 +726,7 @@
     },
     {
       "version": "2.2.339",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -720,7 +785,7 @@
     },
     {
       "version": "2.2.338",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -779,7 +844,7 @@
     },
     {
       "version": "2.2.337",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -838,7 +903,7 @@
     },
     {
       "version": "2.2.336",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -897,7 +962,7 @@
     },
     {
       "version": "2.2.335",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -966,7 +1031,7 @@
     },
     {
       "version": "2.2.334",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -1025,7 +1090,7 @@
     },
     {
       "version": "2.2.333",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -1084,7 +1149,7 @@
     },
     {
       "version": "2.2.332",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -1138,7 +1203,7 @@
     },
     {
       "version": "2.2.331",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -1197,7 +1262,7 @@
     },
     {
       "version": "2.2.330",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -1256,7 +1321,7 @@
     },
     {
       "version": "2.2.329",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -1315,7 +1380,7 @@
     },
     {
       "version": "2.2.328",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cartes": [
         "central"
       ],
@@ -7000,7 +7065,7 @@
             "Die 12-V-Düngerpumpe ist an Buchse 5, die Pumpe von Zone 3 (5 V) an Buchse 11.",
             "Das Beispiel mit 8 Relais zeigt die Buchse jedes Geräts."
           ],
-          "ou": "Hilfe › Verkabelungsplan, Abschnitte 6 und 22"
+          "ou": "Hilfe › Schaltplan, Abschnitte 6 und 22"
         }
       }
     },
@@ -7064,7 +7129,7 @@
             "Ohne eigenen Fühler nimmt die Zone die Temperatur des Moduls für Hitze und Frost.",
             "Der Verkabelungsplan nennt Material, Preise und Verkabelung (Abschnitt 26) und die Gehäusebuchse im Beispiel mit 8 Relais."
           ],
-          "ou": "Zonen › die Zone › Zonenmodul; Hilfe › Verkabelungsplan, Abschnitt 26"
+          "ou": "Zonen › die Zone › Zonenmodul; Hilfe › Schaltplan, Abschnitt 26"
         }
       }
     },
