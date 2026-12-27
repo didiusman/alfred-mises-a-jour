@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.361",
+      "date": "2026-12-27",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Moins de fausses alertes de vent",
+          "pourquoi": "À la tombée du jour, la caméra croyait voir du vent.",
+          "changements": [
+            "La caméra ne confond plus le grain d'une image sombre avec des feuilles qui bougent.",
+            "La caméra autonome s'appelle « Alfred Caméra ».",
+            "Une sonde jamais branchée n'est plus annoncée en panne sur la caméra autonome."
+          ],
+          "ou": "Une zone avec caméra : Le temps dans la zone"
+        },
+        "en": {
+          "titre": "Fewer false wind alerts",
+          "pourquoi": "At dusk, the camera thought it saw wind.",
+          "changements": [
+            "The camera no longer mistakes the grain of a dark picture for moving leaves.",
+            "The standalone camera is called “Alfred Camera”.",
+            "A probe that was never connected is no longer reported as faulty on the standalone camera."
+          ],
+          "ou": "A zone with a camera: The weather in the zone"
+        },
+        "de": {
+          "titre": "Weniger falsche Windalarme",
+          "pourquoi": "In der Dämmerung glaubte die Kamera, Wind zu sehen.",
+          "changements": [
+            "Die Kamera verwechselt das Bildrauschen im Dunkeln nicht mehr mit bewegten Blättern.",
+            "Die eigenständige Kamera heißt „Alfred Kamera“.",
+            "Ein nie angeschlossener Fühler gilt bei der eigenständigen Kamera nicht mehr als defekt."
+          ],
+          "ou": "Eine Zone mit Kamera: Das Wetter in der Zone"
+        },
+        "es": {
+          "titre": "Menos falsas alertas de viento",
+          "pourquoi": "Al anochecer, la cámara creía ver viento.",
+          "changements": [
+            "La cámara ya no confunde el grano de una imagen oscura con hojas que se mueven.",
+            "La cámara autónoma se llama «Alfred Cámara».",
+            "Una sonda que nunca se conectó ya no aparece averiada en la cámara autónoma."
+          ],
+          "ou": "Una zona con cámara: El tiempo en la zona"
+        },
+        "it": {
+          "titre": "Meno falsi allarmi di vento",
+          "pourquoi": "Al tramonto, la telecamera credeva di vedere il vento.",
+          "changements": [
+            "La telecamera non scambia più la grana di un'immagine scura per foglie che si muovono.",
+            "La telecamera autonoma si chiama «Alfred Telecamera».",
+            "Una sonda mai collegata non risulta più guasta sulla telecamera autonoma."
+          ],
+          "ou": "Una zona con telecamera: Il tempo nella zona"
+        }
+      }
+    },
+    {
       "version": "2.2.360",
       "date": "2026-12-27",
       "cartes": [
