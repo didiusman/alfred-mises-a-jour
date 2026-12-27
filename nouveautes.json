@@ -1,6 +1,56 @@
 {
   "versions": [
     {
+      "version": "2.2.364",
+      "date": "2026-12-27",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le nombre de zones, au même endroit que d'habitude",
+          "pourquoi": "Il était mêlé aux vannes, ou caché derrière le mode Administrateur.",
+          "changements": [
+            "Sur la caméra autonome, ouvrez « Arrosage » (ou « Zones » dans l'Interface 2) : « Nombre de zones » est là, sans code à taper."
+          ],
+          "ou": "Arrosage : Nombre de zones"
+        },
+        "en": {
+          "titre": "The number of zones, in its usual place",
+          "pourquoi": "It was mixed with the valves, or hidden behind the Administrator mode.",
+          "changements": [
+            "On the standalone camera, open “Watering” (or “Zones” in Interface 2): “Number of zones” is there, with no code to type."
+          ],
+          "ou": "Watering: Number of zones"
+        },
+        "de": {
+          "titre": "Die Anzahl der Zonen, am gewohnten Platz",
+          "pourquoi": "Sie war mit den Ventilen vermischt oder im Modus Administrator versteckt.",
+          "changements": [
+            "Auf der eigenständigen Kamera öffnen Sie „Bewässerung“ (oder „Zonen“ in Interface 2): „Anzahl der Zonen“ ist dort, ohne Code."
+          ],
+          "ou": "Bewässerung: Anzahl der Zonen"
+        },
+        "es": {
+          "titre": "El número de zonas, en su sitio de siempre",
+          "pourquoi": "Estaba mezclado con las válvulas, o escondido tras el modo Administrador.",
+          "changements": [
+            "En la cámara autónoma, abra «Riego» (o «Zonas» en la Interfaz 2): «Número de zonas» está ahí, sin código."
+          ],
+          "ou": "Riego: Número de zonas"
+        },
+        "it": {
+          "titre": "Il numero di zone, al solito posto",
+          "pourquoi": "Era mescolato alle valvole, o nascosto dietro la modalità Amministratore.",
+          "changements": [
+            "Sulla telecamera autonoma, apri «Irrigazione» (o «Zone» nell'Interfaccia 2): «Numero di zone» è lì, senza codice."
+          ],
+          "ou": "Irrigazione: Numero di zone"
+        }
+      }
+    },
+    {
       "version": "2.2.363",
       "date": "2026-12-27",
       "cartes": [
