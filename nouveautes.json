@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "2.2.358",
+      "date": "2026-12-24",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Votre tableau de bord, comme vous le voulez",
+          "pourquoi": "Tout le monde ne veut pas voir les mêmes choses à l'écran.",
+          "changements": [
+            "Un interrupteur pour chaque chose : le bandeau, la lune, la fête du jour, chaque tuile, chaque zone, chaque module, « À planter ce mois-ci »…",
+            "Le choix est le même sur tous les téléphones, et « Tout afficher » remet tout.",
+            "Ce qui demande votre attention s'affiche toujours."
+          ],
+          "ou": "Tableau de bord, tout en bas › Choisir ce qui s'affiche"
+        },
+        "en": {
+          "titre": "Your dashboard, the way you want it",
+          "pourquoi": "Not everyone wants to see the same things on screen.",
+          "changements": [
+            "One switch for each thing: the banner, the moon, today's feast day, each tile, each zone, each module, the plants of the month…",
+            "The choice is the same on every phone, and “Show everything” puts it all back.",
+            "Whatever needs your attention is always shown."
+          ],
+          "ou": "Dashboard, at the very bottom › Choose what is shown"
+        },
+        "de": {
+          "titre": "Ihre Übersicht, so wie Sie sie möchten",
+          "pourquoi": "Nicht jeder möchte dasselbe auf dem Bildschirm sehen.",
+          "changements": [
+            "Ein Schalter für jedes Element: das Banner, der Mond, der Festtag, jede Kachel, jede Zone, jedes Modul, die Pflanzen des Monats…",
+            "Die Auswahl gilt auf allen Telefonen, und „Alles anzeigen“ stellt alles wieder her.",
+            "Was Ihre Aufmerksamkeit braucht, erscheint immer."
+          ],
+          "ou": "Übersicht, ganz unten › Auswählen, was erscheint"
+        },
+        "es": {
+          "titre": "Su panel, como usted quiera",
+          "pourquoi": "No todo el mundo quiere ver lo mismo en la pantalla.",
+          "changements": [
+            "Un interruptor para cada cosa: la cabecera, la luna, la fiesta del día, cada ficha, cada zona, cada módulo, las plantas del mes…",
+            "La elección es la misma en todos los teléfonos, y «Mostrar todo» lo vuelve a poner todo.",
+            "Lo que pide su atención se muestra siempre."
+          ],
+          "ou": "Panel, abajo del todo › Elegir lo que se muestra"
+        },
+        "it": {
+          "titre": "Il tuo cruscotto, come vuoi tu",
+          "pourquoi": "Non tutti vogliono vedere le stesse cose sullo schermo.",
+          "changements": [
+            "Un interruttore per ogni cosa: la fascia, la luna, la festa del giorno, ogni riquadro, ogni zona, ogni modulo, le piante del mese…",
+            "La scelta è la stessa su tutti i telefoni, e «Mostra tutto» rimette tutto.",
+            "Ciò che richiede la tua attenzione si vede sempre."
+          ],
+          "ou": "Cruscotto, in fondo › Scegli cosa mostrare"
+        }
+      }
+    },
+    {
       "version": "2.2.357",
       "date": "2026-12-24",
       "cartes": [
