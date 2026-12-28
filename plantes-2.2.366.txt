@@ -12,6 +12,9 @@ ALFRED-PLANTES 1
 # (https://www.gbif.org) ; les suivants : un ancien nom encore écrit sur les étiquettes, ou une espèce qui s'arrose pareil.
 # v2.2.277 : 1789 et 1790, les lys asiatiques et orientaux (mêmes besoins en eau que le lys, 1302 ; RHS et gardenia.net
 # pour la floraison : juin et juillet, puis juillet et août).
+# v2.2.366 : codes 5025 à 5204, 76 plantes du site « Mon jardin, avec Alfred », sous le même code que sur le site ; seulement
+# celles qu'Alfred ne connaissait sous aucun nom (vérifié par commun/plantes_test.cpp). Besoins tirés de la plante la plus proche,
+# avec ses écarts ; noms savants vérifiés dans GBIF. Les codes 5000 à 5999 sont ceux du site : la liste continue à 1791.
 1000;0;45;105;1;-5;28;0FC;3F0;3FC;Chou-rave;Kohlrabi;Cavolo rapa;Colirrábano;Kohlrabi;chou rave|choux raves|kohlrabi|cavolo rapa|colirrabano
 1001;0;40;105;1;-15;28;03C;E03;7FC;Panais;Parsnip;Pastinaca;Chirivía;Pastinake;panais|parsnip|parsnips|pastinaca|chirivia|pastinaken
 1002;0;40;105;0;-15;28;01C;E03;7FC;Salsifis;Salsify;Scorzonera;Salsifí;Schwarzwurzel;salsifis|scorsonere|salsify|scorzonera|salsifi|schwarzwurzel
@@ -330,6 +333,82 @@ ALFRED-PLANTES 1
 1788;6;40;85;1;-5;35;038;000;3FC;Dichondra;Kidney weed;Dicondra;Oreja de ratón;Nierenwinde;dichondra repens|dichondre
 1789;3;50;80;1;-20;32;60C;060;1FC;Lys asiatique;Asiatic lily;Giglio asiatico;Azucena asiática;Asiatische Lilie;lis asiatique|lys asiatiques|lilium asiatique|lilium asiatic|asiatic lilies|gigli asiatici|azucenas asiaticas|lirio asiatico|asiatische lilien
 1790;3;50;80;1;-20;32;60C;0C0;1FC;Lys oriental;Oriental lily;Giglio orientale;Azucena oriental;Orientalische Lilie;lis oriental|lys orientaux|lilium oriental|lys stargazer|stargazer|oriental lilies|gigli orientali|azucenas orientales|lirio oriental|orientalische lilien
+5025;1;50;70;0;-1;35;018;F01;3FC;Citron vert;Lime;Lime;Limero;Limette;citron vert|citrons verts|lime|limes|limettier|citronnier vert|lima acida|limero|limette
+5029;1;50;95;1;-25;30;E07;060;3FC;Caseille;Jostaberry;Josta;Josta;Jostabeere;caseille|caseilles|casseille|caseillier|jostaberry|josta|jostabeere
+5030;1;50;90;1;-30;35;C07;180;3F8;Cornouiller mâle;Cornelian cherry;Corniolo maschio;Cornejo macho;Gelber Hartriegel;cornouiller male|cornouille|cornouilles|cornelian cherry|corniolo maschio|cornejo macho|gelber hartriegel
+5033;1;50;95;1;-35;30;E07;030;1F8;Baie de mai;Honeyberry;Mirtillo siberiano;Madreselva azul;Maibeere;baies de mai|camerisier|camerise|camerises|chevrefeuille comestible|chevrefeuille bleu|haskap|honeyberry|mirtillo siberiano|madreselva azul|maibeere|honigbeere
+5034;1;50;90;1;-25;35;C07;300;3F8;Asiminier;Pawpaw;Asimina;Asimina;Papau;asiminier|asiminiers|asimine|pawpaw|asimina|papau|indianerbanane
+5035;1;50;85;0;-20;40;C07;1C0;3F8;Mûrier noir;Black mulberry;Gelso nero;Morera negra;Schwarze Maulbeere;murier noir|muriers noirs|murier blanc|mulberry|black mulberry|gelso|gelso nero|morera|morera negra|maulbeere|maulbeerbaum|schwarze maulbeere
+5036;1;50;70;0;-10;35;018;C00;3FC;Yuzu;Yuzu;Yuzu;Yuzu;Yuzu;yuzu|yuzus
+5041;2;70;60;0;-12;40;01C;3F8;3FC;Thym citron;Lemon thyme;Timo limone;Tomillo limonero;Zitronenthymian;thym citron|thym citronne|lemon thyme|timo limone|tomillo limonero|tomillo limon|zitronenthymian
+5044;2;45;85;2;-25;32;31C;018;3FC;Aspérule odorante;Sweet woodruff;Stellina odorosa;Asperilla olorosa;Waldmeister;asperule|asperule odorante|reine des bois|sweet woodruff|woodruff|stellina odorosa|asperilla|asperilla olorosa|waldmeister
+5045;2;45;90;0;-25;32;31C;1C0;3FC;Guimauve;Marsh mallow;Altea;Malvavisco;Eibisch;guimauve|guimauves|marsh mallow|marshmallow|altea|malvavisco|eibisch
+5046;2;45;90;1;-30;32;31C;300;3FC;Valériane;Valerian;Valeriana officinale;Valeriana común;Baldrian;valeriane|valerianes|valeriane officinale|valerian|valeriana officinale|valeriana comun|baldrian
+5048;2;65;60;0;-10;38;01C;0E0;3F8;Hélichryse;Curry plant;Elicriso;Helicriso;Currykraut;helichryse|helichryses|immortelle d italie|plante curry|curry plant|elicriso|helicriso|currykraut
+5049;3;50;80;0;-20;32;31C;1F0;3FC;Mauve;Mallow;Malva;Malva;Malve;mauve|mauves|mauve sylvestre|mallow|common mallow|malva|malve|wilde malve
+5063;3;55;75;0;-25;30;700;01C;E1F;Muscari;Grape hyacinth;Muscari;Muscari;Traubenhyazinthe;muscari|muscaris|jacinthe a grappes|grape hyacinth|traubenhyazinthe|traubenhyazinthen
+5064;3;55;75;0;-25;30;700;030;E1F;Ail d'ornement;Ornamental onion;Aglio ornamentale;Ajo ornamental;Zierlauch;ail d ornement|allium|alliums|ail geant|ornamental onion|aglio ornamentale|ajo ornamental|zierlauch
+5065;3;45;85;1;-30;28;304;038;1FC;Myosotis;Forget-me-not;Nontiscordardimé;Nomeolvides;Vergissmeinnicht;myosotis|ne m oubliez pas|forget me not|nontiscordardime|non ti scordar di me|nomeolvides|vergissmeinnicht
+5066;3;45;85;0;-25;32;31C;1E0;3FC;Monarde;Bee balm;Monarda;Monarda;Goldmelisse;monarde|monardes|the d oswego|bee balm|beebalm|monarda|goldmelisse|indianernessel
+5067;3;60;70;0;-8;35;018;3E0;3FC;Penstemon;Beardtongue;Penstemon;Penstemon;Bartfaden;penstemon|penstemons|galane|beardtongue|bartfaden
+5068;3;55;70;0;-25;38;31C;1E0;3F8;Scabieuse;Scabious;Scabiosa;Escabiosa;Skabiose;scabieuse|scabieuses|scabious|pincushion flower|scabiosa|vedovina|escabiosa|skabiose
+5069;3;50;75;1;-25;32;31C;0F0;3FC;Campanule;Bellflower;Campanula;Campánula;Glockenblume;campanule|campanules|campanule des murs|bellflower|campanula|glockenblume|glockenblumen
+5070;3;65;60;0;-20;38;31C;01C;3FC;Aubriète;Aubrieta;Aubrezia;Aubrieta;Blaukissen;aubriete|aubrietes|aubrietia|aubrieta|aubrezia|blaukissen
+5071;3;65;60;0;-25;38;31C;018;3FC;Corbeille d'or;Basket of gold;Alisso giallo;Cestillo de oro;Felsen-Steinkraut;corbeille d or|corbeilles d or|alysse des rochers|alysse saxatile|basket of gold|golden alyssum|alisso giallo|cestillo de oro|felsen steinkraut
+5072;3;65;60;0;-25;38;31C;038;3FC;Corbeille d'argent;Evergreen candytuft;Iberide;Carraspique;Schleifenblume;corbeille d argent|corbeilles d argent|iberis|thlaspi vivace|candytuft|evergreen candytuft|iberide|carraspique|schleifenblume
+5073;3;55;80;0;2;35;018;3C0;3F8;Reine-marguerite;China aster;Astro della Cina;Aster de China;Sommeraster;reine marguerite|reines marguerites|aster de chine|china aster|astro della cina|aster de china|reina margarita|sommeraster
+5074;3;50;80;0;4;32;038;3C0;3F8;Volubilis;Morning glory;Ipomea;Campanilla morada;Prunkwinde;volubilis|ipomee|ipomees|morning glory|ipomea|campanilla|campanilla morada|prunkwinde
+5075;3;55;80;0;0;35;018;3C0;3F8;Belle-de-nuit;Four o'clock flower;Bella di notte;Dondiego de noche;Wunderblume;belle de nuit|belles de nuit|four o clock|four o clock flower|bella di notte|dondiego de noche|don diego de noche|wunderblume
+5076;3;65;60;0;-8;38;018;000;3FC;Cinéraire maritime;Dusty miller;Cineraria marittima;Cineraria marítima;Silber-Greiskraut;cineraire|cineraires|cineraire maritime|senecon maritime|senecon cineraire|dusty miller|silver ragwort|cineraria|cineraria marittima|cineraria maritima|silber greiskraut
+5077;3;45;85;1;8;35;030;000;3F0;Coléus;Coleus;Coleus;Cóleo;Buntnessel;coleus|vieux garcon|coleo|buntnessel|buntnesseln
+5078;3;50;75;1;-12;30;31C;0E0;3FC;Acanthe;Bear's breeches;Acanto;Acanto;Akanthus;acanthe|acanthes|bear s breeches|acanthus|acanto|akanthus
+5079;3;50;75;2;-30;30;31C;01C;3FC;Pulmonaire;Lungwort;Polmonaria;Pulmonaria;Lungenkraut;pulmonaire|pulmonaires|lungwort|polmonaria|pulmonaria|lungenkraut
+5080;3;45;85;2;-30;28;31C;038;1FC;Cœur-de-Marie;Bleeding heart;Cuor di Maria;Corazón sangrante;Tränendes Herz;coeur de marie|coeurs de marie|coeur de jeannette|dicentra|bleeding heart|cuor di maria|corazon sangrante|tranendes herz
+5081;3;50;85;0;-12;35;01C;1C0;1F8;Crocosmia;Montbretia;Crocosmia;Crocosmia;Montbretie;crocosmia|crocosmias|montbretia|montbretias|montbretie
+5082;3;75;30;0;-30;40;31C;060;3F8;Joubarbe;Houseleek;Semprevivo;Siempreviva;Hauswurz;joubarbe|joubarbes|artichaut des toits|sempervivum|houseleek|hens and chicks|semprevivo|siempreviva|hauswurz|dachwurz
+5083;3;55;75;0;-15;32;30C;1E0;1FC;Pavot de Californie;California poppy;Papavero della California;Amapola de California;Goldmohn;pavot de californie|pavots de californie|eschscholzia|california poppy|californian poppy|papavero della california|escolzia|amapola de california|goldmohn|kalifornischer mohn
+5085;3;55;75;0;-10;32;0FC;1E0;3FC;Phacélie;Phacelia;Facelia;Facelia;Bienenfreund;phacelie|phacelies|phacelia|facelia|bienenfreund
+5086;3;35;90;1;0;28;018;3F0;3F8;Bacopa;Bacopa;Bacopa;Bacopa;Schneeflockenblume;bacopa|bacopas|sutera|schneeflockenblume
+5087;3;55;70;0;-30;38;31C;1C0;3F8;Liatris;Blazing star;Liatride;Liatris;Prachtscharte;liatris|plume du kansas|blazing star|gayfeather|liatride|prachtscharte
+5088;3;45;85;0;-25;32;31C;0E0;3FC;Véronique en épis;Spiked speedwell;Veronica spigata;Verónica en espiga;Ähriger Ehrenpreis;veronique|veroniques|veronique en epis|speedwell|spiked speedwell|veronica|veronica spigata|veronica en espiga|ehrenpreis|ahriger ehrenpreis
+5089;3;65;60;0;-30;38;31C;1E0;3FC;Gypsophile;Baby's breath;Gipsofila;Gipsófila;Schleierkraut;gypsophile|gypsophiles|baby s breath|gypsophila|gipsofila|velo da sposa|schleierkraut
+5090;3;65;60;0;-20;38;31C;1F0;3FC;Valériane rouge;Red valerian;Valeriana rossa;Valeriana roja;Rote Spornblume;valeriane rouge|valerianes rouges|valeriane des jardins|centranthe|lilas d espagne|red valerian|valeriana rossa|valeriana roja|rote spornblume|spornblume
+5091;3;75;40;0;-15;40;118;3E0;3F8;Pourpier vivace;Ice plant;Delosperma;Delosperma;Mittagsblume;pourpier vivace|pourpiers vivaces|delosperma|ice plant|mittagsblume|mittagsblumen
+5092;3;65;60;0;-25;38;31C;0F0;3FC;Lin bleu;Blue flax;Lino azzurro;Lino azul;Blauer Lein;lin bleu|lin vivace|perennial flax|blue flax|lino azzurro|lino azul|blauer lein|staudenlein
+5093;3;55;80;0;2;35;038;3C0;3F8;Immortelle à bractées;Strawflower;Elicriso a brattee;Flor de paja;Strohblume;immortelle a bractees|immortelles a bractees|immortelle annuelle|fleur de paille|strawflower|elicriso a brattee|flor de paja|strohblume
+5094;3;50;85;0;2;35;038;3F0;3F0;Verveine des jardins;Garden verbena;Verbena da giardino;Verbena de jardín;Garten-Verbene;verveine des jardins|verveines des jardins|verveine annuelle|verveine retombante|verveines retombantes|garden verbena|verbena da giardino|verbena de jardin|garten verbene
+5123;5;50;75;1;-20;32;70C;030;3FC;Houx;Holly;Agrifoglio;Acebo;Stechpalme;houx|holly|agrifoglio|acebo|stechpalme
+5124;5;50;80;2;-15;35;E07;00C;3FC;Aucuba;Spotted laurel;Aucuba;Aucuba;Aukube;aucuba|aucubas|aucuba du japon|spotted laurel|japanese laurel|aukube
+5125;5;50;80;1;-15;35;E07;020;3FC;Laurier du Portugal;Portuguese laurel;Lauro del Portogallo;Laurel de Portugal;Portugiesischer Kirschlorbeer;laurier du portugal|lauriers du portugal|laurier portugais|portuguese laurel|portugal laurel|lauro del portogallo|laurel de portugal|portugiesischer kirschlorbeer
+5128;5;55;75;0;-20;38;E0F;1C0;3FC;Bignone;Trumpet vine;Bignonia;Bignonia;Trompetenblume;bignone|bignones|campsis|jasmin de virginie|trumpet vine|trumpet creeper|bignonia|trompetenblume|klettertrompete
+5129;5;55;75;1;-25;38;E0F;000;3FC;Vigne vierge;Boston ivy;Vite vergine;Parra virgen;Wilder Wein;vigne vierge|vignes vierges|parthenocissus|boston ivy|virginia creeper|vite vergine|vite del canada|parra virgen|vina virgen|wilder wein|jungfernrebe
+5131;5;65;60;0;-25;40;C07;0E0;3FC;Arbre à perruque;Smoke tree;Albero della nebbia;Árbol de las pelucas;Perückenstrauch;arbre a perruque|arbres a perruque|cotinus|fustet|smoke tree|smoke bush|albero della nebbia|scotano|arbol de las pelucas|arbol del humo|peruckenstrauch
+5132;5;50;85;0;-35;30;C07;030;3F8;Sorbier des oiseleurs;Rowan;Sorbo degli uccellatori;Serbal de los cazadores;Eberesche;sorbier|sorbiers|sorbier des oiseaux|sorbier des oiseleurs|rowan|mountain ash|sorbo degli uccellatori|serbal|serbal de los cazadores|eberesche|vogelbeere
+5133;5;55;75;0;-30;35;E07;010;3FC;Aubépine;Hawthorn;Biancospino;Espino albar;Weißdorn;aubepine|aubepines|epine blanche|hawthorn|biancospino|espino albar|majuelo|weissdorn
+5134;5;50;80;0;-25;40;C07;00C;3FC;Cerisier du Japon;Japanese cherry;Ciliegio giapponese;Cerezo japonés;Japanische Zierkirsche;cerisier du japon|cerisiers du japon|cerisier a fleurs|cerisiers a fleurs|prunus a fleurs|sakura|japanese cherry|flowering cherry|ciliegio giapponese|ciliegio da fiore|cerezo japones|japanische zierkirsche|zierkirsche
+5135;5;55;75;1;-25;35;E07;018;3FC;Corète du Japon;Japanese kerria;Kerria;Kerria;Ranunkelstrauch;corete|corete du japon|japanese kerria|kerria|kerrie|ranunkelstrauch
+5136;5;70;55;0;-20;42;31C;038;3FC;Genêt;Broom;Ginestra;Retama negra;Besenginster;genet|genets|genet a balais|cytise a balais|broom|scotch broom|ginestra|ginestra dei carbonai|retama|retama negra|besenginster|ginster
+5137;5;40;95;0;-25;30;C07;000;3F8;Liquidambar;Sweetgum;Liquidambar;Liquidámbar;Amberbaum;liquidambar|liquidambars|copalme|copalme d amerique|sweetgum|sweet gum|amberbaum
+5138;5;45;90;0;-30;38;C07;018;3F8;Marronnier;Horse chestnut;Ippocastano;Castaño de Indias;Rosskastanie;marronnier|marronniers|marronnier d inde|horse chestnut|ippocastano|castano de indias|rosskastanie
+5139;5;65;60;0;-30;40;C07;030;3FC;Robinier;Black locust;Robinia;Robinia;Robinie;robinier|robiniers|faux acacia|black locust|false acacia|robinia|falsa acacia|robinie|scheinakazie
+5142;5;65;55;0;-12;42;70C;000;3FC;Palmier nain;Dwarf fan palm;Palma nana;Palmito;Zwergpalme;palmier nain|palmiers nains|chamaerops|palmier de mediterranee|dwarf fan palm|european fan palm|palma nana|palmito|zwergpalme
+5143;5;45;80;1;-10;30;70C;007;3FC;Daphné;Daphne;Dafne;Dafne;Seidelbast;daphne|daphnes|bois joli|bois gentil|winter daphne|dafne|seidelbast
+5144;5;55;75;0;-30;35;E07;030;3FC;Kolkwitzia;Beauty bush;Kolkwitzia;Kolkwitzia;Kolkwitzie;kolkwitzia|kolkwitzias|buisson de beaute|beauty bush|kolkwitzie
+5145;5;40;95;0;-30;30;C07;030;3F8;Tulipier de Virginie;Tulip tree;Liriodendro;Tulípero de Virginia;Tulpenbaum;tulipier|tulipiers|tulipier de virginie|tulip tree|tulip poplar|liriodendro|albero dei tulipani|tulipero|tulipero de virginia|tulpenbaum
+5146;5;65;60;0;-20;40;C07;018;3FC;Paulownia;Foxglove tree;Paulonia;Paulonia;Blauglockenbaum;paulownia|paulownias|arbre imperial|empress tree|foxglove tree|paulonia|blauglockenbaum|kaiserbaum
+5152;5;75;40;0;-20;42;70C;0C0;3FC;Yucca de jardin;Adam's needle;Yucca da giardino;Yuca de jardín;Garten-Yucca;yucca de jardin|yuccas de jardin|yucca filamenteux|yucca exterieur|adam s needle|yucca da giardino|yuca de jardin|garten yucca|palmlilie
+5154;5;55;75;0;-30;35;E07;070;3FC;Églantier;Dog rose;Rosa canina;Escaramujo;Hundsrose;eglantier|eglantiers|eglantine|rosier sauvage|cynorrhodon|cynorhodon|dog rose|rosa selvatica|escaramujo|rosal silvestre|hundsrose|hagebutte
+5156;5;30;100;0;-25;35;C07;000;3FC;Saule crevette;Dappled willow;Salice giapponese;Sauce japonés;Harlekinweide;saule crevette|saules crevette|saule panache|hakuro nishiki|dappled willow|flamingo willow|salice giapponese|sauce japones|harlekinweide
+5191;4;20;85;3;8;28;000;000;3FC;Capillaire;Maidenhair fern;Capelvenere;Culantrillo;Frauenhaarfarn;capillaire|capillaires|adiantum|maidenhair fern|capelvenere|culantrillo|frauenhaarfarn
+5194;4;10;110;1;3;32;01C;000;3FC;Papyrus;Umbrella sedge;Papiro;Papiro;Zypergras;papyrus|cyperus|umbrella sedge|umbrella papyrus|papiro|zypergras
+5195;4;55;55;3;8;30;E01;807;3FC;Amaryllis;Amaryllis;Amarillide;Amarilis;Ritterstern;amaryllis|amaryllis de noel|hippeastrum|amarillide|amarilis|ritterstern
+5196;4;80;30;1;3;38;01C;000;3FC;Pied d'éléphant;Ponytail palm;Beaucarnea;Pata de elefante;Elefantenfuß;pied d elephant|pieds d elephant|beaucarnea|nolina|ponytail palm|pata de elefante|elefantenfuss
+5197;4;85;30;3;5;35;01C;000;1F8;Haworthia;Haworthia;Haworthia;Haworthia;Haworthie;haworthia|haworthias|plante zebre|zebra haworthia|haworthie
+5198;4;15;90;0;-5;32;01C;000;3FC;Dionée;Venus flytrap;Dionea;Venus atrapamoscas;Venusfliegenfalle;dionee|dionees|attrape mouche|attrape mouches|plante carnivore|plantes carnivores|venus flytrap|venus fly trap|carnivorous plant|dionea|pianta carnivora|planta carnivora|venus atrapamoscas|atrapamoscas|venusfliegenfalle|fleischfressende pflanze
+5199;4;40;70;3;10;32;01C;1F0;3FC;Jasmin de Madagascar;Madagascar jasmine;Gelsomino del Madagascar;Jazmín de Madagascar;Kranzschlinge;jasmin de madagascar|stephanotis|madagascar jasmine|gelsomino del madagascar|jazmin de madagascar|kranzschlinge
+5200;4;80;35;3;5;38;01C;000;3FC;Collier de perles;String of pearls;Pianta del rosario;Planta rosario;Erbsenpflanze;collier de perles|colliers de perles|string of pearls|pianta del rosario|planta rosario|planta del rosario|erbsenpflanze
+5203;4;30;80;3;10;30;01C;000;3FC;Bégonia rex;Rex begonia;Begonia rex;Begonia rex;Rex-Begonie;begonia rex|begonias rex|begonia a feuilles|begonia royal|rex begonia|konigsbegonie|blattbegonie
+5204;0;50;100;0;8;32;030;380;3F0;Kiwano;Horned melon;Kiwano;Kiwano;Horngurke;kiwano|kiwanos|concombre a cornes|concombre cornu|melon a cornes|horned melon|horned cucumber|hornmelone|horngurke
 # Les noms scientifiques (v2.2.278)
 #=1;Solanum lycopersicum|Lycopersicon esculentum
 #=2;Phaseolus vulgaris
@@ -734,3 +813,79 @@ ALFRED-PLANTES 1
 #=1788;Dichondra repens|Dichondra argentea
 #=1789;Lilium hybridum
 #=1790;Lilium auratum|Lilium speciosum
+#=5025;Citrus latifolia|Citrus aurantiifolia
+#=5029;Ribes nidigrolaria
+#=5030;Cornus mas
+#=5033;Lonicera caerulea
+#=5034;Asimina triloba
+#=5035;Morus nigra|Morus alba
+#=5036;Citrus junos
+#=5041;Thymus citriodorus
+#=5044;Galium odoratum
+#=5045;Althaea officinalis
+#=5046;Valeriana officinalis
+#=5048;Helichrysum italicum
+#=5049;Malva sylvestris
+#=5063;Muscari armeniacum
+#=5064;Allium giganteum|Allium hollandicum
+#=5065;Myosotis sylvatica
+#=5066;Monarda didyma
+#=5067;Penstemon hartwegii
+#=5068;Scabiosa columbaria
+#=5069;Campanula poscharskyana|Campanula portenschlagiana|Campanula carpatica
+#=5070;Aubrieta deltoidea
+#=5071;Aurinia saxatilis|Alyssum saxatile
+#=5072;Iberis sempervirens
+#=5073;Callistephus chinensis
+#=5074;Ipomoea purpurea|Ipomoea tricolor
+#=5075;Mirabilis jalapa
+#=5076;Jacobaea maritima|Senecio cineraria
+#=5077;Coleus scutellarioides|Solenostemon scutellarioides|Plectranthus scutellarioides
+#=5078;Acanthus mollis
+#=5079;Pulmonaria officinalis
+#=5080;Lamprocapnos spectabilis|Dicentra spectabilis
+#=5081;Crocosmia crocosmiiflora
+#=5082;Sempervivum tectorum
+#=5083;Eschscholzia californica
+#=5085;Phacelia tanacetifolia
+#=5086;Chaenostoma cordatum|Sutera cordata
+#=5087;Liatris spicata
+#=5088;Veronica spicata
+#=5089;Gypsophila paniculata
+#=5090;Centranthus ruber
+#=5091;Delosperma cooperi
+#=5092;Linum perenne
+#=5093;Xerochrysum bracteatum|Helichrysum bracteatum
+#=5094;Verbena hybrida|Glandularia hybrida
+#=5123;Ilex aquifolium
+#=5124;Aucuba japonica
+#=5125;Prunus lusitanica
+#=5128;Campsis radicans
+#=5129;Parthenocissus tricuspidata|Parthenocissus quinquefolia
+#=5131;Cotinus coggygria
+#=5132;Sorbus aucuparia
+#=5133;Crataegus monogyna|Crataegus laevigata
+#=5134;Prunus serrulata
+#=5135;Kerria japonica
+#=5136;Cytisus scoparius
+#=5137;Liquidambar styraciflua
+#=5138;Aesculus hippocastanum
+#=5139;Robinia pseudoacacia
+#=5142;Chamaerops humilis
+#=5143;Daphne odora|Daphne mezereum
+#=5144;Kolkwitzia amabilis
+#=5145;Liriodendron tulipifera
+#=5146;Paulownia tomentosa
+#=5152;Yucca filamentosa
+#=5154;Rosa canina
+#=5156;Salix integra
+#=5191;Adiantum raddianum|Adiantum capillus-veneris
+#=5194;Cyperus alternifolius|Cyperus papyrus
+#=5195;Hippeastrum hybridum
+#=5196;Beaucarnea recurvata
+#=5197;Haworthiopsis attenuata|Haworthiopsis fasciata
+#=5198;Dionaea muscipula
+#=5199;Stephanotis floribunda
+#=5200;Curio rowleyanus|Senecio rowleyanus
+#=5203;Begonia rex
+#=5204;Cucumis metuliferus
