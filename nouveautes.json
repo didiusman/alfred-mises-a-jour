@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.366",
+      "date": "2026-12-28",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "76 plantes de plus",
+          "pourquoi": "Le site « Mon jardin, avec Alfred » connaissait des plantes qu'Alfred n'avait pas.",
+          "changements": [
+            "Alfred connaît maintenant 479 plantes : kiwano, yuzu, mûrier noir, myosotis, campanule, joubarbe, houx, genêt, dionée et bien d'autres.",
+            "Chacune a son besoin en eau, son soleil, le froid qu'elle supporte, ses mois et son engrais.",
+            "Aucun doublon : celles qu'Alfred comprenait déjà sous un autre nom ne sont pas ajoutées une deuxième fois."
+          ],
+          "ou": "Interface 3 › Plantes ; ou une zone › Mes plantations."
+        },
+        "en": {
+          "titre": "76 more plants",
+          "pourquoi": "The website “Mon jardin, avec Alfred” knew plants that Alfred did not have.",
+          "changements": [
+            "Alfred now knows 479 plants: horned melon, yuzu, black mulberry, forget-me-not, bellflower, houseleek, holly, broom, Venus flytrap and many more.",
+            "Each one has its water needs, its sunlight, the cold it can take, its months and its fertiliser.",
+            "No duplicates: plants Alfred already understood under another name are not added a second time."
+          ],
+          "ou": "Interface 3 › Plants; or a zone › My plants."
+        },
+        "de": {
+          "titre": "76 Pflanzen mehr",
+          "pourquoi": "Die Website „Mon jardin, avec Alfred“ kannte Pflanzen, die Alfred nicht hatte.",
+          "changements": [
+            "Alfred kennt jetzt 479 Pflanzen: Horngurke, Yuzu, Schwarze Maulbeere, Vergissmeinnicht, Glockenblume, Hauswurz, Stechpalme, Besenginster, Venusfliegenfalle und viele mehr.",
+            "Jede hat ihren Wasserbedarf, ihr Licht, die Kälte, die sie verträgt, ihre Monate und ihren Dünger.",
+            "Keine Doppelten: Pflanzen, die Alfred schon unter einem anderen Namen kannte, werden nicht noch einmal hinzugefügt."
+          ],
+          "ou": "Oberfläche 3 › Pflanzen; oder eine Zone › Meine Pflanzen."
+        },
+        "es": {
+          "titre": "76 plantas más",
+          "pourquoi": "El sitio «Mon jardin, avec Alfred» conocía plantas que Alfred no tenía.",
+          "changements": [
+            "Alfred conoce ahora 479 plantas: kiwano, yuzu, morera negra, nomeolvides, campánula, siempreviva, acebo, retama, venus atrapamoscas y muchas más.",
+            "Cada una tiene su necesidad de agua, su sol, el frío que soporta, sus meses y su abono.",
+            "Sin duplicados: las que Alfred ya entendía con otro nombre no se añaden por segunda vez."
+          ],
+          "ou": "Interfaz 3 › Plantas; o una zona › Mis plantas."
+        },
+        "it": {
+          "titre": "76 piante in più",
+          "pourquoi": "Il sito «Mon jardin, avec Alfred» conosceva piante che Alfred non aveva.",
+          "changements": [
+            "Alfred conosce ora 479 piante: kiwano, yuzu, gelso nero, nontiscordardimé, campanula, semprevivo, agrifoglio, ginestra, dionea e molte altre.",
+            "Ognuna ha il suo bisogno d'acqua, il suo sole, il freddo che sopporta, i suoi mesi e il suo concime.",
+            "Nessun doppione: quelle che Alfred capiva già con un altro nome non vengono aggiunte una seconda volta."
+          ],
+          "ou": "Interfaccia 3 › Piante; o una zona › Le mie piante."
+        }
+      }
+    },
+    {
       "version": "2.2.365",
       "date": "2026-12-27",
       "cartes": [
@@ -11589,65 +11649,6 @@
             "Die Menüs von Glocke, Favoriten und Profil bleiben ganz sichtbar."
           ],
           "ou": "Alle Seiten, vor allem Einstellungen › Wer benachrichtigt wird"
-        }
-      }
-    },
-    {
-      "version": "2.2.153",
-      "date": "2026-11-19",
-      "cartes": [
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Le Jardin se règle entièrement dans la nouvelle interface",
-          "pourquoi": "Trois réglages d'Alfred Jardin n'étaient encore que dans l'ancien site.",
-          "changements": [
-            "Le nombre de zones, de 0 à 10.",
-            "L'eau : la cuve, l'eau de ville ou les deux.",
-            "Se connecter par : la box, le Wi-Fi d'Alfred Central, ou le meilleur des deux."
-          ],
-          "ou": "Réglages › Le boîtier, Eau, et Piloté par Alfred Central"
-        },
-        "en": {
-          "titre": "The Garden box is fully set up in the new interface",
-          "pourquoi": "Three Alfred Garden settings were still only in the old site.",
-          "changements": [
-            "The number of zones, from 0 to 10.",
-            "Water: the tank, mains water, or both.",
-            "Connect through: the router, Alfred Central's Wi-Fi, or the better of the two."
-          ],
-          "ou": "Settings › The box, Water, and Controlled by Alfred Central"
-        },
-        "it": {
-          "titre": "Il Giardino si imposta interamente nella nuova interfaccia",
-          "pourquoi": "Tre impostazioni di Alfred Giardino erano ancora solo nel vecchio sito.",
-          "changements": [
-            "Il numero di zone, da 0 a 10.",
-            "L'acqua: il serbatoio, l'acqua di rete o entrambi.",
-            "Collegarsi tramite: il router, il Wi-Fi di Alfred Centrale o il migliore dei due."
-          ],
-          "ou": "Impostazioni › Il box, Acqua e Comandato da Alfred Centrale"
-        },
-        "es": {
-          "titre": "El Jardín se ajusta por completo en la nueva interfaz",
-          "pourquoi": "Tres ajustes de Alfred Jardín seguían solo en el sitio antiguo.",
-          "changements": [
-            "El número de zonas, de 0 a 10.",
-            "El agua: el depósito, el agua de red o las dos.",
-            "Conectarse por: el router, el Wi-Fi de Alfred Central o el mejor de los dos."
-          ],
-          "ou": "Ajustes › La caja, Agua y Controlado por Alfred Central"
-        },
-        "de": {
-          "titre": "Der Garten lässt sich ganz in der neuen Oberfläche einstellen",
-          "pourquoi": "Drei Einstellungen von Alfred Garten gab es noch nur auf der alten Seite.",
-          "changements": [
-            "Die Zahl der Zonen, von 0 bis 10.",
-            "Das Wasser: der Tank, Leitungswasser oder beides.",
-            "Verbinden über: den Router, das WLAN von Alfred Central oder das bessere von beiden."
-          ],
-          "ou": "Einstellungen › Das Gerät, Wasser und Gesteuert von Alfred Central"
         }
       }
     }
