@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.369",
+      "date": "2026-12-29",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Plus simple : plus de codes, et chaque plante dans sa zone",
+          "pourquoi": "Une fois entré dans Alfred, tout s'ouvre, et une plante se range d'un appui.",
+          "changements": [
+            "Plus de mode ni de code : seul le mot de passe pour entrer reste.",
+            "Sur la fiche d'une plante, « Ajouter » à côté de chacune de vos zones.",
+            "« Mon jardin » montre vos zones et ce qui y pousse."
+          ],
+          "ou": "Interface 3 › Mon jardin."
+        },
+        "en": {
+          "titre": "Simpler: no more codes, and every plant in its zone",
+          "pourquoi": "Once inside Alfred everything opens, and a plant is placed with one tap.",
+          "changements": [
+            "No more modes or codes: only the password to get in remains.",
+            "On a plant's sheet, “Add” next to each of your zones.",
+            "“My garden” shows your zones and what grows there."
+          ],
+          "ou": "Interface 3 › My garden."
+        },
+        "de": {
+          "titre": "Einfacher: keine Codes mehr, und jede Pflanze in ihrer Zone",
+          "pourquoi": "Einmal in Alfred, steht alles offen, und eine Pflanze ist mit einem Tippen eingeordnet.",
+          "changements": [
+            "Keine Modi und Codes mehr: Nur das Passwort zum Eintreten bleibt.",
+            "Auf dem Blatt einer Pflanze steht „Hinzufügen“ neben jeder Ihrer Zonen.",
+            "„Mein Garten“ zeigt Ihre Zonen und was dort wächst."
+          ],
+          "ou": "Oberfläche 3 › Mein Garten."
+        },
+        "es": {
+          "titre": "Más sencillo: sin códigos, y cada planta en su zona",
+          "pourquoi": "Una vez dentro de Alfred todo se abre, y una planta se coloca con un toque.",
+          "changements": [
+            "Sin modos ni códigos: solo queda la contraseña para entrar.",
+            "En la ficha de una planta, «Añadir» junto a cada una de sus zonas.",
+            "«Mi jardín» muestra sus zonas y lo que crece en ellas."
+          ],
+          "ou": "Interfaz 3 › Mi jardín."
+        },
+        "it": {
+          "titre": "Più semplice: niente più codici, e ogni pianta nella sua zona",
+          "pourquoi": "Una volta entrati in Alfred tutto si apre, e una pianta si sistema con un tocco.",
+          "changements": [
+            "Niente più modalità né codici: resta solo la password per entrare.",
+            "Sulla scheda di una pianta, « Aggiungere » accanto a ciascuna delle sue zone.",
+            "« Il mio giardino » mostra le sue zone e ciò che vi cresce."
+          ],
+          "ou": "Interfaccia 3 › Il mio giardino."
+        }
+      }
+    },
+    {
       "version": "2.2.368",
       "date": "2026-12-29",
       "cartes": [
@@ -11609,61 +11669,6 @@
             "Der Pfeil zeigt den Namen der Seite, von der Sie kommen, und bringt Sie dorthin zurück. Öffnen Sie eine Seite direkt, führt er zu ihrer üblichen Seite."
           ],
           "ou": "Oben links auf jeder Seite"
-        }
-      }
-    },
-    {
-      "version": "2.2.156",
-      "date": "2026-11-21",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Vous savez ce que change chaque mise à jour",
-          "pourquoi": "Avant, Alfred proposait une mise à jour sans dire ce qu'elle apportait.",
-          "changements": [
-            "Avant d'installer, la page Mise à jour explique chaque nouvelle version : pourquoi, ce qui change, et où le voir.",
-            "Vous choisissez d'installer ou non : rien ne s'installe sans votre accord."
-          ],
-          "ou": "Réglages › Mise à jour"
-        },
-        "en": {
-          "titre": "You know what each update changes",
-          "pourquoi": "Before, Alfred offered an update without saying what it brought.",
-          "changements": [
-            "Before installing, the Update page explains each new version: why, what changes, and where to see it.",
-            "You choose whether to install: nothing is installed without your consent."
-          ],
-          "ou": "Settings › Update"
-        },
-        "it": {
-          "titre": "Sapete cosa cambia ogni aggiornamento",
-          "pourquoi": "Prima Alfred proponeva un aggiornamento senza dire cosa portava.",
-          "changements": [
-            "Prima di installare, la pagina Aggiornamento spiega ogni nuova versione: perché, cosa cambia e dove vederlo.",
-            "Scegliete voi se installare: nulla si installa senza il vostro consenso."
-          ],
-          "ou": "Impostazioni › Aggiornamento"
-        },
-        "es": {
-          "titre": "Sabe lo que cambia cada actualización",
-          "pourquoi": "Antes, Alfred proponía una actualización sin decir lo que traía.",
-          "changements": [
-            "Antes de instalar, la página Actualización explica cada nueva versión: por qué, qué cambia y dónde verlo.",
-            "Usted decide si instalar: nada se instala sin su consentimiento."
-          ],
-          "ou": "Ajustes › Actualización"
-        },
-        "de": {
-          "titre": "Sie wissen, was jedes Update ändert",
-          "pourquoi": "Früher bot Alfred ein Update an, ohne zu sagen, was es bringt.",
-          "changements": [
-            "Vor der Installation erklärt die Seite Update jede neue Version: warum, was sich ändert und wo man es sieht.",
-            "Sie entscheiden, ob Sie installieren: Nichts wird ohne Ihre Zustimmung installiert."
-          ],
-          "ou": "Einstellungen › Update"
         }
       }
     }
