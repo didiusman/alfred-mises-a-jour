@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.372",
+      "date": "2026-12-29",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un menu de cinq boutons, toujours en bas de l'écran",
+          "pourquoi": "Chaque réglage est à un seul endroit, là où on le cherche.",
+          "changements": [
+            "Accueil, Mes zones, Mon jardin, Alertes, Réglages.",
+            "La ville se règle dans la Météo, qui prévenir dans les Alertes.",
+            "Les branchements et les essais sont rangés dans Réglages › Installation."
+          ],
+          "ou": "Interface 3, en bas de l'écran."
+        },
+        "en": {
+          "titre": "A five-button menu, always at the bottom of the screen",
+          "pourquoi": "Each setting is in one place only, where you look for it.",
+          "changements": [
+            "Home, My zones, My garden, Alerts, Settings.",
+            "The town is set in Weather, who to alert in Alerts.",
+            "Wiring and tests are kept in Settings › Installation."
+          ],
+          "ou": "Interface 3, at the bottom of the screen."
+        },
+        "de": {
+          "titre": "Ein Menü mit fünf Tasten, immer unten am Bildschirm",
+          "pourquoi": "Jede Einstellung ist nur an einem Ort, dort, wo man sie sucht.",
+          "changements": [
+            "Start, Meine Zonen, Mein Garten, Meldungen, Einstellungen.",
+            "Die Stadt wird im Wetter eingestellt, wer benachrichtigt wird in den Meldungen.",
+            "Anschlüsse und Tests stehen unter Einstellungen › Installation."
+          ],
+          "ou": "Oberfläche 3, unten am Bildschirm."
+        },
+        "es": {
+          "titre": "Un menú de cinco botones, siempre abajo en la pantalla",
+          "pourquoi": "Cada ajuste está en un solo sitio, donde se busca.",
+          "changements": [
+            "Inicio, Mis zonas, Mi jardín, Alertas, Ajustes.",
+            "La ciudad se ajusta en el Tiempo, a quién avisar en las Alertas.",
+            "Las conexiones y las pruebas están en Ajustes › Instalación."
+          ],
+          "ou": "Interfaz 3, abajo en la pantalla."
+        },
+        "it": {
+          "titre": "Un menu di cinque pulsanti, sempre in fondo allo schermo",
+          "pourquoi": "Ogni regolazione è in un solo posto, dove la si cerca.",
+          "changements": [
+            "Home, Le mie zone, Il mio giardino, Avvisi, Impostazioni.",
+            "La città si regola nel Meteo, chi avvisare negli Avvisi.",
+            "I collegamenti e le prove sono in Impostazioni › Installazione."
+          ],
+          "ou": "Interfaccia 3, in fondo allo schermo."
+        }
+      }
+    },
+    {
       "version": "2.2.371",
       "date": "2026-12-29",
       "cartes": [
@@ -11627,61 +11687,6 @@
           "changements": [
             "Die Hilfe zeigt jetzt die Anleitung von Alfred Jardin und seinen eigenen Schaltplan, Pin für Pin.",
             "Jede Verbindung hat ihre Zeichnung: Pumpe und Ventil über MOSFET oder Transistor, Display, Zonen 2 bis 10, Fühler."
-          ],
-          "ou": "Hilfe › Schaltplan"
-        }
-      }
-    },
-    {
-      "version": "2.2.159",
-      "date": "2026-11-21",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Un plan de câblage avec des dessins",
-          "pourquoi": "Brancher la centrale, ses résistances et ses transistors était difficile à suivre avec des tableaux seuls.",
-          "changements": [
-            "Chaque branchement a son dessin : résistances avec leurs couleurs, transistors vus de face, ventilateur, mise à jour de la centrale.",
-            "Une liste de vérifications à cocher avant d’allumer."
-          ],
-          "ou": "Aide › Plan de câblage"
-        },
-        "en": {
-          "titre": "A wiring plan with drawings",
-          "pourquoi": "Wiring the control unit, its resistors and its transistors was hard to follow with tables alone.",
-          "changements": [
-            "Each connection has its drawing: resistors with their colours, transistors seen from the front, fan, control unit update.",
-            "A checklist to tick before switching on."
-          ],
-          "ou": "Help › Wiring plan"
-        },
-        "it": {
-          "titre": "Uno schema di cablaggio con disegni",
-          "pourquoi": "Collegare la centralina, le resistenze e i transistor era difficile da seguire con le sole tabelle.",
-          "changements": [
-            "Ogni collegamento ha il suo disegno: resistenze con i colori, transistor visti di fronte, ventola, aggiornamento della centralina.",
-            "Una lista di controlli da spuntare prima di accendere."
-          ],
-          "ou": "Aiuto › Schema di cablaggio"
-        },
-        "es": {
-          "titre": "Un plano de cableado con dibujos",
-          "pourquoi": "Conectar la central, sus resistencias y sus transistores era difícil de seguir solo con tablas.",
-          "changements": [
-            "Cada conexión tiene su dibujo: resistencias con sus colores, transistores vistos de frente, ventilador, actualización de la central.",
-            "Una lista de comprobaciones para marcar antes de encender."
-          ],
-          "ou": "Ayuda › Plano de cableado"
-        },
-        "de": {
-          "titre": "Ein Schaltplan mit Zeichnungen",
-          "pourquoi": "Zentrale, Widerstände und Transistoren anzuschließen war mit Tabellen allein schwer nachzuvollziehen.",
-          "changements": [
-            "Jede Verbindung hat ihre Zeichnung: Widerstände mit ihren Farben, Transistoren von vorn, Lüfter, Update der Zentrale.",
-            "Eine Checkliste zum Abhaken vor dem Einschalten."
           ],
           "ou": "Hilfe › Schaltplan"
         }
