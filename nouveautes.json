@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.367",
+      "date": "2026-12-29",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une photo pour chaque plante",
+          "pourquoi": "On reconnaît une plante plus vite en la voyant qu'en lisant son nom.",
+          "changements": [
+            "Une petite photo à côté du nom de chaque plante : dans vos plantes, la recherche, les fiches, les zones et les plantes du mois.",
+            "Touchez-la : la grande photo arrive d'Internet, avec le nom de son auteur.",
+            "Les petites photos arrivent toutes seules quelques minutes après la mise à jour, et Alfred les garde, même sans Internet."
+          ],
+          "ou": "Interface 3 › Plantes ; ou une zone › Mes plantations."
+        },
+        "en": {
+          "titre": "A photo for every plant",
+          "pourquoi": "You recognise a plant faster by seeing it than by reading its name.",
+          "changements": [
+            "A small photo next to each plant's name: in your plants, the search, the sheets, the zones and the plants of the month.",
+            "Tap it: the large photo comes from the Internet, with its author's name.",
+            "The small photos arrive by themselves a few minutes after the update, and Alfred keeps them, even without Internet."
+          ],
+          "ou": "Interface 3 › Plants; or a zone › My plants."
+        },
+        "de": {
+          "titre": "Ein Foto für jede Pflanze",
+          "pourquoi": "Eine Pflanze erkennt man schneller, wenn man sie sieht, als wenn man ihren Namen liest.",
+          "changements": [
+            "Ein kleines Foto neben dem Namen jeder Pflanze: bei Ihren Pflanzen, in der Suche, in den Datenblättern, den Zonen und den Pflanzen des Monats.",
+            "Tippen Sie darauf: Das große Foto kommt aus dem Internet, mit dem Namen seines Urhebers.",
+            "Die kleinen Fotos kommen einige Minuten nach dem Update von selbst, und Alfred behält sie, auch ohne Internet."
+          ],
+          "ou": "Oberfläche 3 › Pflanzen; oder eine Zone › Meine Pflanzen."
+        },
+        "es": {
+          "titre": "Una foto para cada planta",
+          "pourquoi": "Se reconoce antes una planta viéndola que leyendo su nombre.",
+          "changements": [
+            "Una foto pequeña junto al nombre de cada planta: en sus plantas, la búsqueda, las fichas, las zonas y las plantas del mes.",
+            "Tóquela: la foto grande llega de Internet, con el nombre de su autor.",
+            "Las fotos pequeñas llegan solas unos minutos después de la actualización, y Alfred las guarda, incluso sin Internet."
+          ],
+          "ou": "Interfaz 3 › Plantas; o una zona › Mis plantas."
+        },
+        "it": {
+          "titre": "Una foto per ogni pianta",
+          "pourquoi": "Una pianta si riconosce prima vedendola che leggendone il nome.",
+          "changements": [
+            "Una piccola foto accanto al nome di ogni pianta: nelle vostre piante, nella ricerca, nelle schede, nelle zone e nelle piante del mese.",
+            "Toccatela: la foto grande arriva da Internet, con il nome del suo autore.",
+            "Le piccole foto arrivano da sole qualche minuto dopo l'aggiornamento, e Alfred le conserva, anche senza Internet."
+          ],
+          "ou": "Interfaccia 3 › Piante; o una zona › Le mie piante."
+        }
+      }
+    },
+    {
       "version": "2.2.366",
       "date": "2026-12-28",
       "cartes": [
@@ -11594,61 +11654,6 @@
             "Der Pfeil ← Startseite steht oben in Einstellungen, Zonen, Hilfe und den kommenden Seiten."
           ],
           "ou": "Oben links auf jeder Seite"
-        }
-      }
-    },
-    {
-      "version": "2.2.154",
-      "date": "2026-11-21",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Un affichage propre sur les petits téléphones",
-          "pourquoi": "Sur un téléphone étroit, la page débordait à droite et les menus du haut sortaient de l'écran.",
-          "changements": [
-            "La barre du bas (Accueil, Zones, Aide) reste bien en place.",
-            "Les menus de la cloche, des Favoris et du profil restent entièrement visibles."
-          ],
-          "ou": "Toutes les pages, surtout Réglages › Qui prévenir"
-        },
-        "en": {
-          "titre": "A tidy display on small phones",
-          "pourquoi": "On a narrow phone, the page overflowed to the right and the top menus went off the screen.",
-          "changements": [
-            "The bottom bar (Home, Zones, Help) stays in place.",
-            "The bell, Favourites and profile menus stay fully visible."
-          ],
-          "ou": "Every page, especially Settings › Who to warn"
-        },
-        "it": {
-          "titre": "Una visualizzazione pulita sui telefoni piccoli",
-          "pourquoi": "Su un telefono stretto, la pagina usciva a destra e i menu in alto uscivano dallo schermo.",
-          "changements": [
-            "La barra in basso (Home, Zone, Aiuto) resta al suo posto.",
-            "I menu della campanella, dei Preferiti e del profilo restano interamente visibili."
-          ],
-          "ou": "Tutte le pagine, soprattutto Impostazioni › Chi avvisare"
-        },
-        "es": {
-          "titre": "Una pantalla limpia en los teléfonos pequeños",
-          "pourquoi": "En un teléfono estrecho, la página se salía por la derecha y los menús de arriba salían de la pantalla.",
-          "changements": [
-            "La barra de abajo (Inicio, Zonas, Ayuda) se queda en su sitio.",
-            "Los menús de la campana, de Favoritos y del perfil se ven enteros."
-          ],
-          "ou": "Todas las páginas, sobre todo Ajustes › A quién avisar"
-        },
-        "de": {
-          "titre": "Eine saubere Anzeige auf kleinen Telefonen",
-          "pourquoi": "Auf einem schmalen Telefon lief die Seite rechts über und die Menüs oben ragten aus dem Bildschirm.",
-          "changements": [
-            "Die untere Leiste (Startseite, Zonen, Hilfe) bleibt an ihrem Platz.",
-            "Die Menüs von Glocke, Favoriten und Profil bleiben ganz sichtbar."
-          ],
-          "ou": "Alle Seiten, vor allem Einstellungen › Wer benachrichtigt wird"
         }
       }
     }
