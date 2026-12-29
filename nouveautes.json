@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.370",
+      "date": "2026-12-29",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "« Démarrer ma zone » et son dessin en carrés",
+          "pourquoi": "Quelques questions, et Alfred règle l'arrosage tout seul ; vous dessinez ce qui pousse.",
+          "changements": [
+            "Touchez un « + » pour mettre une plante : bons et mauvais voisins, place, et comment la planter.",
+            "Jusqu'à 12 plantes par zone, au lieu de 4.",
+            "Moins de boutons : plus de flèches dans les réglages."
+          ],
+          "ou": "Interface 3 › une zone."
+        },
+        "en": {
+          "titre": "“Start my zone” and its drawing in squares",
+          "pourquoi": "A few questions, and Alfred sets the watering by himself; you draw what grows.",
+          "changements": [
+            "Touch a “+” to put in a plant: good and bad neighbours, room, and how to plant it.",
+            "Up to 12 plants per zone instead of 4.",
+            "Fewer buttons: no more arrows in the settings."
+          ],
+          "ou": "Interface 3 › a zone."
+        },
+        "de": {
+          "titre": "„Meine Zone starten“ und ihre Zeichnung in Feldern",
+          "pourquoi": "Ein paar Fragen, und Alfred stellt die Bewässerung selbst ein; Sie zeichnen, was wächst.",
+          "changements": [
+            "Tippen Sie auf ein „+“, um eine Pflanze zu setzen: gute und schlechte Nachbarn, Platz und wie man sie pflanzt.",
+            "Bis zu 12 Pflanzen pro Zone statt 4.",
+            "Weniger Tasten: keine Pfeile mehr in den Einstellungen."
+          ],
+          "ou": "Oberfläche 3 › eine Zone."
+        },
+        "es": {
+          "titre": "«Empezar mi zona» y su dibujo en cuadros",
+          "pourquoi": "Unas preguntas, y Alfred ajusta el riego solo; usted dibuja lo que crece.",
+          "changements": [
+            "Toque un «+» para poner una planta: buenos y malos vecinos, sitio, y cómo plantarla.",
+            "Hasta 12 plantas por zona, en vez de 4.",
+            "Menos botones: sin flechas en los ajustes."
+          ],
+          "ou": "Interfaz 3 › una zona."
+        },
+        "it": {
+          "titre": "« Avviare la mia zona » e il suo disegno a quadretti",
+          "pourquoi": "Qualche domanda, e Alfred regola l'irrigazione da solo; lei disegna ciò che cresce.",
+          "changements": [
+            "Tocchi un « + » per mettere una pianta: buoni e cattivi vicini, posto, e come piantarla.",
+            "Fino a 12 piante per zona, invece di 4.",
+            "Meno pulsanti: niente più frecce nelle regolazioni."
+          ],
+          "ou": "Interfaccia 3 › una zona."
+        }
+      }
+    },
+    {
       "version": "2.2.369",
       "date": "2026-12-29",
       "cartes": [
@@ -11619,56 +11679,6 @@
             "Die Alfred-App wird auf derselben Seite aktualisiert, direkt unter Alfred Central."
           ],
           "ou": "Einstellungen › Update"
-        }
-      }
-    },
-    {
-      "version": "2.2.157",
-      "date": "2026-11-21",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "La flèche ← vous ramène là où vous étiez",
-          "pourquoi": "La flèche ramenait toujours à la même page, même quand on venait d'ailleurs.",
-          "changements": [
-            "La flèche porte le nom de la page d'où vous venez et vous y ramène. Si vous ouvrez une page directement, elle mène à sa page habituelle."
-          ],
-          "ou": "En haut à gauche de chaque page"
-        },
-        "en": {
-          "titre": "The ← arrow takes you back where you were",
-          "pourquoi": "The arrow always led to the same page, even when you came from elsewhere.",
-          "changements": [
-            "The arrow shows the name of the page you came from and takes you back there. If you open a page directly, it leads to its usual page."
-          ],
-          "ou": "Top left of every page"
-        },
-        "it": {
-          "titre": "La freccia ← vi riporta dove eravate",
-          "pourquoi": "La freccia portava sempre alla stessa pagina, anche quando si veniva da altrove.",
-          "changements": [
-            "La freccia mostra il nome della pagina da cui venite e vi ci riporta. Se aprite una pagina direttamente, porta alla sua pagina abituale."
-          ],
-          "ou": "In alto a sinistra di ogni pagina"
-        },
-        "es": {
-          "titre": "La flecha ← le lleva de vuelta a donde estaba",
-          "pourquoi": "La flecha siempre llevaba a la misma página, aunque se viniera de otra.",
-          "changements": [
-            "La flecha muestra el nombre de la página de la que viene y le lleva de vuelta. Si abre una página directamente, lleva a su página habitual."
-          ],
-          "ou": "Arriba a la izquierda de cada página"
-        },
-        "de": {
-          "titre": "Der Pfeil ← bringt Sie dorthin zurück, wo Sie waren",
-          "pourquoi": "Der Pfeil führte immer zur selben Seite, auch wenn man von woanders kam.",
-          "changements": [
-            "Der Pfeil zeigt den Namen der Seite, von der Sie kommen, und bringt Sie dorthin zurück. Öffnen Sie eine Seite direkt, führt er zu ihrer üblichen Seite."
-          ],
-          "ou": "Oben links auf jeder Seite"
         }
       }
     }
