@@ -1,6 +1,61 @@
 {
   "versions": [
     {
+      "version": "2.2.373",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un crayon pour renommer une zone",
+          "pourquoi": "Le nom se changeait tout en bas de la page.",
+          "changements": [
+            "Touchez le crayon à côté du nom, écrivez, puis OK.",
+            "Le volet du bas ne garde que les prises Wi-Fi."
+          ],
+          "ou": "Interface 3 › Mes zones › une zone."
+        },
+        "en": {
+          "titre": "A pencil to rename a zone",
+          "pourquoi": "The name used to be changed at the very bottom of the page.",
+          "changements": [
+            "Touch the pencil next to the name, type, then OK.",
+            "The panel below keeps only the Wi-Fi sockets."
+          ],
+          "ou": "Interface 3 › My zones › a zone."
+        },
+        "de": {
+          "titre": "Ein Stift zum Umbenennen einer Zone",
+          "pourquoi": "Der Name wurde bisher ganz unten auf der Seite geändert.",
+          "changements": [
+            "Den Stift neben dem Namen antippen, schreiben, dann OK.",
+            "Der Bereich unten enthält nur noch die WLAN-Steckdosen."
+          ],
+          "ou": "Oberfläche 3 › Meine Zonen › eine Zone."
+        },
+        "es": {
+          "titre": "Un lápiz para cambiar el nombre de una zona",
+          "pourquoi": "El nombre se cambiaba al final de la página.",
+          "changements": [
+            "Toque el lápiz junto al nombre, escriba y luego OK.",
+            "El panel de abajo solo conserva los enchufes Wi-Fi."
+          ],
+          "ou": "Interfaz 3 › Mis zonas › una zona."
+        },
+        "it": {
+          "titre": "Una matita per rinominare una zona",
+          "pourquoi": "Il nome si cambiava in fondo alla pagina.",
+          "changements": [
+            "Tocchi la matita accanto al nome, scriva, poi OK.",
+            "Il riquadro in basso conserva solo le prese Wi-Fi."
+          ],
+          "ou": "Interfaccia 3 › Le mie zone › una zona."
+        }
+      }
+    },
+    {
       "version": "2.2.372",
       "date": "2026-12-29",
       "cartes": [
@@ -11635,60 +11690,6 @@
             "Die Tests haben ihr eigenes Passwort, beim ersten Mal gewählt."
           ],
           "ou": "Einstellungen › Vor dem Start testen"
-        }
-      }
-    },
-    {
-      "version": "2.2.160",
-      "date": "2026-11-21",
-      "cartes": [
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Le plan de câblage d’Alfred Jardin, avec des dessins",
-          "pourquoi": "L’Aide d’Alfred Jardin montrait le plan d’Alfred Central, qui n’a pas les mêmes branchements.",
-          "changements": [
-            "L’Aide montre maintenant le guide d’Alfred Jardin et son propre plan de câblage, broche par broche.",
-            "Chaque branchement a son dessin : pompe et vanne par MOSFET ou par transistor, écran, zones 2 à 10, sondes."
-          ],
-          "ou": "Aide › Plan de câblage"
-        },
-        "en": {
-          "titre": "The Alfred Garden wiring plan, with drawings",
-          "pourquoi": "Alfred Garden’s Help showed the Alfred Central plan, which does not have the same connections.",
-          "changements": [
-            "Help now shows the Alfred Garden guide and its own wiring plan, pin by pin.",
-            "Each connection has its drawing: pump and valve through a MOSFET or a transistor, screen, zones 2 to 10, probes."
-          ],
-          "ou": "Help › Wiring plan"
-        },
-        "it": {
-          "titre": "Lo schema di cablaggio di Alfred Giardino, con disegni",
-          "pourquoi": "L’Aiuto di Alfred Giardino mostrava lo schema di Alfred Centrale, che non ha gli stessi collegamenti.",
-          "changements": [
-            "L’Aiuto ora mostra la guida di Alfred Giardino e il suo schema di cablaggio, pin per pin.",
-            "Ogni collegamento ha il suo disegno: pompa e valvola con MOSFET o transistor, schermo, zone da 2 a 10, sonde."
-          ],
-          "ou": "Aiuto › Schema di cablaggio"
-        },
-        "es": {
-          "titre": "El plano de cableado de Alfred Jardín, con dibujos",
-          "pourquoi": "La Ayuda de Alfred Jardín mostraba el plano de Alfred Central, que no tiene las mismas conexiones.",
-          "changements": [
-            "La Ayuda muestra ahora la guía de Alfred Jardín y su propio plano de cableado, pin por pin.",
-            "Cada conexión tiene su dibujo: bomba y válvula por MOSFET o por transistor, pantalla, zonas 2 a 10, sondas."
-          ],
-          "ou": "Ayuda › Plano de cableado"
-        },
-        "de": {
-          "titre": "Der Schaltplan von Alfred Jardin, mit Zeichnungen",
-          "pourquoi": "Die Hilfe von Alfred Jardin zeigte den Plan von Alfred Central, der andere Anschlüsse hat.",
-          "changements": [
-            "Die Hilfe zeigt jetzt die Anleitung von Alfred Jardin und seinen eigenen Schaltplan, Pin für Pin.",
-            "Jede Verbindung hat ihre Zeichnung: Pumpe und Ventil über MOSFET oder Transistor, Display, Zonen 2 bis 10, Fühler."
-          ],
-          "ou": "Hilfe › Schaltplan"
         }
       }
     }
