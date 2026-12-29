@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.368",
+      "date": "2026-12-29",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Mon jardin, dans Alfred",
+          "pourquoi": "Savoir quoi planter ce mois-ci, et se souvenir de ce qu'on a semé et récolté.",
+          "changements": [
+            "« Que planter maintenant ? » : les plantes du mois, et si le temps des prochains jours s'y prête.",
+            "« Le carnet » : vos récoltes avec le total de l'année, vos semis, vos sachets de graines et vos achats.",
+            "Le carnet est gardé dans Alfred : tous les téléphones de la maison voient le même."
+          ],
+          "ou": "Interface 3 › Mon jardin (avant : Plantes)."
+        },
+        "en": {
+          "titre": "My garden, inside Alfred",
+          "pourquoi": "Know what to plant this month, and remember what you sowed and harvested.",
+          "changements": [
+            "“What to plant now?”: the plants of the month, and whether the next few days suit.",
+            "“The notebook”: your harvests with the year's total, your sowings, seed packets and shopping.",
+            "The notebook is kept in Alfred: every phone in the house sees the same one."
+          ],
+          "ou": "Interface 3 › My garden (formerly Plants)."
+        },
+        "de": {
+          "titre": "Mein Garten, in Alfred",
+          "pourquoi": "Wissen, was diesen Monat gepflanzt wird, und sich merken, was gesät und geerntet wurde.",
+          "changements": [
+            "„Was jetzt pflanzen?“: die Pflanzen des Monats, und ob das Wetter der nächsten Tage passt.",
+            "„Das Gartenbuch“: Ihre Ernten mit der Jahressumme, Ihre Aussaaten, Samentüten und Einkäufe.",
+            "Das Gartenbuch liegt in Alfred: Alle Telefone im Haus sehen dasselbe."
+          ],
+          "ou": "Oberfläche 3 › Mein Garten (früher: Pflanzen)."
+        },
+        "es": {
+          "titre": "Mi jardín, en Alfred",
+          "pourquoi": "Saber qué plantar este mes, y recordar lo sembrado y lo cosechado.",
+          "changements": [
+            "«¿Qué plantar ahora?»: las plantas del mes, y si el tiempo de los próximos días acompaña.",
+            "«El cuaderno»: sus cosechas con el total del año, sus siembras, sus sobres de semillas y sus compras.",
+            "El cuaderno se guarda en Alfred: todos los teléfonos de la casa ven el mismo."
+          ],
+          "ou": "Interfaz 3 › Mi jardín (antes: Plantas)."
+        },
+        "it": {
+          "titre": "Il mio giardino, in Alfred",
+          "pourquoi": "Sapere che cosa piantare questo mese, e ricordare ciò che si è seminato e raccolto.",
+          "changements": [
+            "« Che cosa piantare ora? »: le piante del mese, e se il tempo dei prossimi giorni è adatto.",
+            "« Il quaderno »: i raccolti con il totale dell'anno, le semine, le bustine di semi e gli acquisti.",
+            "Il quaderno è conservato in Alfred: tutti i telefoni di casa vedono lo stesso."
+          ],
+          "ou": "Interfaccia 3 › Il mio giardino (prima: Piante)."
+        }
+      }
+    },
+    {
       "version": "2.2.367",
       "date": "2026-12-29",
       "cartes": [
@@ -11604,56 +11664,6 @@
             "Sie entscheiden, ob Sie installieren: Nichts wird ohne Ihre Zustimmung installiert."
           ],
           "ou": "Einstellungen › Update"
-        }
-      }
-    },
-    {
-      "version": "2.2.155",
-      "date": "2026-11-21",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Une flèche pour revenir à l'accueil, partout",
-          "pourquoi": "Sur certaines pages, rien ne permettait de revenir à l'accueil, surtout dans les Réglages.",
-          "changements": [
-            "La flèche ← Accueil est en haut des Réglages, des Zones, de l'Aide et des pages à venir."
-          ],
-          "ou": "En haut à gauche de chaque page"
-        },
-        "en": {
-          "titre": "An arrow back to the home page, everywhere",
-          "pourquoi": "Some pages had no way back to the home page, especially Settings.",
-          "changements": [
-            "The ← Home arrow is at the top of Settings, Zones, Help and the coming-soon pages."
-          ],
-          "ou": "Top left of every page"
-        },
-        "it": {
-          "titre": "Una freccia per tornare alla home, ovunque",
-          "pourquoi": "Su alcune pagine non c'era modo di tornare alla home, soprattutto nelle Impostazioni.",
-          "changements": [
-            "La freccia ← Home è in alto in Impostazioni, Zone, Aiuto e nelle pagine in arrivo."
-          ],
-          "ou": "In alto a sinistra di ogni pagina"
-        },
-        "es": {
-          "titre": "Una flecha para volver al inicio, en todas partes",
-          "pourquoi": "En algunas páginas no había forma de volver al inicio, sobre todo en Ajustes.",
-          "changements": [
-            "La flecha ← Inicio está arriba en Ajustes, Zonas, Ayuda y las páginas por venir."
-          ],
-          "ou": "Arriba a la izquierda de cada página"
-        },
-        "de": {
-          "titre": "Ein Pfeil zurück zur Startseite, überall",
-          "pourquoi": "Auf manchen Seiten gab es keinen Weg zurück zur Startseite, vor allem in den Einstellungen.",
-          "changements": [
-            "Der Pfeil ← Startseite steht oben in Einstellungen, Zonen, Hilfe und den kommenden Seiten."
-          ],
-          "ou": "Oben links auf jeder Seite"
         }
       }
     }
