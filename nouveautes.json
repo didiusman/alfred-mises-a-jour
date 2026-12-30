@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.387",
+      "date": "2026-12-31",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Un détecteur de mouvement, et le boîtier de la caméra dans l'aide",
+          "pourquoi": "Pour savoir qui passe devant Alfred Caméra, et imprimer son boîtier.",
+          "changements": [
+            "Alfred Caméra : un petit détecteur AM312 sur D2 prend une photo quand quelqu'un passe.",
+            "« Me prévenir » envoie aussi un message, au plus un toutes les dix minutes.",
+            "Son branchement est dessiné dans l'Aide, fil par fil.",
+            "Le boîtier est dans la même aide : ses images, l'endroit à percer et ses trois pièces à télécharger pour l'imprimante 3D."
+          ],
+          "ou": "Alfred Caméra : module Caméra, page Détecteur de mouvement ; Aide, Plan de câblage."
+        },
+        "en": {
+          "titre": "A motion detector, and the camera box in the help",
+          "pourquoi": "To know who walks past Alfred Camera, and to print its box.",
+          "changements": [
+            "Alfred Camera: a small AM312 detector on D2 takes a photo when someone walks past.",
+            "“Tell me” also sends a message, one every ten minutes at most.",
+            "Its wiring is drawn in Help, wire by wire.",
+            "The box is in the same help: its pictures, where to drill and its three parts to download for the 3D printer."
+          ],
+          "ou": "Alfred Camera: Camera module, Motion detector page; Help, Wiring plan."
+        },
+        "it": {
+          "titre": "Un rilevatore di movimento, e la scatola della telecamera nell'aiuto",
+          "pourquoi": "Per sapere chi passa davanti ad Alfred Camera, e stampare la sua scatola.",
+          "changements": [
+            "Alfred Camera: un piccolo rilevatore AM312 su D2 scatta una foto quando passa qualcuno.",
+            "«Avvisami» manda anche un messaggio, al massimo uno ogni dieci minuti.",
+            "Il collegamento è disegnato nell'Aiuto, filo per filo.",
+            "La scatola è nello stesso aiuto: le immagini, dove forare e i tre pezzi da scaricare per la stampante 3D."
+          ],
+          "ou": "Alfred Camera: modulo Telecamera, pagina Rilevatore di movimento; Aiuto, Schema di cablaggio."
+        },
+        "es": {
+          "titre": "Un detector de movimiento, y la caja de la cámara en la ayuda",
+          "pourquoi": "Para saber quién pasa delante de Alfred Cámara, e imprimir su caja.",
+          "changements": [
+            "Alfred Cámara: un pequeño detector AM312 en D2 hace una foto cuando pasa alguien.",
+            "«Avisarme» envía también un mensaje, como mucho uno cada diez minutos.",
+            "Su conexión está dibujada en la Ayuda, cable a cable.",
+            "La caja está en la misma ayuda: sus imágenes, dónde taladrar y sus tres piezas para descargar e imprimir en 3D."
+          ],
+          "ou": "Alfred Cámara: módulo Cámara, página Detector de movimiento; Ayuda, Plano de cableado."
+        },
+        "de": {
+          "titre": "Ein Bewegungsmelder, und das Kameragehäuse in der Hilfe",
+          "pourquoi": "Um zu wissen, wer an der Alfred Kamera vorbeigeht, und ihr Gehäuse zu drucken.",
+          "changements": [
+            "Alfred Kamera: Ein kleiner Melder AM312 an D2 macht ein Foto, wenn jemand vorbeigeht.",
+            "„Mich benachrichtigen“ schickt auch eine Nachricht, höchstens alle zehn Minuten eine.",
+            "Der Anschluss ist in der Hilfe gezeichnet, Draht für Draht.",
+            "Das Gehäuse steht in derselben Hilfe: Bilder, die Bohrstelle und drei Teile zum Herunterladen für den 3D-Drucker."
+          ],
+          "ou": "Alfred Kamera: Modul Kamera, Seite Bewegungsmelder; Hilfe, Schaltplan."
+        }
+      }
+    },
+    {
       "version": "2.2.386",
       "date": "2026-12-30",
       "cartes": [
@@ -11653,60 +11718,6 @@
             "Seine Einstellungen unter Vor dem Start testen."
           ],
           "ou": "Startseite, und Einstellungen › Vor dem Start testen › Durchflussmesser"
-        }
-      }
-    },
-    {
-      "version": "2.2.175",
-      "date": "2026-11-28",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Les réglages arrivent entiers à la centrale",
-          "pourquoi": "Un réglage de zone se perdait en route, et Alfred perdait la centrale.",
-          "changements": [
-            "La centrale reçoit tous les réglages d'Alfred.",
-            "La liaison reste stable avec tous les capteurs branchés."
-          ],
-          "ou": "Réglages › Centrale"
-        },
-        "en": {
-          "titre": "Settings reach the control unit in full",
-          "pourquoi": "A zone setting got lost on the way, and Alfred lost the control unit.",
-          "changements": [
-            "The control unit receives all of Alfred's settings.",
-            "The link stays stable with all sensors plugged in."
-          ],
-          "ou": "Settings › Control unit"
-        },
-        "it": {
-          "titre": "Le impostazioni arrivano intere alla centralina",
-          "pourquoi": "Un'impostazione di zona si perdeva per strada e Alfred perdeva la centralina.",
-          "changements": [
-            "La centralina riceve tutte le impostazioni di Alfred.",
-            "Il collegamento resta stabile con tutti i sensori collegati."
-          ],
-          "ou": "Impostazioni › Centralina"
-        },
-        "es": {
-          "titre": "Los ajustes llegan enteros a la central",
-          "pourquoi": "Un ajuste de zona se perdía por el camino y Alfred perdía la central.",
-          "changements": [
-            "La central recibe todos los ajustes de Alfred.",
-            "El enlace sigue estable con todos los sensores conectados."
-          ],
-          "ou": "Ajustes › Central"
-        },
-        "de": {
-          "titre": "Einstellungen kommen vollständig an der Zentrale an",
-          "pourquoi": "Eine Zoneneinstellung ging unterwegs verloren, und Alfred verlor die Zentrale.",
-          "changements": [
-            "Die Zentrale erhält alle Einstellungen von Alfred.",
-            "Die Verbindung bleibt mit allen Sensoren stabil."
-          ],
-          "ou": "Einstellungen › Zentrale"
         }
       }
     }
