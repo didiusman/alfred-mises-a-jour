@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.376",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le carnet compte vos économies",
+          "pourquoi": "Pour savoir ce que le jardin vous rapporte vraiment.",
+          "changements": [
+            "Notez vos récoltes et vos dépenses : Alfred dit si vous avez économisé.",
+            "Recevez votre liste d'achats par mail avant d'aller au magasin.",
+            "Les aides sont réécrites, avec les vrais noms du menu."
+          ],
+          "ou": "Mon jardin › Le carnet."
+        },
+        "en": {
+          "titre": "The notebook counts your savings",
+          "pourquoi": "To know what the garden really brings you.",
+          "changements": [
+            "Note your harvests and your spending: Alfred says whether you saved money.",
+            "Get your shopping list by e-mail before going to the shop.",
+            "The help pages are rewritten, with the real names of the menu."
+          ],
+          "ou": "My garden › The notebook."
+        },
+        "de": {
+          "titre": "Das Gartenbuch zählt Ihre Ersparnis",
+          "pourquoi": "Damit Sie wissen, was der Garten wirklich bringt.",
+          "changements": [
+            "Notieren Sie Ernten und Ausgaben: Alfred sagt, ob Sie gespart haben.",
+            "Erhalten Sie Ihre Einkaufsliste per E-Mail, bevor Sie in den Laden gehen.",
+            "Die Hilfen sind neu geschrieben, mit den echten Namen des Menüs."
+          ],
+          "ou": "Mein Garten › Das Gartenbuch."
+        },
+        "es": {
+          "titre": "El cuaderno cuenta sus ahorros",
+          "pourquoi": "Para saber lo que el jardín le aporta de verdad.",
+          "changements": [
+            "Anote sus cosechas y sus gastos: Alfred dice si ha ahorrado.",
+            "Reciba su lista de compras por correo antes de ir a la tienda.",
+            "Las ayudas están reescritas, con los nombres reales del menú."
+          ],
+          "ou": "Mi jardín › El cuaderno."
+        },
+        "it": {
+          "titre": "Il quaderno conta i suoi risparmi",
+          "pourquoi": "Per sapere quanto rende davvero il giardino.",
+          "changements": [
+            "Annoti raccolti e spese: Alfred dice se ha risparmiato.",
+            "Riceva la lista della spesa per mail prima di andare in negozio.",
+            "Gli aiuti sono riscritti, con i veri nomi del menu."
+          ],
+          "ou": "Il mio giardino › Il quaderno."
+        }
+      }
+    },
+    {
       "version": "2.2.375",
       "date": "2026-12-30",
       "cartes": [
@@ -11634,61 +11694,6 @@
           "changements": [
             "Die erste Pflanze benennt die Zone in Großbuchstaben, zum Beispiel „MANGOLD“.",
             "Sie können ihn danach jederzeit ändern."
-          ],
-          "ou": "Zonen › eine Zone › Meine Pflanzen"
-        }
-      }
-    },
-    {
-      "version": "2.2.163",
-      "date": "2026-11-24",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "La zone prend le nom de sa plante",
-          "pourquoi": "Pour ne plus avoir à taper deux fois le même nom.",
-          "changements": [
-            "La première plante d’une zone lui donne son nom, par exemple « Blette ».",
-            "Vous pouvez le changer ensuite ; un nom choisi à la main reste."
-          ],
-          "ou": "Zones › une zone › Mes plantations"
-        },
-        "en": {
-          "titre": "The zone takes its plant’s name",
-          "pourquoi": "So you no longer type the same name twice.",
-          "changements": [
-            "A zone’s first plant gives it its name, for example “Chard”.",
-            "You can change it afterwards; a name you chose yourself stays."
-          ],
-          "ou": "Zones › a zone › My plants"
-        },
-        "it": {
-          "titre": "La zona prende il nome della pianta",
-          "pourquoi": "Per non scrivere due volte lo stesso nome.",
-          "changements": [
-            "La prima pianta di una zona le dà il nome, per esempio «Bietola».",
-            "Si può cambiare dopo; un nome scelto a mano resta."
-          ],
-          "ou": "Zone › una zona › Le mie piante"
-        },
-        "es": {
-          "titre": "La zona toma el nombre de su planta",
-          "pourquoi": "Para no escribir dos veces el mismo nombre.",
-          "changements": [
-            "La primera planta de una zona le da su nombre, por ejemplo «Acelga».",
-            "Puede cambiarlo después; un nombre elegido a mano se queda."
-          ],
-          "ou": "Zonas › una zona › Mis plantas"
-        },
-        "de": {
-          "titre": "Die Zone heißt wie ihre Pflanze",
-          "pourquoi": "Damit Sie denselben Namen nicht zweimal tippen.",
-          "changements": [
-            "Die erste Pflanze einer Zone gibt ihr den Namen, zum Beispiel „Mangold“.",
-            "Sie können ihn danach ändern; ein selbst gewählter Name bleibt."
           ],
           "ou": "Zonen › eine Zone › Meine Pflanzen"
         }
