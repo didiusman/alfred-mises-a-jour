@@ -1,6 +1,61 @@
 {
   "versions": [
     {
+      "version": "2.2.383",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Démarrer ma zone ne se perd plus",
+          "pourquoi": "Pour finir sans se tromper de bouton.",
+          "changements": [
+            "À la fin, un seul bouton : « Enregistrer et dessiner ma zone ».",
+            "Fermé en route, le questionnaire garde vos réponses."
+          ],
+          "ou": "Mes zones : une zone, Démarrer ma zone."
+        },
+        "en": {
+          "titre": "Start my zone no longer gets lost",
+          "pourquoi": "To finish without pressing the wrong button.",
+          "changements": [
+            "At the end, a single button: “Save and draw my zone”.",
+            "If you close the questions halfway, your answers are kept."
+          ],
+          "ou": "My zones: a zone, Start my zone."
+        },
+        "de": {
+          "titre": "Meine Zone starten geht nicht mehr verloren",
+          "pourquoi": "Um ohne falschen Knopf fertig zu werden.",
+          "changements": [
+            "Am Ende nur ein Knopf: „Speichern und meine Zone zeichnen“.",
+            "Schließen Sie die Fragen unterwegs, bleiben Ihre Antworten."
+          ],
+          "ou": "Meine Zonen: eine Zone, Meine Zone starten."
+        },
+        "es": {
+          "titre": "Empezar mi zona ya no se pierde",
+          "pourquoi": "Para terminar sin equivocarse de botón.",
+          "changements": [
+            "Al final, un solo botón: «Guardar y dibujar mi zona».",
+            "Si cierra las preguntas a medias, sus respuestas se conservan."
+          ],
+          "ou": "Mis zonas: una zona, Empezar mi zona."
+        },
+        "it": {
+          "titre": "Avviare la mia zona non si perde più",
+          "pourquoi": "Per finire senza sbagliare pulsante.",
+          "changements": [
+            "Alla fine, un solo pulsante: «Salvare e disegnare la mia zona».",
+            "Se chiude le domande a metà, le risposte restano."
+          ],
+          "ou": "Le mie zone: una zona, Avviare la mia zona."
+        }
+      }
+    },
+    {
       "version": "2.2.382",
       "date": "2026-12-30",
       "cartes": [
@@ -11635,60 +11690,6 @@
             "Die Feineinstellung geht mit den Tasten − und +."
           ],
           "ou": "Startseite › Außenmodule, und Einstellungen › Vor dem Start testen"
-        }
-      }
-    },
-    {
-      "version": "2.2.170",
-      "date": "2026-11-28",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "La centrale ne redémarre plus toute seule",
-          "pourquoi": "Depuis la version 2.2.168, la centrale redémarrait toutes les 30 secondes : liaison coupée, mesures perdues, site lent.",
-          "changements": [
-            "La liaison avec Alfred reste stable.",
-            "Le site répond de nouveau vite."
-          ],
-          "ou": "Réglages › Centrale"
-        },
-        "en": {
-          "titre": "The control unit no longer restarts by itself",
-          "pourquoi": "Since version 2.2.168, the control unit restarted every 30 seconds: link lost, readings lost, slow site.",
-          "changements": [
-            "The link with Alfred stays stable.",
-            "The site responds quickly again."
-          ],
-          "ou": "Settings › Control unit"
-        },
-        "it": {
-          "titre": "La centralina non si riavvia più da sola",
-          "pourquoi": "Dalla versione 2.2.168 la centralina si riavviava ogni 30 secondi: collegamento perso, misure perse, sito lento.",
-          "changements": [
-            "Il collegamento con Alfred resta stabile.",
-            "Il sito risponde di nuovo velocemente."
-          ],
-          "ou": "Impostazioni › Centralina"
-        },
-        "es": {
-          "titre": "La central ya no se reinicia sola",
-          "pourquoi": "Desde la versión 2.2.168, la central se reiniciaba cada 30 segundos: enlace cortado, medidas perdidas, sitio lento.",
-          "changements": [
-            "El enlace con Alfred se mantiene estable.",
-            "El sitio vuelve a responder rápido."
-          ],
-          "ou": "Ajustes › Central"
-        },
-        "de": {
-          "titre": "Die Zentrale startet nicht mehr von selbst neu",
-          "pourquoi": "Seit Version 2.2.168 startete die Zentrale alle 30 Sekunden neu: Verbindung weg, Messwerte weg, langsame Seite.",
-          "changements": [
-            "Die Verbindung mit Alfred bleibt stabil.",
-            "Die Seite antwortet wieder schnell."
-          ],
-          "ou": "Einstellungen › Zentrale"
         }
       }
     }
