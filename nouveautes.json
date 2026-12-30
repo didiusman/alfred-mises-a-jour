@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.380",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le plan du jardin",
+          "pourquoi": "Pour voir tout le jardin du dessus, l'ombre et où planter.",
+          "changements": [
+            "Posez la maison, les arbres et les murs, puis glissez-les à leur place.",
+            "Vos zones y sont déjà, avec leurs plantes.",
+            "Alfred montre le soleil de chaque endroit et dit où une plante se plaira."
+          ],
+          "ou": "Mon jardin : Le plan du jardin."
+        },
+        "en": {
+          "titre": "The garden plan",
+          "pourquoi": "To see the whole garden from above, the shade and where to plant.",
+          "changements": [
+            "Place the house, the trees and the walls, then drag them into place.",
+            "Your zones are already there, with their plants.",
+            "Alfred shows the sun in each spot and tells you where a plant will do well."
+          ],
+          "ou": "My garden: The garden plan."
+        },
+        "de": {
+          "titre": "Der Gartenplan",
+          "pourquoi": "Um den ganzen Garten von oben zu sehen, den Schatten und wohin man pflanzt.",
+          "changements": [
+            "Setzen Sie Haus, Bäume und Mauern und ziehen Sie sie an ihren Platz.",
+            "Ihre Zonen sind schon da, mit ihren Pflanzen.",
+            "Alfred zeigt die Sonne jeder Stelle und sagt, wo sich eine Pflanze wohlfühlt."
+          ],
+          "ou": "Mein Garten: Der Gartenplan."
+        },
+        "es": {
+          "titre": "El plano del jardín",
+          "pourquoi": "Para ver todo el jardín desde arriba, la sombra y dónde plantar.",
+          "changements": [
+            "Ponga la casa, los árboles y los muros, y arrástrelos a su sitio.",
+            "Sus zonas ya están, con sus plantas.",
+            "Alfred muestra el sol de cada sitio y dice dónde estará a gusto una planta."
+          ],
+          "ou": "Mi jardín: El plano del jardín."
+        },
+        "it": {
+          "titre": "La pianta del giardino",
+          "pourquoi": "Per vedere tutto il giardino dall'alto, l'ombra e dove piantare.",
+          "changements": [
+            "Mettete la casa, gli alberi e i muri, poi trascinateli al loro posto.",
+            "Le vostre zone ci sono già, con le loro piante.",
+            "Alfred mostra il sole di ogni punto e dice dove una pianta starà bene."
+          ],
+          "ou": "Il mio giardino: La pianta del giardino."
+        }
+      }
+    },
+    {
       "version": "2.2.379",
       "date": "2026-12-30",
       "cartes": [
@@ -11625,65 +11685,6 @@
           "changements": [
             "An die Zentrale gesendete Befehle gehen nicht mehr verloren.",
             "Die Seite antwortet wieder schnell."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen"
-        }
-      }
-    },
-    {
-      "version": "2.2.167",
-      "date": "2026-11-26",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Pompe de la cuve et modules MOSFET",
-          "pourquoi": "Pour arroser depuis une cuve avec une pompe, et remplacer les relais.",
-          "changements": [
-            "La pompe de la cuve, avec l’ordre et les délais au dixième de seconde.",
-            "« Essayer la séquence » pour régler à l’oreille.",
-            "Relais ou MOSFET, et sondes d’air SHT31 / SHT41."
-          ],
-          "ou": "Réglages › Tester avant de démarrer"
-        },
-        "en": {
-          "titre": "Tank pump and MOSFET modules",
-          "pourquoi": "To water from a tank with a pump, and replace the relays.",
-          "changements": [
-            "The tank pump, with order and delays to a tenth of a second.",
-            "“Try the sequence” to tune by ear.",
-            "Relays or MOSFET, and SHT31 / SHT41 air sensors."
-          ],
-          "ou": "Settings › Test before starting"
-        },
-        "it": {
-          "titre": "Pompa del serbatoio e moduli MOSFET",
-          "pourquoi": "Per irrigare da un serbatoio con una pompa e sostituire i relè.",
-          "changements": [
-            "La pompa del serbatoio, con ordine e ritardi al decimo di secondo.",
-            "«Provare la sequenza» per regolare a orecchio.",
-            "Relè o MOSFET, e sonde dell’aria SHT31 / SHT41."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare"
-        },
-        "es": {
-          "titre": "Bomba del depósito y módulos MOSFET",
-          "pourquoi": "Para regar desde un depósito con bomba y sustituir los relés.",
-          "changements": [
-            "La bomba del depósito, con orden y retardos al décimo de segundo.",
-            "«Probar la secuencia» para ajustar de oído.",
-            "Relés o MOSFET, y sondas de aire SHT31 / SHT41."
-          ],
-          "ou": "Ajustes › Probar antes de empezar"
-        },
-        "de": {
-          "titre": "Tankpumpe und MOSFET-Module",
-          "pourquoi": "Um aus einem Tank mit Pumpe zu bewässern und die Relais zu ersetzen.",
-          "changements": [
-            "Die Tankpumpe, mit Reihenfolge und Verzögerungen auf die Zehntelsekunde.",
-            "„Ablauf testen“, um nach Gehör einzustellen.",
-            "Relais oder MOSFET, und Luftfühler SHT31 / SHT41."
           ],
           "ou": "Einstellungen › Vor dem Start testen"
         }
