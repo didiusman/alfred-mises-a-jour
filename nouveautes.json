@@ -1,6 +1,56 @@
 {
   "versions": [
     {
+      "version": "2.2.379",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le chapeau se voit de nouveau",
+          "pourquoi": "Les étiquettes de l'accueil étaient posées dessus.",
+          "changements": [
+            "Attention, la ville, le saint du jour et le signe sont en bas du bandeau."
+          ],
+          "ou": "Interface 3 : Accueil."
+        },
+        "en": {
+          "titre": "The hat is visible again",
+          "pourquoi": "The labels on the home page were covering it.",
+          "changements": [
+            "Attention, the town, the saint of the day and the sign are at the bottom of the banner."
+          ],
+          "ou": "Interface 3: Home."
+        },
+        "de": {
+          "titre": "Der Hut ist wieder zu sehen",
+          "pourquoi": "Die Schilder der Startseite lagen darüber.",
+          "changements": [
+            "Achtung, der Ort, der Tagesheilige und das Sternzeichen stehen unten im Banner."
+          ],
+          "ou": "Oberfläche 3: Startseite."
+        },
+        "es": {
+          "titre": "El sombrero vuelve a verse",
+          "pourquoi": "Las etiquetas del inicio lo tapaban.",
+          "changements": [
+            "Atención, la ciudad, el santo del día y el signo están abajo del todo."
+          ],
+          "ou": "Interfaz 3: Inicio."
+        },
+        "it": {
+          "titre": "Il cappello si vede di nuovo",
+          "pourquoi": "Le etichette della pagina iniziale lo coprivano.",
+          "changements": [
+            "Attenzione, la città, il santo del giorno e il segno sono in basso."
+          ],
+          "ou": "Interfaccia 3: Home."
+        }
+      }
+    },
+    {
       "version": "2.2.378",
       "date": "2026-12-30",
       "cartes": [
@@ -11636,61 +11686,6 @@
             "Relais oder MOSFET, und Luftfühler SHT31 / SHT41."
           ],
           "ou": "Einstellungen › Vor dem Start testen"
-        }
-      }
-    },
-    {
-      "version": "2.2.166",
-      "date": "2026-11-25",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Sonde d’air plus fiable",
-          "pourquoi": "La sonde d’air se disait perdue ou montrait une température folle.",
-          "changements": [
-            "Une lecture ratée garde la dernière mesure.",
-            "Une valeur qui saute d’un coup attend d’être confirmée."
-          ],
-          "ou": "Accueil › Air"
-        },
-        "en": {
-          "titre": "More reliable air sensor",
-          "pourquoi": "The air sensor was reported lost or showed a crazy temperature.",
-          "changements": [
-            "A failed reading keeps the last value.",
-            "A value that jumps suddenly waits to be confirmed."
-          ],
-          "ou": "Home › Air"
-        },
-        "it": {
-          "titre": "Sonda dell’aria più affidabile",
-          "pourquoi": "La sonda dell’aria risultava persa o mostrava una temperatura assurda.",
-          "changements": [
-            "Una lettura mancata tiene l’ultima misura.",
-            "Un valore che salta di colpo aspetta di essere confermato."
-          ],
-          "ou": "Home › Aria"
-        },
-        "es": {
-          "titre": "Sonda de aire más fiable",
-          "pourquoi": "La sonda de aire se daba por perdida o mostraba una temperatura absurda.",
-          "changements": [
-            "Una lectura fallida guarda la última medida.",
-            "Un valor que salta de golpe espera a ser confirmado."
-          ],
-          "ou": "Inicio › Aire"
-        },
-        "de": {
-          "titre": "Zuverlässigerer Luftfühler",
-          "pourquoi": "Der Luftfühler galt als verloren oder zeigte eine unsinnige Temperatur.",
-          "changements": [
-            "Ein fehlgeschlagener Messwert behält den letzten Wert.",
-            "Ein plötzlicher Sprung wartet auf Bestätigung."
-          ],
-          "ou": "Start › Luft"
         }
       }
     }
