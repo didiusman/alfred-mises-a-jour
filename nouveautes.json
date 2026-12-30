@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.375",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le plan de chaque zone",
+          "pourquoi": "Pour voir l'ombre que font la maison, les murs et les arbres.",
+          "changements": [
+            "Ajoutez autour de vos carrés la maison, un mur, un arbre, et glissez-les à leur place.",
+            "Alfred montre les carrés au soleil et à l'ombre, et peut régler l'arrosage d'après le plan.",
+            "Une zone ne montre plus que sa caméra."
+          ],
+          "ou": "Interface 3 › Mes zones › une zone."
+        },
+        "en": {
+          "titre": "The plan of each zone",
+          "pourquoi": "To see the shade cast by the house, the walls and the trees.",
+          "changements": [
+            "Add the house, a wall, a tree around your squares, and slide them into place.",
+            "Alfred shows the sunny and shady squares, and can set the watering from the plan.",
+            "A zone now shows only its own camera."
+          ],
+          "ou": "Interface 3 › My zones › a zone."
+        },
+        "de": {
+          "titre": "Der Plan jeder Zone",
+          "pourquoi": "Um den Schatten von Haus, Mauern und Bäumen zu sehen.",
+          "changements": [
+            "Fügen Sie rings um Ihre Felder das Haus, eine Mauer, einen Baum hinzu und schieben Sie sie an ihren Platz.",
+            "Alfred zeigt sonnige und schattige Felder und kann die Bewässerung nach dem Plan einstellen.",
+            "Eine Zone zeigt nur noch ihre eigene Kamera."
+          ],
+          "ou": "Oberfläche 3 › Meine Zonen › eine Zone."
+        },
+        "es": {
+          "titre": "El plano de cada zona",
+          "pourquoi": "Para ver la sombra que dan la casa, los muros y los árboles.",
+          "changements": [
+            "Añada alrededor de sus cuadros la casa, un muro, un árbol, y deslícelos a su sitio.",
+            "Alfred muestra los cuadros al sol y a la sombra, y puede ajustar el riego según el plano.",
+            "Una zona ya solo muestra su cámara."
+          ],
+          "ou": "Interfaz 3 › Mis zonas › una zona."
+        },
+        "it": {
+          "titre": "La pianta di ogni zona",
+          "pourquoi": "Per vedere l'ombra che fanno la casa, i muri e gli alberi.",
+          "changements": [
+            "Aggiunga intorno ai suoi quadretti la casa, un muro, un albero, e li trascini al loro posto.",
+            "Alfred mostra i quadretti al sole e all'ombra, e può regolare l'irrigazione secondo la pianta.",
+            "Una zona mostra ormai solo la sua telecamera."
+          ],
+          "ou": "Interfaccia 3 › Le mie zone › una zona."
+        }
+      }
+    },
+    {
       "version": "2.2.374",
       "date": "2026-12-30",
       "cartes": [
@@ -11631,61 +11691,6 @@
             "Sie können ihn danach ändern; ein selbst gewählter Name bleibt."
           ],
           "ou": "Zonen › eine Zone › Meine Pflanzen"
-        }
-      }
-    },
-    {
-      "version": "2.2.162",
-      "date": "2026-11-24",
-      "cartes": [
-        "central",
-        "jardinc5"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Imprimer les guides",
-          "pourquoi": "Pour avoir le manuel et le plan de câblage sur papier, à côté du boîtier.",
-          "changements": [
-            "Chaque guide de l’Aide a un aperçu avant impression, avec ses dessins.",
-            "Puis « Imprimer », ou l’enregistrer en PDF."
-          ],
-          "ou": "Aide › un guide › Aperçu avant impression"
-        },
-        "en": {
-          "titre": "Print the guides",
-          "pourquoi": "To have the manual and the wiring plan on paper, next to the box.",
-          "changements": [
-            "Each guide in Help has a print preview, drawings included.",
-            "Then “Print”, or save it as a PDF."
-          ],
-          "ou": "Help › a guide › Print preview"
-        },
-        "it": {
-          "titre": "Stampare le guide",
-          "pourquoi": "Per avere il manuale e lo schema di cablaggio su carta, accanto al box.",
-          "changements": [
-            "Ogni guida dell’Aiuto ha un’anteprima di stampa, con i disegni.",
-            "Poi «Stampa», o salvarla in PDF."
-          ],
-          "ou": "Aiuto › una guida › Anteprima di stampa"
-        },
-        "es": {
-          "titre": "Imprimir las guías",
-          "pourquoi": "Para tener el manual y el plano de cableado en papel, junto a la caja.",
-          "changements": [
-            "Cada guía de la Ayuda tiene una vista previa de impresión, con sus dibujos.",
-            "Luego «Imprimir», o guardarla en PDF."
-          ],
-          "ou": "Ayuda › una guía › Vista previa de impresión"
-        },
-        "de": {
-          "titre": "Anleitungen drucken",
-          "pourquoi": "Um Anleitung und Schaltplan auf Papier neben dem Gehäuse zu haben.",
-          "changements": [
-            "Jede Anleitung in der Hilfe hat eine Druckvorschau, mit Zeichnungen.",
-            "Dann „Drucken“ oder als PDF speichern."
-          ],
-          "ou": "Hilfe › eine Anleitung › Druckvorschau"
         }
       }
     }
