@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.381",
+      "date": "2026-12-30",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Le plan du jardin se règle à la souris",
+          "pourquoi": "Pour donner la bonne taille d'un geste.",
+          "changements": [
+            "Touchez une chose, puis tirez un point bleu : ses mesures s'affichent.",
+            "Tirez un carré vert du bord pour agrandir ou réduire le terrain.",
+            "Le plan entier tient dans l'écran, avec les réglages à côté sur un ordinateur."
+          ],
+          "ou": "Mon jardin : Le plan du jardin."
+        },
+        "en": {
+          "titre": "The garden plan is set with the mouse",
+          "pourquoi": "To give the right size in one move.",
+          "changements": [
+            "Touch a thing, then pull a blue dot: its measurements appear.",
+            "Pull a green square on the edge to make the plot bigger or smaller.",
+            "The whole plan fits on the screen, with the settings beside it on a computer."
+          ],
+          "ou": "My garden: The garden plan."
+        },
+        "de": {
+          "titre": "Der Gartenplan lässt sich mit der Maus einstellen",
+          "pourquoi": "Um mit einer Bewegung die richtige Größe zu geben.",
+          "changements": [
+            "Etwas antippen, dann an einem blauen Punkt ziehen: Die Maße erscheinen.",
+            "An einem grünen Quadrat am Rand ziehen, um das Grundstück größer oder kleiner zu machen.",
+            "Der ganze Plan passt auf den Bildschirm, am Computer mit den Einstellungen daneben."
+          ],
+          "ou": "Mein Garten: Der Gartenplan."
+        },
+        "es": {
+          "titre": "El plano del jardín se ajusta con el ratón",
+          "pourquoi": "Para dar el tamaño correcto con un gesto.",
+          "changements": [
+            "Toque una cosa y tire de un punto azul: aparecen sus medidas.",
+            "Tire de un cuadrado verde del borde para agrandar o reducir el terreno.",
+            "El plano entero cabe en la pantalla, con los ajustes al lado en un ordenador."
+          ],
+          "ou": "Mi jardín: El plano del jardín."
+        },
+        "it": {
+          "titre": "La pianta del giardino si regola con il mouse",
+          "pourquoi": "Per dare la misura giusta con un gesto.",
+          "changements": [
+            "Toccate una cosa, poi tirate un punto blu: compaiono le sue misure.",
+            "Tirate un quadrato verde sul bordo per ingrandire o ridurre il terreno.",
+            "Tutta la pianta sta nello schermo, con le regolazioni accanto su un computer."
+          ],
+          "ou": "Il mio giardino: La pianta del giardino."
+        }
+      }
+    },
+    {
       "version": "2.2.380",
       "date": "2026-12-30",
       "cartes": [
@@ -11633,60 +11693,6 @@
             "Frost und Hitze folgen der Außenluft."
           ],
           "ou": "Startseite, und Einstellungen › Vor dem Start testen › Feineinstellung"
-        }
-      }
-    },
-    {
-      "version": "2.2.168",
-      "date": "2026-11-26",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Alfred et la centrale se comprennent de nouveau",
-          "pourquoi": "Depuis la version précédente, le site ralentissait et « Tester avant de démarrer » ne démarrait plus.",
-          "changements": [
-            "Les ordres envoyés à la centrale ne se perdent plus.",
-            "Le site répond de nouveau vite."
-          ],
-          "ou": "Réglages › Tester avant de démarrer"
-        },
-        "en": {
-          "titre": "Alfred and the control unit understand each other again",
-          "pourquoi": "Since the previous version, the site was slow and “Test before starting” would not start.",
-          "changements": [
-            "Orders sent to the control unit are no longer lost.",
-            "The site responds quickly again."
-          ],
-          "ou": "Settings › Test before starting"
-        },
-        "it": {
-          "titre": "Alfred e la centralina si capiscono di nuovo",
-          "pourquoi": "Dalla versione precedente il sito era lento e «Prova prima di iniziare» non partiva.",
-          "changements": [
-            "Gli ordini inviati alla centralina non si perdono più.",
-            "Il sito risponde di nuovo velocemente."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare"
-        },
-        "es": {
-          "titre": "Alfred y la central vuelven a entenderse",
-          "pourquoi": "Desde la versión anterior, el sitio iba lento y «Probar antes de empezar» no arrancaba.",
-          "changements": [
-            "Las órdenes enviadas a la central ya no se pierden.",
-            "El sitio vuelve a responder rápido."
-          ],
-          "ou": "Ajustes › Probar antes de empezar"
-        },
-        "de": {
-          "titre": "Alfred und die Zentrale verstehen sich wieder",
-          "pourquoi": "Seit der vorigen Version war die Seite langsam und „Vor dem Start testen“ startete nicht.",
-          "changements": [
-            "An die Zentrale gesendete Befehle gehen nicht mehr verloren.",
-            "Die Seite antwortet wieder schnell."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen"
         }
       }
     }
