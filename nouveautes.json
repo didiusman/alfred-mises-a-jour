@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.389",
+      "date": "2026-12-31",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Feu vert, feu rouge sur le plan, et le carnet en vue",
+          "pourquoi": "Pour voir tout de suite où planter, et ce que le jardin fait économiser.",
+          "changements": [
+            "Sur le plan d'une zone, un carré vert : vous pouvez planter là.",
+            "Un carré rouge avec une grosse croix : pas là, un mauvais voisin est juste à côté.",
+            "Les plantes déjà posées qui se gênent sont entourées en rouge.",
+            "En haut de Mon jardin, le carnet : ce que vous avez économisé, vos récoltes, vos dépenses et votre liste de courses à recevoir par mail."
+          ],
+          "ou": "Mon jardin, et Mes zones."
+        },
+        "en": {
+          "titre": "Green light, red light on the plan, and the notebook in view",
+          "pourquoi": "To see at once where to plant, and what the garden saves you.",
+          "changements": [
+            "On a zone's plan, a green square: you can plant there.",
+            "A red square with a big cross: not there, a bad neighbour is right beside it.",
+            "Plants already placed that bother each other are circled in red.",
+            "At the top of My garden, the notebook: what you saved, your harvests, your expenses and your shopping list, which you can get by email."
+          ],
+          "ou": "My garden, and My zones."
+        },
+        "it": {
+          "titre": "Verde e rosso sulla pianta, e il quaderno in vista",
+          "pourquoi": "Per vedere subito dove piantare e quanto fa risparmiare il giardino.",
+          "changements": [
+            "Sulla pianta di una zona, un quadretto verde: lì può piantare.",
+            "Un quadretto rosso con una grande croce: non lì, c'è un cattivo vicino accanto.",
+            "Le piante già messe che si disturbano sono bordate di rosso.",
+            "In alto nel giardino, il quaderno: quanto ha risparmiato, i raccolti, le spese e la lista della spesa da ricevere per e-mail."
+          ],
+          "ou": "Il mio giardino e Le mie zone."
+        },
+        "es": {
+          "titre": "Verde y rojo en el plano, y el cuaderno a la vista",
+          "pourquoi": "Para ver enseguida dónde plantar y lo que ahorra el jardín.",
+          "changements": [
+            "En el plano de una zona, un cuadro verde: puede plantar ahí.",
+            "Un cuadro rojo con una cruz grande: ahí no, hay un mal vecino al lado.",
+            "Las plantas ya puestas que se molestan tienen un borde rojo.",
+            "Arriba en Mi jardín, el cuaderno: lo que ha ahorrado, sus cosechas, sus gastos y su lista de la compra, que puede recibir por correo."
+          ],
+          "ou": "Mi jardín y Mis zonas."
+        },
+        "de": {
+          "titre": "Grün und Rot auf dem Plan, und das Gartenbuch im Blick",
+          "pourquoi": "Um sofort zu sehen, wo man pflanzen kann und was der Garten spart.",
+          "changements": [
+            "Auf dem Plan einer Zone ein grünes Feld: Dort dürfen Sie pflanzen.",
+            "Ein rotes Feld mit großem Kreuz: nicht dort, ein schlechter Nachbar steht direkt daneben.",
+            "Schon gesetzte Pflanzen, die sich stören, sind rot umrandet.",
+            "Oben in Mein Garten das Gartenbuch: was Sie gespart haben, Ernten, Ausgaben und die Einkaufsliste, auch per E-Mail."
+          ],
+          "ou": "Mein Garten und Meine Zonen."
+        }
+      }
+    },
+    {
       "version": "2.2.388",
       "date": "2026-12-31",
       "cartes": [
@@ -11668,60 +11733,6 @@
           "changements": [
             "Jeder Schwimmer zeigt seinen Pin und seine Stellung.",
             "Jeder lässt sich umkehren; oben und unten lassen sich ohne Kabel tauschen."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
-        }
-      }
-    },
-    {
-      "version": "2.2.177",
-      "date": "2026-11-29",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Les flotteurs se règlent",
-          "pourquoi": "Selon le montage, la cuve se disait pleine quand elle était vide.",
-          "changements": [
-            "Inverser le sens des flotteurs.",
-            "Échanger le flotteur haut et le flotteur bas."
-          ],
-          "ou": "Réglages › Tester avant de démarrer › Capteurs"
-        },
-        "en": {
-          "titre": "The floats can be set",
-          "pourquoi": "Depending on the mounting, the tank said full when it was empty.",
-          "changements": [
-            "Reverse the floats.",
-            "Swap the upper and lower float."
-          ],
-          "ou": "Settings › Test before starting › Sensors"
-        },
-        "it": {
-          "titre": "I galleggianti si regolano",
-          "pourquoi": "A seconda del montaggio, la cisterna risultava piena quando era vuota.",
-          "changements": [
-            "Invertire il senso dei galleggianti.",
-            "Scambiare il galleggiante alto e quello basso."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
-        },
-        "es": {
-          "titre": "Los flotadores se ajustan",
-          "pourquoi": "Según el montaje, el depósito decía lleno cuando estaba vacío.",
-          "changements": [
-            "Invertir el sentido de los flotadores.",
-            "Cambiar el flotador alto y el bajo."
-          ],
-          "ou": "Ajustes › Probar antes de empezar › Sensores"
-        },
-        "de": {
-          "titre": "Die Schwimmer lassen sich einstellen",
-          "pourquoi": "Je nach Einbau meldete der Tank voll, obwohl er leer war.",
-          "changements": [
-            "Schwimmer umkehren.",
-            "Oberen und unteren Schwimmer tauschen."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
         }
