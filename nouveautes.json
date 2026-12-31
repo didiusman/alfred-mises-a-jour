@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.388",
+      "date": "2026-12-31",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Joindre Alfred de dehors",
+          "pourquoi": "Pour voir son jardin depuis son téléphone, où que l'on soit.",
+          "changements": [
+            "Un bouton relie Alfred à Internet : rien à régler dans la box.",
+            "Il est éteint au départ : tant qu'on ne l'allume pas, Alfred ne se joint qu'à la maison.",
+            "Le mot de passe d'Alfred reste demandé.",
+            "Il faut l'application Alfred 2.0 ou plus récente, ouverte une fois à la maison."
+          ],
+          "ou": "Réglages, Joindre Alfred de dehors."
+        },
+        "en": {
+          "titre": "Reach Alfred when away",
+          "pourquoi": "To see your garden from your phone, wherever you are.",
+          "changements": [
+            "One switch links Alfred to the Internet: nothing to set in the router.",
+            "It is off at first: until you turn it on, Alfred can only be reached at home.",
+            "Alfred's password is still asked for.",
+            "You need the Alfred app 2.0 or newer, opened once at home."
+          ],
+          "ou": "Settings, Reach Alfred when away."
+        },
+        "it": {
+          "titre": "Raggiungere Alfred da fuori",
+          "pourquoi": "Per vedere il giardino dal telefono, ovunque si sia.",
+          "changements": [
+            "Un pulsante collega Alfred a Internet: niente da impostare nel router.",
+            "All'inizio è spento: finché non lo si accende, Alfred si raggiunge solo da casa.",
+            "La password di Alfred resta richiesta.",
+            "Serve l'app Alfred 2.0 o più recente, aperta una volta a casa."
+          ],
+          "ou": "Impostazioni, Raggiungere Alfred da fuori."
+        },
+        "es": {
+          "titre": "Llegar a Alfred desde fuera",
+          "pourquoi": "Para ver el jardín desde el teléfono, estés donde estés.",
+          "changements": [
+            "Un botón conecta Alfred a Internet: nada que ajustar en el router.",
+            "Al principio está apagado: mientras no se encienda, solo se llega a Alfred desde casa.",
+            "Se sigue pidiendo la contraseña de Alfred.",
+            "Hace falta la aplicación Alfred 2.0 o más reciente, abierta una vez en casa."
+          ],
+          "ou": "Ajustes, Llegar a Alfred desde fuera."
+        },
+        "de": {
+          "titre": "Alfred von unterwegs erreichen",
+          "pourquoi": "Um den Garten vom Telefon aus zu sehen, egal wo man ist.",
+          "changements": [
+            "Ein Schalter verbindet Alfred mit dem Internet: Am Router ist nichts einzustellen.",
+            "Er ist zuerst aus: Solange er nicht eingeschaltet ist, erreicht man Alfred nur zu Hause.",
+            "Alfreds Passwort wird weiterhin verlangt.",
+            "Nötig ist die Alfred-App 2.0 oder neuer, einmal zu Hause geöffnet."
+          ],
+          "ou": "Einstellungen, Alfred von unterwegs erreichen."
+        }
+      }
+    },
+    {
       "version": "2.2.387",
       "date": "2026-12-31",
       "cartes": [
@@ -11659,65 +11724,6 @@
             "Oberen und unteren Schwimmer tauschen."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
-        }
-      }
-    },
-    {
-      "version": "2.2.176",
-      "date": "2026-11-29",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Le débitmètre",
-          "pourquoi": "Savoir combien d'eau coule, et être prévenu si l'eau ne coule pas ou fuit.",
-          "changements": [
-            "Une tuile Débit sur l'accueil.",
-            "Une alerte si l'eau ne coule pas, ou si elle coule vannes fermées.",
-            "Ses réglages dans Tester avant de démarrer."
-          ],
-          "ou": "Accueil, et Réglages › Tester avant de démarrer › Débitmètre"
-        },
-        "en": {
-          "titre": "The flow meter",
-          "pourquoi": "Know how much water flows, and be warned if it does not flow or leaks.",
-          "changements": [
-            "A Flow tile on the home page.",
-            "An alert if water does not flow, or flows with valves closed.",
-            "Its settings in Test before starting."
-          ],
-          "ou": "Home, and Settings › Test before starting › Flow meter"
-        },
-        "it": {
-          "titre": "Il flussimetro",
-          "pourquoi": "Sapere quanta acqua scorre ed essere avvisati se non scorre o perde.",
-          "changements": [
-            "Un riquadro Portata nella home.",
-            "Un allarme se l'acqua non scorre o scorre a valvole chiuse.",
-            "Le sue impostazioni in Prova prima di iniziare."
-          ],
-          "ou": "Home, e Impostazioni › Prova prima di iniziare › Flussimetro"
-        },
-        "es": {
-          "titre": "El caudalímetro",
-          "pourquoi": "Saber cuánta agua corre y recibir un aviso si no corre o hay una fuga.",
-          "changements": [
-            "Una casilla Caudal en el inicio.",
-            "Una alerta si el agua no corre, o corre con las válvulas cerradas.",
-            "Sus ajustes en Probar antes de empezar."
-          ],
-          "ou": "Inicio, y Ajustes › Probar antes de empezar › Caudalímetro"
-        },
-        "de": {
-          "titre": "Der Durchflussmesser",
-          "pourquoi": "Wissen, wie viel Wasser fließt, und gewarnt werden, wenn es nicht fließt oder ausläuft.",
-          "changements": [
-            "Eine Kachel Durchfluss auf der Startseite.",
-            "Ein Alarm, wenn kein Wasser fließt oder es bei geschlossenen Ventilen fließt.",
-            "Seine Einstellungen unter Vor dem Start testen."
-          ],
-          "ou": "Startseite, und Einstellungen › Vor dem Start testen › Durchflussmesser"
         }
       }
     }
