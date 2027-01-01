@@ -1,197 +1,210 @@
 {
   "versions": [
     {
-      "version": "2.2.392",
+      "version": "2.2.393",
       "date": "2027-01-01",
       "cartes": [
         "central",
-        "camera"
+        "camera",
+        "balcons3"
       ],
       "textes": {
         "fr": {
-          "titre": "Une sonde d'air dans la boîte de la caméra",
-          "pourquoi": "Pour savoir s'il fait trop chaud ou trop humide à l'intérieur du boîtier.",
+          "titre": "Alfred Caméra dort, se réveille à distance et mesure sa boîte ; Alfred Balcon mieux fermé",
+          "pourquoi": "Pour qu'elle vive sur sa batterie sans qu'on la perde de vue, et qu'Alfred Balcon ne montre que ce qu'il donne.",
           "changements": [
             "Branchez une SHT41 ou une SHT31 : Alfred reconnaît tout seul laquelle.",
-            "Une boîte chaude au soleil ne passe plus pour une canicule.",
-            "Le dessin du branchement est dans l'aide de la caméra."
-          ],
-          "ou": "Mon matériel, sur Alfred Caméra : cochez la sonde d'air du boîtier."
-        },
-        "en": {
-          "titre": "An air probe in the camera box",
-          "pourquoi": "To know whether it is too hot or too damp inside the box.",
-          "changements": [
-            "Connect an SHT41 or an SHT31: Alfred recognises which one by itself.",
-            "A box heated by the sun no longer counts as a heatwave.",
-            "The wiring drawing is in the camera help."
-          ],
-          "ou": "My hardware, on Alfred Camera: tick the box air probe."
-        },
-        "it": {
-          "titre": "Una sonda dell'aria nella scatola della telecamera",
-          "pourquoi": "Per sapere se fa troppo caldo o se c'è troppa umidità dentro la scatola.",
-          "changements": [
-            "Collega una SHT41 o una SHT31: Alfred riconosce da solo quale.",
-            "Una scatola scaldata dal sole non passa più per una canicola.",
-            "Il disegno dei collegamenti è nella guida della telecamera."
-          ],
-          "ou": "Il mio hardware, su Alfred Camera: spunta la sonda dell'aria del box."
-        },
-        "es": {
-          "titre": "Una sonda de aire en la caja de la cámara",
-          "pourquoi": "Para saber si hace demasiado calor o hay demasiada humedad dentro de la caja.",
-          "changements": [
-            "Conecte una SHT41 o una SHT31: Alfred reconoce solo cuál es.",
-            "Una caja calentada por el sol ya no pasa por una ola de calor.",
-            "El dibujo de las conexiones está en la ayuda de la cámara."
-          ],
-          "ou": "Mi material, en Alfred Cámara: marque la sonda de aire de la caja."
-        },
-        "de": {
-          "titre": "Ein Luftfühler im Kameragehäuse",
-          "pourquoi": "Damit Sie wissen, ob es im Gehäuse zu heiß oder zu feucht ist.",
-          "changements": [
-            "Schließen Sie einen SHT41 oder SHT31 an: Alfred erkennt von selbst, welcher es ist.",
-            "Ein von der Sonne erwärmtes Gehäuse gilt nicht mehr als Hitzewelle.",
-            "Die Anschlusszeichnung steht in der Hilfe der Kamera."
-          ],
-          "ou": "Meine Hardware, auf der Alfred Kamera: Haken beim Luftfühler im Gehäuse setzen."
-        }
-      }
-    },
-    {
-      "version": "2.2.391",
-      "date": "2027-01-01",
-      "cartes": [
-        "central",
-        "camera"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Réveiller la caméra, de n'importe où",
-          "pourquoi": "Pour la voir en direct même quand elle dort sur sa batterie, et même loin de chez vous.",
-          "changements": [
+            "Une boîte chaude au soleil ne passe plus pour une canicule. Le dessin du branchement est dans l'aide de la caméra.",
             "Un bouton « Réveiller la caméra », pour une caméra qui dort.",
             "Elle l'entend à son prochain réveil, et vous recevez un message quand elle est prête.",
             "Vous choisissez combien de minutes elle reste éveillée : 10 au départ.",
-            "Sur Alfred Caméra, choisissez aussi : un réveil tous les quarts d'heure, ou toutes les heures."
+            "Sur Alfred Caméra, choisissez aussi : un réveil tous les quarts d'heure, ou toutes les heures.",
+            "Une case « Dormir entre deux photos », dans Caméra. Décochée, rien ne change.",
+            "Cochée, la caméra dort, se réveille à l'heure de sa photo, puis se rendort.",
+            "Avec chaque photo, elle note la température, l'humidité de la terre et la lumière.",
+            "Pendant qu'elle dort, son site ne répond pas. Rebranchez sa batterie : elle reste dix minutes éveillée.",
+            "L'aide montre où brancher la batterie et le panneau solaire.",
+            "Alfred Balcon : une adresse tapée à la main n'ouvre plus les pages d'Alfred Jardin, et la case « Nombre de zones » ne propose plus qu'une zone."
           ],
-          "ou": "Caméra, dans Alfred Central."
+          "ou": "Sur Alfred Caméra et Alfred Central : Caméra. Sur Alfred Balcon : partout."
         },
         "en": {
-          "titre": "Wake the camera, from anywhere",
-          "pourquoi": "To see it live even when it sleeps on its battery, and even far from home.",
+          "titre": "Alfred Camera sleeps, wakes up remotely and measures its box; Alfred Balcon better closed",
+          "pourquoi": "So that it lives on its battery without losing sight of it, and Alfred Balcon only shows what it offers.",
           "changements": [
+            "Connect an SHT41 or an SHT31: Alfred recognises which one by itself.",
+            "A box heated by the sun no longer counts as a heatwave. The wiring drawing is in the camera help.",
             "A “Wake the camera” button, for a camera that sleeps.",
             "It hears you at its next wake-up, and you get a message when it is ready.",
             "You choose how many minutes it stays awake: 10 to start with.",
-            "On Alfred Camera you also choose: wake up every quarter of an hour, or every hour."
+            "On Alfred Camera you also choose: wake up every quarter of an hour, or every hour.",
+            "A “Sleep between photos” switch, in Camera. Off, nothing changes.",
+            "On, the camera sleeps, wakes up at photo time, then goes back to sleep.",
+            "With each photo it records the temperature, the soil moisture and the light.",
+            "While it sleeps, its site does not answer. Plug its battery back in: it stays awake for ten minutes.",
+            "The help shows where to connect the battery and the solar panel.",
+            "Alfred Balcon: an address typed by hand no longer opens Alfred Jardin's pages, and the “Number of zones” box now offers a single zone."
           ],
-          "ou": "Camera, in Alfred Central."
+          "ou": "On Alfred Camera and Alfred Central: Camera. On Alfred Balcon: everywhere."
         },
         "it": {
-          "titre": "Svegliare la telecamera, da ovunque",
-          "pourquoi": "Per vederla dal vivo anche quando dorme sulla batteria, e anche lontano da casa.",
+          "titre": "Alfred Camera dorme, si sveglia a distanza e misura la sua scatola; Alfred Balcon chiuso meglio",
+          "pourquoi": "Perché viva con la sua batteria senza perderla di vista, e Alfred Balcon mostri solo ciò che offre.",
           "changements": [
+            "Collega una SHT41 o una SHT31: Alfred riconosce da solo quale.",
+            "Una scatola scaldata dal sole non passa più per una canicola. Il disegno dei collegamenti è nella guida della telecamera.",
             "Un pulsante «Svegliare la telecamera», per una telecamera che dorme.",
             "La sente al prossimo risveglio, e ricevi un messaggio quando è pronta.",
             "Scegli per quanti minuti resta sveglia: 10 all'inizio.",
-            "Su Alfred Camera scegli anche: un risveglio ogni quarto d'ora, oppure ogni ora."
+            "Su Alfred Camera scegli anche: un risveglio ogni quarto d'ora, oppure ogni ora.",
+            "Un interruttore «Dormire tra due foto», in Telecamera. Spento, non cambia niente.",
+            "Acceso, la telecamera dorme, si sveglia all'ora della foto e si riaddormenta.",
+            "Con ogni foto annota la temperatura, l'umidità della terra e la luce.",
+            "Mentre dorme, il suo sito non risponde. Ricolleghi la batteria: resta sveglia dieci minuti.",
+            "L'aiuto mostra dove collegare la batteria e il pannello solare.",
+            "Alfred Balcon: un indirizzo digitato a mano non apre più le pagine di Alfred Jardin, e la casella «Numero di zone» propone una sola zona."
           ],
-          "ou": "Telecamera, in Alfred Central."
+          "ou": "Su Alfred Camera e Alfred Central: Telecamera. Su Alfred Balcon: ovunque."
         },
         "es": {
-          "titre": "Despertar la cámara, desde cualquier lugar",
-          "pourquoi": "Para verla en directo aunque duerma con su batería, e incluso lejos de casa.",
+          "titre": "Alfred Cámara duerme, se despierta a distancia y mide su caja; Alfred Balcon mejor cerrado",
+          "pourquoi": "Para que viva con su batería sin perderla de vista, y Alfred Balcon solo muestre lo que ofrece.",
           "changements": [
+            "Conecte una SHT41 o una SHT31: Alfred reconoce solo cuál es.",
+            "Una caja calentada por el sol ya no pasa por una ola de calor. El dibujo de las conexiones está en la ayuda de la cámara.",
             "Un botón «Despertar la cámara», para una cámara que duerme.",
             "Lo oye en su próximo despertar, y usted recibe un mensaje cuando está lista.",
             "Usted elige cuántos minutos sigue despierta: 10 al principio.",
-            "En Alfred Cámara elija también: un despertar cada cuarto de hora, o cada hora."
+            "En Alfred Cámara elija también: un despertar cada cuarto de hora, o cada hora.",
+            "Un interruptor «Dormir entre dos fotos», en Cámara. Apagado, nada cambia.",
+            "Encendido, la cámara duerme, se despierta a la hora de su foto y vuelve a dormirse.",
+            "Con cada foto anota la temperatura, la humedad de la tierra y la luz.",
+            "Mientras duerme, su sitio no responde. Vuelva a conectar su batería: se queda diez minutos despierta.",
+            "La ayuda muestra dónde conectar la batería y el panel solar.",
+            "Alfred Balcon: una dirección escrita a mano ya no abre las páginas de Alfred Jardin, y la casilla «Número de zonas» solo ofrece una zona."
           ],
-          "ou": "Cámara, en Alfred Central."
+          "ou": "En Alfred Cámara y Alfred Central: Cámara. En Alfred Balcon: en todas partes."
         },
         "de": {
-          "titre": "Die Kamera wecken, von überall",
-          "pourquoi": "Um sie live zu sehen, auch wenn sie mit dem Akku schläft und Sie weit weg sind.",
+          "titre": "Die Alfred Kamera schläft, wacht aus der Ferne auf und misst ihr Gehäuse; Alfred Balcon besser abgeschlossen",
+          "pourquoi": "Damit sie von ihrem Akku lebt, ohne sie aus den Augen zu verlieren, und Alfred Balcon nur zeigt, was es bietet.",
           "changements": [
+            "Schließen Sie einen SHT41 oder SHT31 an: Alfred erkennt von selbst, welcher es ist.",
+            "Ein von der Sonne erwärmtes Gehäuse gilt nicht mehr als Hitzewelle. Die Anschlusszeichnung steht in der Hilfe der Kamera.",
             "Eine Taste „Die Kamera wecken“ für eine Kamera, die schläft.",
             "Sie hört es beim nächsten Aufwachen, und Sie bekommen eine Nachricht, wenn sie bereit ist.",
             "Sie wählen, wie viele Minuten sie wach bleibt: am Anfang 10.",
-            "Auf der Alfred Kamera wählen Sie auch: jede Viertelstunde aufwachen oder jede Stunde."
+            "Auf der Alfred Kamera wählen Sie auch: jede Viertelstunde aufwachen oder jede Stunde.",
+            "Ein Schalter „Zwischen zwei Fotos schlafen“ unter Kamera. Aus: Nichts ändert sich.",
+            "An: Die Kamera schläft, wacht zur Fotozeit auf und schläft wieder ein.",
+            "Mit jedem Foto notiert sie Temperatur, Bodenfeuchte und Licht.",
+            "Während sie schläft, antwortet ihre Seite nicht. Akku neu anstecken: Dann bleibt sie zehn Minuten wach.",
+            "Die Hilfe zeigt, wo Akku und Solarmodul angeschlossen werden.",
+            "Alfred Balcon: Eine von Hand eingegebene Adresse öffnet die Seiten von Alfred Jardin nicht mehr, und das Feld „Anzahl der Zonen“ bietet nur noch eine Zone an."
           ],
-          "ou": "Kamera, in Alfred Central."
+          "ou": "Auf der Alfred Kamera und Alfred Central: Kamera. Auf Alfred Balcon: überall."
         }
       }
     },
     {
       "version": "2.2.390",
-      "date": "2027-01-01",
+      "date": "2026-12-31",
       "cartes": [
-        "central",
-        "camera"
+        "jardins3",
+        "jardinc5",
+        "balcons3",
+        "central"
       ],
       "textes": {
         "fr": {
-          "titre": "Alfred Caméra peut dormir entre deux photos",
-          "pourquoi": "Pour qu'elle vive sur sa petite batterie et son panneau solaire.",
+          "titre": "Alfred Balcon, deux voyants, et changer de box avec un bouton",
+          "pourquoi": "Pour un Alfred gratuit à fabriquer soi-même, et voir d'un coup d'œil si tout va bien.",
           "changements": [
-            "Une case « Dormir entre deux photos », dans Caméra. Décochée, rien ne change.",
-            "Cochée, la caméra dort, se réveille à l'heure de sa photo, puis se rendort.",
-            "Avec chaque photo, elle note la température, l'humidité de la terre et la lumière.",
-            "Pendant qu'elle dort, son site ne répond pas. Rebranchez sa batterie : elle reste dix minutes éveillée.",
-            "L'aide montre où brancher la batterie et le panneau solaire."
+            "Vert : tout va bien.",
+            "Rouge : une alerte (terre trop sèche, capteur, cuve vide).",
+            "Rouge qui clignote : pas de Wi-Fi.",
+            "Tenez MENU 5 secondes.",
+            "Appuyez sur le bouton WPS de la box : Alfred se relie seul.",
+            "L'écran dit quoi faire, puis donne l'adresse d'Alfred.",
+            "Arroser, la cuve, les alertes et les essais sont là.",
+            "Météo, climat, plantes, caméra, prévenir et Alexa disent « Disponible dans Alfred Jardin ».",
+            "Le courrier, l'électricité et Personnaliser ne s'affichent plus.",
+            "« Partir d'un produit » coche les cases d'Alfred Balcon ou d'Alfred Jardin.",
+            "On coche ensuite ce qu'on vend en plus, puis on copie la demande."
           ],
-          "ou": "Sur Alfred Caméra : Caméra, Dormir entre deux photos."
+          "ou": "Sur le boîtier (MENU, les voyants), dans le site d'Alfred Balcon et dans Réglages › Fiche d'Alfred."
         },
         "en": {
-          "titre": "Alfred Camera can sleep between photos",
-          "pourquoi": "So that it can live on its small battery and its solar panel.",
+          "titre": "Alfred Balcon, two indicator lights, and changing box with a button",
+          "pourquoi": "For a free Alfred you build yourself, and to see at a glance that all is well.",
           "changements": [
-            "A “Sleep between photos” switch, in Camera. Off, nothing changes.",
-            "On, the camera sleeps, wakes up at photo time, then goes back to sleep.",
-            "With each photo it records the temperature, the soil moisture and the light.",
-            "While it sleeps, its site does not answer. Plug its battery back in: it stays awake for ten minutes.",
-            "The help shows where to connect the battery and the solar panel."
+            "Green: all is well.",
+            "Red: an alert (soil too dry, sensor, empty tank).",
+            "Blinking red: no Wi-Fi.",
+            "Hold MENU for 5 seconds.",
+            "Press the WPS button on the box: Alfred connects by itself.",
+            "The screen says what to do, then shows Alfred's address.",
+            "Watering, the tank, alerts and tests are there.",
+            "Weather, climate, plants, camera, notifications and Alexa say \"Available in Alfred Garden\".",
+            "Mail, electricity and Customise no longer show.",
+            "\"Start from a product\" ticks the boxes of Alfred Balcon or Alfred Garden.",
+            "Then tick what you sell on top, and copy the request."
           ],
-          "ou": "On Alfred Camera: Camera, Sleep between photos."
-        },
-        "it": {
-          "titre": "Alfred Camera può dormire tra due foto",
-          "pourquoi": "Perché viva con la sua piccola batteria e il suo pannello solare.",
-          "changements": [
-            "Un interruttore «Dormire tra due foto», in Telecamera. Spento, non cambia niente.",
-            "Acceso, la telecamera dorme, si sveglia all'ora della foto e si riaddormenta.",
-            "Con ogni foto annota la temperatura, l'umidità della terra e la luce.",
-            "Mentre dorme, il suo sito non risponde. Ricolleghi la batteria: resta sveglia dieci minuti.",
-            "L'aiuto mostra dove collegare la batteria e il pannello solare."
-          ],
-          "ou": "Su Alfred Camera: Telecamera, Dormire tra due foto."
-        },
-        "es": {
-          "titre": "Alfred Cámara puede dormir entre dos fotos",
-          "pourquoi": "Para que viva con su pequeña batería y su panel solar.",
-          "changements": [
-            "Un interruptor «Dormir entre dos fotos», en Cámara. Apagado, nada cambia.",
-            "Encendido, la cámara duerme, se despierta a la hora de su foto y vuelve a dormirse.",
-            "Con cada foto anota la temperatura, la humedad de la tierra y la luz.",
-            "Mientras duerme, su sitio no responde. Vuelva a conectar su batería: se queda diez minutos despierta.",
-            "La ayuda muestra dónde conectar la batería y el panel solar."
-          ],
-          "ou": "En Alfred Cámara: Cámara, Dormir entre dos fotos."
+          "ou": "On the box (MENU, the lights), in the Alfred Balcon site and in Settings › Alfred's sheet."
         },
         "de": {
-          "titre": "Die Alfred Kamera kann zwischen zwei Fotos schlafen",
-          "pourquoi": "Damit sie von ihrem kleinen Akku und ihrem Solarmodul leben kann.",
+          "titre": "Alfred Balcon, zwei Kontrollleuchten und Router per Taste wechseln",
+          "pourquoi": "Für einen kostenlosen Alfred zum Selberbauen, und um auf einen Blick zu sehen, dass alles gut ist.",
           "changements": [
-            "Ein Schalter „Zwischen zwei Fotos schlafen“ unter Kamera. Aus: Nichts ändert sich.",
-            "An: Die Kamera schläft, wacht zur Fotozeit auf und schläft wieder ein.",
-            "Mit jedem Foto notiert sie Temperatur, Bodenfeuchte und Licht.",
-            "Während sie schläft, antwortet ihre Seite nicht. Akku neu anstecken: Dann bleibt sie zehn Minuten wach.",
-            "Die Hilfe zeigt, wo Akku und Solarmodul angeschlossen werden."
+            "Grün: alles in Ordnung.",
+            "Rot: ein Alarm (Boden zu trocken, Sensor, Tank leer).",
+            "Rot blinkend: kein WLAN.",
+            "MENU 5 Sekunden gedrückt halten.",
+            "Die WPS-Taste am Router drücken: Alfred verbindet sich selbst.",
+            "Der Bildschirm sagt, was zu tun ist, und zeigt dann die Adresse von Alfred.",
+            "Gießen, der Tank, die Warnungen und die Tests sind da.",
+            "Wetter, Klima, Pflanzen, Kamera, Benachrichtigen und Alexa sagen \"Erhältlich mit Alfred Jardin\".",
+            "Post, Strom und Anpassen werden nicht mehr angezeigt.",
+            "\"Von einem Produkt ausgehen\" kreuzt die Kästchen von Alfred Balcon oder Alfred Jardin an.",
+            "Dann kreuzt man an, was man zusätzlich verkauft, und kopiert die Anfrage."
           ],
-          "ou": "Auf der Alfred Kamera: Kamera, Zwischen zwei Fotos schlafen."
+          "ou": "Am Gehäuse (MENU, die LEDs), auf der Seite von Alfred Balcon und in Einstellungen › Alfreds Freigabe."
+        },
+        "es": {
+          "titre": "Alfred Balcon, dos pilotos y cambiar de router con un botón",
+          "pourquoi": "Para un Alfred gratuito que se fabrica uno mismo, y ver de un vistazo que todo va bien.",
+          "changements": [
+            "Verde: todo va bien.",
+            "Rojo: una alerta (tierra demasiado seca, sensor, depósito vacío).",
+            "Rojo parpadeando: sin Wi-Fi.",
+            "Mantenga MENU pulsado 5 segundos.",
+            "Pulse el botón WPS del router: Alfred se conecta solo.",
+            "La pantalla dice qué hacer y luego muestra la dirección de Alfred.",
+            "Regar, el depósito, las alertas y las pruebas están ahí.",
+            "Meteo, clima, plantas, cámara, avisar y Alexa dicen \"Disponible en Alfred Jardín\".",
+            "El correo, la electricidad y Personalizar ya no se muestran.",
+            "\"Partir de un producto\" marca las casillas de Alfred Balcon o de Alfred Jardín.",
+            "Luego se marca lo que se vende además, y se copia la solicitud."
+          ],
+          "ou": "En la caja (MENU, los pilotos), en el sitio de Alfred Balcon y en Ajustes › Ficha de Alfred."
+        },
+        "it": {
+          "titre": "Alfred Balcon, due spie e cambiare box con un pulsante",
+          "pourquoi": "Per un Alfred gratuito da costruire da sé, e vedere a colpo d'occhio che tutto va bene.",
+          "changements": [
+            "Verde: va tutto bene.",
+            "Rossa: un allarme (terreno troppo secco, sensore, serbatoio vuoto).",
+            "Rossa lampeggiante: niente Wi-Fi.",
+            "Tieni premuto MENU per 5 secondi.",
+            "Premi il tasto WPS del box: Alfred si collega da solo.",
+            "Lo schermo dice cosa fare, poi mostra l'indirizzo di Alfred.",
+            "Annaffiare, la cisterna, gli avvisi e le prove ci sono.",
+            "Meteo, clima, piante, telecamera, avvisare e Alexa dicono \"Disponibile in Alfred Giardino\".",
+            "La posta, l'elettricità e Personalizzare non si vedono più.",
+            "\"Partire da un prodotto\" spunta le caselle di Alfred Balcon o di Alfred Giardino.",
+            "Poi si spunta ciò che si vende in più, e si copia la richiesta."
+          ],
+          "ou": "Sulla scatola (MENU, le spie), nel sito di Alfred Balcon e in Impostazioni › Scheda di Alfred."
         }
       }
     },
@@ -11776,6 +11789,55 @@
           "pourquoi": "Die Pins A1 und A2 berührten sich an der Zentrale.",
           "changements": [
             "Oberer Schwimmer an A13, unterer an A14."
+          ],
+          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
+        }
+      }
+    },
+    {
+      "version": "2.2.180",
+      "date": "2026-11-29",
+      "cartes": [
+        "central"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Les broches des flotteurs en direct",
+          "pourquoi": "Pour trouver un fil mal placé sur les flotteurs.",
+          "changements": [
+            "Ce que lisent les broches A1 et A2, sans réglage."
+          ],
+          "ou": "Réglages › Tester avant de démarrer › Capteurs"
+        },
+        "en": {
+          "titre": "The float pins live",
+          "pourquoi": "To find a misplaced float wire.",
+          "changements": [
+            "What pins A1 and A2 read, without settings."
+          ],
+          "ou": "Settings › Test before starting › Sensors"
+        },
+        "it": {
+          "titre": "I pin dei galleggianti in diretta",
+          "pourquoi": "Per trovare un filo dei galleggianti messo male.",
+          "changements": [
+            "Cosa leggono i pin A1 e A2, senza impostazioni."
+          ],
+          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
+        },
+        "es": {
+          "titre": "Los pines de los flotadores en directo",
+          "pourquoi": "Para encontrar un cable de flotador mal puesto.",
+          "changements": [
+            "Lo que leen los pines A1 y A2, sin ajustes."
+          ],
+          "ou": "Ajustes › Probar antes de empezar › Sensores"
+        },
+        "de": {
+          "titre": "Die Schwimmer-Pins live",
+          "pourquoi": "Um ein falsch angeschlossenes Schwimmerkabel zu finden.",
+          "changements": [
+            "Was die Pins A1 und A2 lesen, ohne Einstellungen."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
         }
