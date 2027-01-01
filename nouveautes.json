@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "2.2.391",
+      "date": "2027-01-01",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Réveiller la caméra, de n'importe où",
+          "pourquoi": "Pour la voir en direct même quand elle dort sur sa batterie, et même loin de chez vous.",
+          "changements": [
+            "Un bouton « Réveiller la caméra », pour une caméra qui dort.",
+            "Elle l'entend à son prochain réveil, et vous recevez un message quand elle est prête.",
+            "Vous choisissez combien de minutes elle reste éveillée : 10 au départ.",
+            "Sur Alfred Caméra, choisissez aussi : un réveil tous les quarts d'heure, ou toutes les heures."
+          ],
+          "ou": "Caméra, dans Alfred Central."
+        },
+        "en": {
+          "titre": "Wake the camera, from anywhere",
+          "pourquoi": "To see it live even when it sleeps on its battery, and even far from home.",
+          "changements": [
+            "A “Wake the camera” button, for a camera that sleeps.",
+            "It hears you at its next wake-up, and you get a message when it is ready.",
+            "You choose how many minutes it stays awake: 10 to start with.",
+            "On Alfred Camera you also choose: wake up every quarter of an hour, or every hour."
+          ],
+          "ou": "Camera, in Alfred Central."
+        },
+        "it": {
+          "titre": "Svegliare la telecamera, da ovunque",
+          "pourquoi": "Per vederla dal vivo anche quando dorme sulla batteria, e anche lontano da casa.",
+          "changements": [
+            "Un pulsante «Svegliare la telecamera», per una telecamera che dorme.",
+            "La sente al prossimo risveglio, e ricevi un messaggio quando è pronta.",
+            "Scegli per quanti minuti resta sveglia: 10 all'inizio.",
+            "Su Alfred Camera scegli anche: un risveglio ogni quarto d'ora, oppure ogni ora."
+          ],
+          "ou": "Telecamera, in Alfred Central."
+        },
+        "es": {
+          "titre": "Despertar la cámara, desde cualquier lugar",
+          "pourquoi": "Para verla en directo aunque duerma con su batería, e incluso lejos de casa.",
+          "changements": [
+            "Un botón «Despertar la cámara», para una cámara que duerme.",
+            "Lo oye en su próximo despertar, y usted recibe un mensaje cuando está lista.",
+            "Usted elige cuántos minutos sigue despierta: 10 al principio.",
+            "En Alfred Cámara elija también: un despertar cada cuarto de hora, o cada hora."
+          ],
+          "ou": "Cámara, en Alfred Central."
+        },
+        "de": {
+          "titre": "Die Kamera wecken, von überall",
+          "pourquoi": "Um sie live zu sehen, auch wenn sie mit dem Akku schläft und Sie weit weg sind.",
+          "changements": [
+            "Eine Taste „Die Kamera wecken“ für eine Kamera, die schläft.",
+            "Sie hört es beim nächsten Aufwachen, und Sie bekommen eine Nachricht, wenn sie bereit ist.",
+            "Sie wählen, wie viele Minuten sie wach bleibt: am Anfang 10.",
+            "Auf der Alfred Kamera wählen Sie auch: jede Viertelstunde aufwachen oder jede Stunde."
+          ],
+          "ou": "Kamera, in Alfred Central."
+        }
+      }
+    },
+    {
       "version": "2.2.390",
       "date": "2027-01-01",
       "cartes": [
@@ -11700,55 +11765,6 @@
           "pourquoi": "Um ein falsch angeschlossenes Schwimmerkabel zu finden.",
           "changements": [
             "Was die Pins A1 und A2 lesen, ohne Einstellungen."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
-        }
-      }
-    },
-    {
-      "version": "2.2.179",
-      "date": "2026-11-29",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Les flotteurs en direct",
-          "pourquoi": "On ne voyait pas quel flotteur on touchait.",
-          "changements": [
-            "Chaque flotteur affiche EN HAUT ou EN BAS en grand, en couleur."
-          ],
-          "ou": "Réglages › Tester avant de démarrer › Capteurs"
-        },
-        "en": {
-          "titre": "The floats live",
-          "pourquoi": "You could not see which float you were touching.",
-          "changements": [
-            "Each float shows UP or DOWN, large and in colour."
-          ],
-          "ou": "Settings › Test before starting › Sensors"
-        },
-        "it": {
-          "titre": "I galleggianti in diretta",
-          "pourquoi": "Non si vedeva quale galleggiante si toccava.",
-          "changements": [
-            "Ogni galleggiante mostra IN ALTO o IN BASSO, grande e a colori."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
-        },
-        "es": {
-          "titre": "Los flotadores en directo",
-          "pourquoi": "No se veía qué flotador se tocaba.",
-          "changements": [
-            "Cada flotador muestra ARRIBA o ABAJO, grande y en color."
-          ],
-          "ou": "Ajustes › Probar antes de empezar › Sensores"
-        },
-        "de": {
-          "titre": "Die Schwimmer live",
-          "pourquoi": "Man sah nicht, welchen Schwimmer man berührte.",
-          "changements": [
-            "Jeder Schwimmer zeigt OBEN oder UNTEN, groß und farbig."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
         }
