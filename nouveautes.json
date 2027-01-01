@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.392",
+      "date": "2027-01-01",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Une sonde d'air dans la boîte de la caméra",
+          "pourquoi": "Pour savoir s'il fait trop chaud ou trop humide à l'intérieur du boîtier.",
+          "changements": [
+            "Branchez une SHT41 ou une SHT31 : Alfred reconnaît tout seul laquelle.",
+            "Une boîte chaude au soleil ne passe plus pour une canicule.",
+            "Le dessin du branchement est dans l'aide de la caméra."
+          ],
+          "ou": "Mon matériel, sur Alfred Caméra : cochez la sonde d'air du boîtier."
+        },
+        "en": {
+          "titre": "An air probe in the camera box",
+          "pourquoi": "To know whether it is too hot or too damp inside the box.",
+          "changements": [
+            "Connect an SHT41 or an SHT31: Alfred recognises which one by itself.",
+            "A box heated by the sun no longer counts as a heatwave.",
+            "The wiring drawing is in the camera help."
+          ],
+          "ou": "My hardware, on Alfred Camera: tick the box air probe."
+        },
+        "it": {
+          "titre": "Una sonda dell'aria nella scatola della telecamera",
+          "pourquoi": "Per sapere se fa troppo caldo o se c'è troppa umidità dentro la scatola.",
+          "changements": [
+            "Collega una SHT41 o una SHT31: Alfred riconosce da solo quale.",
+            "Una scatola scaldata dal sole non passa più per una canicola.",
+            "Il disegno dei collegamenti è nella guida della telecamera."
+          ],
+          "ou": "Il mio hardware, su Alfred Camera: spunta la sonda dell'aria del box."
+        },
+        "es": {
+          "titre": "Una sonda de aire en la caja de la cámara",
+          "pourquoi": "Para saber si hace demasiado calor o hay demasiada humedad dentro de la caja.",
+          "changements": [
+            "Conecte una SHT41 o una SHT31: Alfred reconoce solo cuál es.",
+            "Una caja calentada por el sol ya no pasa por una ola de calor.",
+            "El dibujo de las conexiones está en la ayuda de la cámara."
+          ],
+          "ou": "Mi material, en Alfred Cámara: marque la sonda de aire de la caja."
+        },
+        "de": {
+          "titre": "Ein Luftfühler im Kameragehäuse",
+          "pourquoi": "Damit Sie wissen, ob es im Gehäuse zu heiß oder zu feucht ist.",
+          "changements": [
+            "Schließen Sie einen SHT41 oder SHT31 an: Alfred erkennt von selbst, welcher es ist.",
+            "Ein von der Sonne erwärmtes Gehäuse gilt nicht mehr als Hitzewelle.",
+            "Die Anschlusszeichnung steht in der Hilfe der Kamera."
+          ],
+          "ou": "Meine Hardware, auf der Alfred Kamera: Haken beim Luftfühler im Gehäuse setzen."
+        }
+      }
+    },
+    {
       "version": "2.2.391",
       "date": "2027-01-01",
       "cartes": [
@@ -11716,55 +11776,6 @@
           "pourquoi": "Die Pins A1 und A2 berührten sich an der Zentrale.",
           "changements": [
             "Oberer Schwimmer an A13, unterer an A14."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
-        }
-      }
-    },
-    {
-      "version": "2.2.180",
-      "date": "2026-11-29",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Les broches des flotteurs en direct",
-          "pourquoi": "Pour trouver un fil mal placé sur les flotteurs.",
-          "changements": [
-            "Ce que lisent les broches A1 et A2, sans réglage."
-          ],
-          "ou": "Réglages › Tester avant de démarrer › Capteurs"
-        },
-        "en": {
-          "titre": "The float pins live",
-          "pourquoi": "To find a misplaced float wire.",
-          "changements": [
-            "What pins A1 and A2 read, without settings."
-          ],
-          "ou": "Settings › Test before starting › Sensors"
-        },
-        "it": {
-          "titre": "I pin dei galleggianti in diretta",
-          "pourquoi": "Per trovare un filo dei galleggianti messo male.",
-          "changements": [
-            "Cosa leggono i pin A1 e A2, senza impostazioni."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
-        },
-        "es": {
-          "titre": "Los pines de los flotadores en directo",
-          "pourquoi": "Para encontrar un cable de flotador mal puesto.",
-          "changements": [
-            "Lo que leen los pines A1 y A2, sin ajustes."
-          ],
-          "ou": "Ajustes › Probar antes de empezar › Sensores"
-        },
-        "de": {
-          "titre": "Die Schwimmer-Pins live",
-          "pourquoi": "Um ein falsch angeschlossenes Schwimmerkabel zu finden.",
-          "changements": [
-            "Was die Pins A1 und A2 lesen, ohne Einstellungen."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
         }
