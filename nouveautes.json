@@ -1,6 +1,76 @@
 {
   "versions": [
     {
+      "version": "2.2.390",
+      "date": "2027-01-01",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "Alfred Caméra peut dormir entre deux photos",
+          "pourquoi": "Pour qu'elle vive sur sa petite batterie et son panneau solaire.",
+          "changements": [
+            "Une case « Dormir entre deux photos », dans Caméra. Décochée, rien ne change.",
+            "Cochée, la caméra dort, se réveille à l'heure de sa photo, puis se rendort.",
+            "Avec chaque photo, elle note la température, l'humidité de la terre et la lumière.",
+            "Pendant qu'elle dort, son site ne répond pas. Rebranchez sa batterie : elle reste dix minutes éveillée.",
+            "L'aide montre où brancher la batterie et le panneau solaire."
+          ],
+          "ou": "Sur Alfred Caméra : Caméra, Dormir entre deux photos."
+        },
+        "en": {
+          "titre": "Alfred Camera can sleep between photos",
+          "pourquoi": "So that it can live on its small battery and its solar panel.",
+          "changements": [
+            "A “Sleep between photos” switch, in Camera. Off, nothing changes.",
+            "On, the camera sleeps, wakes up at photo time, then goes back to sleep.",
+            "With each photo it records the temperature, the soil moisture and the light.",
+            "While it sleeps, its site does not answer. Plug its battery back in: it stays awake for ten minutes.",
+            "The help shows where to connect the battery and the solar panel."
+          ],
+          "ou": "On Alfred Camera: Camera, Sleep between photos."
+        },
+        "it": {
+          "titre": "Alfred Camera può dormire tra due foto",
+          "pourquoi": "Perché viva con la sua piccola batteria e il suo pannello solare.",
+          "changements": [
+            "Un interruttore «Dormire tra due foto», in Telecamera. Spento, non cambia niente.",
+            "Acceso, la telecamera dorme, si sveglia all'ora della foto e si riaddormenta.",
+            "Con ogni foto annota la temperatura, l'umidità della terra e la luce.",
+            "Mentre dorme, il suo sito non risponde. Ricolleghi la batteria: resta sveglia dieci minuti.",
+            "L'aiuto mostra dove collegare la batteria e il pannello solare."
+          ],
+          "ou": "Su Alfred Camera: Telecamera, Dormire tra due foto."
+        },
+        "es": {
+          "titre": "Alfred Cámara puede dormir entre dos fotos",
+          "pourquoi": "Para que viva con su pequeña batería y su panel solar.",
+          "changements": [
+            "Un interruptor «Dormir entre dos fotos», en Cámara. Apagado, nada cambia.",
+            "Encendido, la cámara duerme, se despierta a la hora de su foto y vuelve a dormirse.",
+            "Con cada foto anota la temperatura, la humedad de la tierra y la luz.",
+            "Mientras duerme, su sitio no responde. Vuelva a conectar su batería: se queda diez minutos despierta.",
+            "La ayuda muestra dónde conectar la batería y el panel solar."
+          ],
+          "ou": "En Alfred Cámara: Cámara, Dormir entre dos fotos."
+        },
+        "de": {
+          "titre": "Die Alfred Kamera kann zwischen zwei Fotos schlafen",
+          "pourquoi": "Damit sie von ihrem kleinen Akku und ihrem Solarmodul leben kann.",
+          "changements": [
+            "Ein Schalter „Zwischen zwei Fotos schlafen“ unter Kamera. Aus: Nichts ändert sich.",
+            "An: Die Kamera schläft, wacht zur Fotozeit auf und schläft wieder ein.",
+            "Mit jedem Foto notiert sie Temperatur, Bodenfeuchte und Licht.",
+            "Während sie schläft, antwortet ihre Seite nicht. Akku neu anstecken: Dann bleibt sie zehn Minuten wach.",
+            "Die Hilfe zeigt, wo Akku und Solarmodul angeschlossen werden."
+          ],
+          "ou": "Auf der Alfred Kamera: Kamera, Zwischen zwei Fotos schlafen."
+        }
+      }
+    },
+    {
       "version": "2.2.389",
       "date": "2026-12-31",
       "cartes": [
@@ -11679,60 +11749,6 @@
           "pourquoi": "Man sah nicht, welchen Schwimmer man berührte.",
           "changements": [
             "Jeder Schwimmer zeigt OBEN oder UNTEN, groß und farbig."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
-        }
-      }
-    },
-    {
-      "version": "2.2.178",
-      "date": "2026-11-29",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Chaque flotteur se règle seul",
-          "pourquoi": "Il fallait voir et régler le flotteur haut et le flotteur bas séparément.",
-          "changements": [
-            "Chaque flotteur montre sa broche et sa position.",
-            "Chacun s'inverse seul ; haut et bas s'échangent sans toucher aux fils."
-          ],
-          "ou": "Réglages › Tester avant de démarrer › Capteurs"
-        },
-        "en": {
-          "titre": "Each float is set on its own",
-          "pourquoi": "The upper and lower floats had to be seen and set separately.",
-          "changements": [
-            "Each float shows its pin and position.",
-            "Each one can be reversed; upper and lower can be swapped without touching the wires."
-          ],
-          "ou": "Settings › Test before starting › Sensors"
-        },
-        "it": {
-          "titre": "Ogni galleggiante si regola da solo",
-          "pourquoi": "Bisognava vedere e regolare separatamente il galleggiante alto e quello basso.",
-          "changements": [
-            "Ogni galleggiante mostra il suo pin e la sua posizione.",
-            "Ognuno si inverte da solo; alto e basso si scambiano senza toccare i fili."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
-        },
-        "es": {
-          "titre": "Cada flotador se ajusta solo",
-          "pourquoi": "Había que ver y ajustar por separado el flotador alto y el bajo.",
-          "changements": [
-            "Cada flotador muestra su pin y su posición.",
-            "Cada uno se invierte solo; alto y bajo se cambian sin tocar los cables."
-          ],
-          "ou": "Ajustes › Probar antes de empezar › Sensores"
-        },
-        "de": {
-          "titre": "Jeder Schwimmer wird einzeln eingestellt",
-          "pourquoi": "Oberer und unterer Schwimmer mussten getrennt sichtbar und einstellbar sein.",
-          "changements": [
-            "Jeder Schwimmer zeigt seinen Pin und seine Stellung.",
-            "Jeder lässt sich umkehren; oben und unten lassen sich ohne Kabel tauschen."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
         }
