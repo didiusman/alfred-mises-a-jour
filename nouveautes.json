@@ -1,6 +1,66 @@
 {
   "versions": [
     {
+      "version": "2.2.394",
+      "date": "2027-01-01",
+      "cartes": [
+        "central",
+        "camera"
+      ],
+      "textes": {
+        "fr": {
+          "titre": "La caméra protège sa batterie",
+          "pourquoi": "Une petite batterie LiPo s'abîme quand elle se vide trop.",
+          "changements": [
+            "À 3,40 V, vous recevez un message, et la caméra dort jusqu'à ce que le soleil la recharge.",
+            "Elle reprend toute seule à 3,70 V.",
+            "Il faut deux résistances : le dessin est dans l'aide de la caméra."
+          ],
+          "ou": "Caméra, « Dormir entre deux photos », sur Alfred Caméra : allumez « Protéger la batterie »."
+        },
+        "en": {
+          "titre": "The camera protects its battery",
+          "pourquoi": "A small LiPo battery is damaged when it runs too low.",
+          "changements": [
+            "At 3.40 V you get a message, and the camera sleeps until the sun recharges it.",
+            "It starts again by itself at 3.70 V.",
+            "Two resistors are needed: the drawing is in the camera help."
+          ],
+          "ou": "Camera, “Sleep between photos”, on Alfred Camera: turn on “Protect the battery”."
+        },
+        "it": {
+          "titre": "La telecamera protegge la sua batteria",
+          "pourquoi": "Una piccola batteria LiPo si rovina quando si scarica troppo.",
+          "changements": [
+            "A 3,40 V ricevi un messaggio, e la telecamera dorme finché il sole non la ricarica.",
+            "Riprende da sola a 3,70 V.",
+            "Servono due resistenze: il disegno è nella guida della telecamera."
+          ],
+          "ou": "Telecamera, «Dormire tra due foto», su Alfred Camera: accendi «Proteggere la batteria»."
+        },
+        "es": {
+          "titre": "La cámara protege su batería",
+          "pourquoi": "Una pequeña batería LiPo se estropea cuando se vacía demasiado.",
+          "changements": [
+            "A 3,40 V recibe un mensaje, y la cámara duerme hasta que el sol la recargue.",
+            "Vuelve a empezar sola a 3,70 V.",
+            "Hacen falta dos resistencias: el dibujo está en la ayuda de la cámara."
+          ],
+          "ou": "Cámara, «Dormir entre dos fotos», en Alfred Cámara: encienda «Proteger la batería»."
+        },
+        "de": {
+          "titre": "Die Kamera schützt ihren Akku",
+          "pourquoi": "Ein kleiner LiPo-Akku nimmt Schaden, wenn er zu leer wird.",
+          "changements": [
+            "Bei 3,40 V bekommen Sie eine Nachricht, und die Kamera schläft, bis die Sonne den Akku auflädt.",
+            "Bei 3,70 V macht sie von selbst weiter.",
+            "Es braucht zwei Widerstände: Die Zeichnung steht in der Hilfe der Kamera."
+          ],
+          "ou": "Kamera, „Zwischen zwei Fotos schlafen“, auf der Alfred Kamera: „Den Akku schützen“ einschalten."
+        }
+      }
+    },
+    {
       "version": "2.2.393",
       "date": "2027-01-01",
       "cartes": [
@@ -11789,55 +11849,6 @@
           "pourquoi": "Die Pins A1 und A2 berührten sich an der Zentrale.",
           "changements": [
             "Oberer Schwimmer an A13, unterer an A14."
-          ],
-          "ou": "Einstellungen › Vor dem Start testen › Sensoren"
-        }
-      }
-    },
-    {
-      "version": "2.2.180",
-      "date": "2026-11-29",
-      "cartes": [
-        "central"
-      ],
-      "textes": {
-        "fr": {
-          "titre": "Les broches des flotteurs en direct",
-          "pourquoi": "Pour trouver un fil mal placé sur les flotteurs.",
-          "changements": [
-            "Ce que lisent les broches A1 et A2, sans réglage."
-          ],
-          "ou": "Réglages › Tester avant de démarrer › Capteurs"
-        },
-        "en": {
-          "titre": "The float pins live",
-          "pourquoi": "To find a misplaced float wire.",
-          "changements": [
-            "What pins A1 and A2 read, without settings."
-          ],
-          "ou": "Settings › Test before starting › Sensors"
-        },
-        "it": {
-          "titre": "I pin dei galleggianti in diretta",
-          "pourquoi": "Per trovare un filo dei galleggianti messo male.",
-          "changements": [
-            "Cosa leggono i pin A1 e A2, senza impostazioni."
-          ],
-          "ou": "Impostazioni › Prova prima di iniziare › Sensori"
-        },
-        "es": {
-          "titre": "Los pines de los flotadores en directo",
-          "pourquoi": "Para encontrar un cable de flotador mal puesto.",
-          "changements": [
-            "Lo que leen los pines A1 y A2, sin ajustes."
-          ],
-          "ou": "Ajustes › Probar antes de empezar › Sensores"
-        },
-        "de": {
-          "titre": "Die Schwimmer-Pins live",
-          "pourquoi": "Um ein falsch angeschlossenes Schwimmerkabel zu finden.",
-          "changements": [
-            "Was die Pins A1 und A2 lesen, ohne Einstellungen."
           ],
           "ou": "Einstellungen › Vor dem Start testen › Sensoren"
         }
