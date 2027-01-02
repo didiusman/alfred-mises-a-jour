@@ -415,6 +415,8 @@ ALFRED-PLANTES 1
 1794;0;50;80;0;0;35;018;1E0;3F8;Ficoïde glaciale;Common ice plant;Erba cristallina;Escarchada;Eiskraut;ficoide glaciale|ficoides glaciales|ficoide|glaciale|mesembryanthemum crystallinum|common ice plant|crystalline ice plant|erba cristallina|escarchada|hierba de la escarcha|eiskraut
 1795;0;35;105;1;-20;28;00C;E03;7FC;Chervis;Skirret;Sisaro;Escaravía;Zuckerwurzel;chervis|chervis sium sisarum|le chervis sium sisarum|berle des potagers|sium sisarum|skirret|skirrets|sisaro|escaravia|zuckerwurzel|zuckerwurz|gierlen
 1796;0;50;80;1;-20;25;018;1F0;3F8;Plante à huître;Oyster plant;Pianta dell'ostrica;Planta ostra;Austernpflanze;plante a huitre|plantes a huitre|plante huitre|plante aux huitres|la plante huitre mertensia mar|mertensia maritima|mertensie maritime|oyster plant|oyster leaf|sea bluebells|pianta dell ostrica|planta ostra|austernpflanze|austernkraut
+1797;0;30;100;2;5;32;010;3E0;3F0;Rungia;Rungia;Rungia;Rungia;Rungia;rungia|rungias|rungia klossii|acanth spinach
+1798;2;40;85;1;2;35;018;1E0;3F8;Herbe sucrée des Aztèques;Aztec sweet herb;Erba dolce azteca;Hierba dulce;Aztekisches Süßkraut;herbe sucree des azteques|herbe des azteques|lippia dulcis|lippia douce|phyla dulcis|aztec sweet herb|erba dolce azteca|hierba dulce|orozuz|aztekisches susskraut
 # Les noms scientifiques (v2.2.278)
 #=1;Solanum lycopersicum|Lycopersicon esculentum
 #=2;Phaseolus vulgaris
@@ -901,3 +903,5 @@ ALFRED-PLANTES 1
 #=1794;Mesembryanthemum crystallinum
 #=1795;Sium sisarum
 #=1796;Mertensia maritima
+#=1797;Rungia klossii
+#=1798;Lippia dulcis|Phyla dulcis
