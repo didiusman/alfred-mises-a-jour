@@ -409,6 +409,12 @@ ALFRED-PLANTES 1
 5200;4;80;35;3;5;38;01C;000;3FC;Collier de perles;String of pearls;Pianta del rosario;Planta rosario;Erbsenpflanze;collier de perles|colliers de perles|string of pearls|pianta del rosario|planta rosario|planta del rosario|erbsenpflanze
 5203;4;30;80;3;10;30;01C;000;3FC;Bégonia rex;Rex begonia;Begonia rex;Begonia rex;Rex-Begonie;begonia rex|begonias rex|begonia a feuilles|begonia royal|rex begonia|konigsbegonie|blattbegonie
 5204;0;50;100;0;8;32;030;380;3F0;Kiwano;Horned melon;Kiwano;Kiwano;Horngurke;kiwano|kiwanos|concombre a cornes|concombre cornu|melon a cornes|horned melon|horned cucumber|hornmelone|horngurke
+1791;0;30;95;1;-12;25;380;E0F;F1F;Claytonie de Cuba;Miner's lettuce;Claytonia;Verdolaga de invierno;Winterpostelein;claytonie|claytonies|claytonie de cuba|claytonia|claytonia perfoliata|montia perfoliata|pourpier d hiver|miners lettuce|miner lettuce|winter purslane|portulaca invernale|verdolaga de invierno|winterpostelein|tellerkraut
+1792;0;50;95;0;-20;30;00C;01C;3FC;Chou marin;Sea kale;Cavolo marino;Col marina;Meerkohl;chou marin|choux marins|crambe maritime|crambe maritima|sea kale|seakale|cavolo marino|col marina|meerkohl
+1793;0;40;100;1;0;28;018;C00;FF8;Ulluque;Ulluco;Ulluco;Olluco;Ulluco;ulluque|ulluques|ulluco|ullucos|ullucus|ullucus tuberosus|olluco|ollucos|melloco|ulluku
+1794;0;50;80;0;0;35;018;1E0;3F8;Ficoïde glaciale;Common ice plant;Erba cristallina;Escarchada;Eiskraut;ficoide glaciale|ficoides glaciales|ficoide|glaciale|mesembryanthemum crystallinum|common ice plant|crystalline ice plant|erba cristallina|escarchada|hierba de la escarcha|eiskraut
+1795;0;35;105;1;-20;28;00C;E03;7FC;Chervis;Skirret;Sisaro;Escaravía;Zuckerwurzel;chervis|chervis sium sisarum|le chervis sium sisarum|berle des potagers|sium sisarum|skirret|skirrets|sisaro|escaravia|zuckerwurzel|zuckerwurz|gierlen
+1796;0;50;80;1;-20;25;018;1F0;3F8;Plante à huître;Oyster plant;Pianta dell'ostrica;Planta ostra;Austernpflanze;plante a huitre|plantes a huitre|plante huitre|plante aux huitres|la plante huitre mertensia mar|mertensia maritima|mertensie maritime|oyster plant|oyster leaf|sea bluebells|pianta dell ostrica|planta ostra|austernpflanze|austernkraut
 # Les noms scientifiques (v2.2.278)
 #=1;Solanum lycopersicum|Lycopersicon esculentum
 #=2;Phaseolus vulgaris
@@ -889,3 +895,9 @@ ALFRED-PLANTES 1
 #=5200;Curio rowleyanus|Senecio rowleyanus
 #=5203;Begonia rex
 #=5204;Cucumis metuliferus
+#=1791;Claytonia perfoliata|Montia perfoliata
+#=1792;Crambe maritima
+#=1793;Ullucus tuberosus
+#=1794;Mesembryanthemum crystallinum
+#=1795;Sium sisarum
+#=1796;Mertensia maritima
